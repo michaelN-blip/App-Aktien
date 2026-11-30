@@ -1,8 +1,133 @@
 {
- "date": "2026-11-28",
- "generated_at": "2026-11-28T06:08+00:00",
+ "date": "2026-11-30",
+ "generated_at": "2026-11-30T06:26+00:00",
  "innovation": {
   "picks": [
+   {
+    "symbol": "CRDO",
+    "name": "Credo Technology Group Holding Ltd",
+    "sector": "Technology",
+    "industry": "Semiconductors",
+    "country": "Cayman Islands",
+    "currency": "USD",
+    "price": 115.57,
+    "market_cap": 21721604096,
+    "summary": "Credo Technology Group Holding Ltd provides various high-speed connectivity solutions for optical and electrical Ethernet and PCIe applications in the United States, Taiwan, Mainland China, Hong Kong, and other international markets. The company offers ZeroFlap (ZF) active electrical cables and ZF optical transceivers, OmniConnect memory solutions, and a suite of retimers and DSPs for optical and ",
+    "score": 86,
+    "label": "Hohes Bagger-Potenzial",
+    "criteria": [
+     {
+      "name": "Wachstumstempo",
+      "value": "115 %",
+      "points": 20,
+      "max": 20,
+      "hint": "Umsatzwachstum – ein Vervielfacher wächst > 30 % pro Jahr"
+     },
+     {
+      "name": "Wachstums-Beständigkeit",
+      "value": "3/3 Jahre gestiegen · beschleunigt",
+      "points": 10,
+      "max": 10,
+      "hint": "Jedes Jahr mehr Umsatz, idealerweise schneller werdend"
+     },
+     {
+      "name": "Größe / Luft nach oben",
+      "value": "21.7 Mrd.",
+      "points": 8,
+      "max": 15,
+      "hint": "100-Bagger starten klein – ab 100 Mrd. wird 100x unrealistisch"
+     },
+     {
+      "name": "Skalierbarkeit (Bruttomarge)",
+      "value": "67 %",
+      "points": 7,
+      "max": 10,
+      "hint": "Jeder zusätzliche Umsatz bringt viel Gewinn"
+     },
+     {
+      "name": "Gründer/Insider-Anteil",
+      "value": "9.1 %",
+      "points": 6,
+      "max": 10,
+      "hint": "Mayer: Eigentümer-Manager mit eigenem Geld im Spiel"
+     },
+     {
+      "name": "Innovationskraft",
+      "value": "F&E 21 % · KI-Konnektivität",
+      "points": 10,
+      "max": 10,
+      "hint": "Forschungsquote und Zukunftsthema"
+     },
+     {
+      "name": "Weg zur Profitabilität",
+      "value": "profitabel (35 % Nettomarge)",
+      "points": 10,
+      "max": 10,
+      "hint": "Mit dem Wachstum sollten die Verluste schrumpfen"
+     },
+     {
+      "name": "Preis vs. Wachstum",
+      "value": "KUV 13.7 bei 115 % Wachstum",
+      "points": 10,
+      "max": 10,
+      "hint": "Nicht zu teuer einsteigen: KUV ÷ Wachstum in % klein"
+     },
+     {
+      "name": "Finanzielle Reichweite",
+      "value": "profitabel · Cash 764.3 Mio. / Schulden 26.2 Mio.",
+      "points": 5,
+      "max": 5,
+      "hint": "Genug Geld, um bis zur Profitabilität durchzuhalten"
+     }
+    ],
+    "reasons": [
+     "Wächst den Umsatz um 115 % pro Jahr",
+     "Wachstum beschleunigt sich (115 % zuletzt vs. 94 % im Schnitt)",
+     "Skalierbares Geschäftsmodell (Bruttomarge 67 %)",
+     "Zukunftsthema: KI-Konnektivität",
+     "Günstig im Verhältnis zum Wachstum (KUV 13.7)"
+    ],
+    "risks": [
+     "Mehr als 50 % unter dem 52-Wochen-Hoch – hohe Schwankungen",
+     "Sehr volatil (Beta 3.3)",
+     "Spekulativ: Totalverlust möglich – nur kleine Positionen"
+    ],
+    "fair_value": 171.9455,
+    "fair_low": 12.2045,
+    "fair_high": 573.1494,
+    "valuation_method": "Wachstumsmodell: Umsatz 5 Jahre (Start max. 100 %), Wachstumschance hoch → Wachstum flacht langsam ab; reife Gewinnmarge, Exit-KGV 25 (optimistisch 40; pessimistisch 12 bei stockendem Wachstum und halber Marge), 12 % Mindestrendite",
+    "potential": 0.4878,
+    "potential_low": -0.8944,
+    "potential_high": 3.9593,
+    "risk": {
+     "level": 3,
+     "name": "Hoch",
+     "points": 5,
+     "factors": [
+      "sehr volatil (Beta 3.3)",
+      "über 50 % unter dem Jahreshoch",
+      "Wert schwer zu schätzen (große Spanne)"
+     ]
+    },
+    "theme": "KI-Konnektivität",
+    "upside": 1.328,
+    "growth_chance": "Hoch",
+    "growth_points": "55/55",
+    "bagger": {
+     "low": 0.1923,
+     "base": 3.3698,
+     "high": 14.2604
+    },
+    "metrics": {
+     "Umsatzwachstum": "115 %",
+     "Bruttomarge": "67 %",
+     "KUV": "13.7",
+     "Marktkap.": "21.7 Mrd.",
+     "Insider": "9.1 %",
+     "Kursziel Analysten": "269.05"
+    },
+    "new_today": true
+   },
    {
     "symbol": "ALAB",
     "name": "Astera Labs, Inc.",
@@ -130,21 +255,21 @@
     "new_today": false
    },
    {
-    "symbol": "PL",
-    "name": "Planet Labs PBC",
+    "symbol": "SERV",
+    "name": "Serve Robotics Inc.",
     "sector": "Industrials",
-    "industry": "Aerospace & Defense",
+    "industry": "Integrated Freight & Logistics",
     "country": "United States",
     "currency": "USD",
-    "price": 11.2,
-    "market_cap": 4075097600,
-    "summary": "Planet Labs PBC engages in the design, construction, and launch of constellations of satellites with the intent of providing high-cadence geospatial data delivered to customers through an online platform in the United States and internationally. The company offers SuperDove satellites to create an always-online scanner for the planet, with the goal of imaging the Earth every day at a ground sampli",
+    "price": 2.45,
+    "market_cap": 215317648,
+    "summary": "Serve Robotics Inc. designs, develops, and operates low-emission robots that serve people in public and commercial spaces for food delivery activity in the United States. It builds self-driving delivery robots. Serve Robotics Inc. was founded in 2017 and is based in San Carlos, California.",
     "score": 79,
     "label": "Hohes Bagger-Potenzial",
     "criteria": [
      {
       "name": "Wachstumstempo",
-      "value": "58 %",
+      "value": "313 %",
       "points": 20,
       "max": 20,
       "hint": "Umsatzwachstum – ein Vervielfacher wächst > 30 % pro Jahr"
@@ -158,229 +283,226 @@
      },
      {
       "name": "Größe / Luft nach oben",
-      "value": "4.1 Mrd.",
-      "points": 12,
+      "value": "215.3 Mio.",
+      "points": 15,
       "max": 15,
       "hint": "100-Bagger starten klein – ab 100 Mrd. wird 100x unrealistisch"
      },
      {
       "name": "Skalierbarkeit (Bruttomarge)",
-      "value": "55 %",
-      "points": 7,
+      "value": "0 %",
+      "points": 0,
       "max": 10,
       "hint": "Jeder zusätzliche Umsatz bringt viel Gewinn"
      },
      {
       "name": "Gründer/Insider-Anteil",
-      "value": "1.2 %",
-      "points": 2,
+      "value": "5.9 %",
+      "points": 6,
       "max": 10,
       "hint": "Mayer: Eigentümer-Manager mit eigenem Geld im Spiel"
      },
      {
       "name": "Innovationskraft",
-      "value": "F&E 35 % · Erdbeobachtung",
+      "value": "F&E 1708 % · Liefer-Roboter",
       "points": 10,
       "max": 10,
       "hint": "Forschungsquote und Zukunftsthema"
      },
      {
       "name": "Weg zur Profitabilität",
-      "value": "Marge -87 % → -39 %",
+      "value": "Marge -20075 % → -3835 %",
       "points": 8,
       "max": 10,
       "hint": "Mit dem Wachstum sollten die Verluste schrumpfen"
      },
      {
       "name": "Preis vs. Wachstum",
-      "value": "KUV 10.8 bei 58 % Wachstum",
-      "points": 7,
-      "max": 10,
-      "hint": "Nicht zu teuer einsteigen: KUV ÷ Wachstum in % klein"
-     },
-     {
-      "name": "Finanzielle Reichweite",
-      "value": "Geld reicht ~2.6 Jahre",
-      "points": 3,
-      "max": 5,
-      "hint": "Genug Geld, um bis zur Profitabilität durchzuhalten"
-     }
-    ],
-    "reasons": [
-     "Wächst den Umsatz um 58 % pro Jahr",
-     "Wachstum beschleunigt sich (58 % zuletzt vs. 17 % im Schnitt)",
-     "Noch klein (Börsenwert 4.1 Mrd.) – viel Raum für Vervielfachung",
-     "Zukunftsthema: Erdbeobachtung",
-     "Verluste schrumpfen schnell (Nettomarge -87 % → -39 %)"
-    ],
-    "risks": [
-     "Mehr als 50 % unter dem 52-Wochen-Hoch – hohe Schwankungen",
-     "Sehr volatil (Beta 2.3)",
-     "Spekulativ: Totalverlust möglich – nur kleine Positionen"
-    ],
-    "fair_value": 7.7176,
-    "fair_low": 1.134,
-    "fair_high": 26.8632,
-    "valuation_method": "Wachstumsmodell: Umsatz 5 Jahre (Start max. 100 %), Wachstumschance hoch → Wachstum flacht langsam ab; reife Gewinnmarge, Exit-KGV 25 (optimistisch 40; pessimistisch 12 bei stockendem Wachstum und halber Marge), 12 % Mindestrendite",
-    "potential": -0.3109,
-    "potential_low": -0.8987,
-    "potential_high": 1.3985,
-    "risk": {
-     "level": 4,
-     "name": "Sehr hoch",
-     "points": 8,
-     "factors": [
-      "sehr volatil (Beta 2.3)",
-      "über 50 % unter dem Jahreshoch",
-      "macht Verluste",
-      "mittelgroßes Unternehmen",
-      "Wert schwer zu schätzen (große Spanne)"
-     ]
-    },
-    "theme": "Erdbeobachtung",
-    "upside": 1.6097,
-    "growth_chance": "Hoch",
-    "growth_points": "51/55",
-    "bagger": {
-     "low": 0.1714,
-     "base": 1.3416,
-     "high": 5.8842
-    },
-    "metrics": {
-     "Umsatzwachstum": "58 %",
-     "Bruttomarge": "55 %",
-     "KUV": "10.8",
-     "Marktkap.": "4.1 Mrd.",
-     "Insider": "1.2 %",
-     "Kursziel Analysten": "29.23"
-    },
-    "new_today": true
-   },
-   {
-    "symbol": "CRWV",
-    "name": "CoreWeave, Inc.",
-    "sector": "Technology",
-    "industry": "Software - Infrastructure",
-    "country": "United States",
-    "currency": "USD",
-    "price": 44.15,
-    "market_cap": 24552949760,
-    "summary": "CoreWeave, Inc. operates as a cloud infrastructure technology company in the United States, Denmark, Middle East and Asia Pacific. The company offers CoreWeave Cloud platform that comprises proprietary software and cloud services that deliver the automation and efficiency needed to manage complex artificial intelligence (AI) infrastructure at scale. It also offers data and storage solutions, such ",
-    "score": 74,
-    "label": "Hohes Bagger-Potenzial",
-    "criteria": [
-     {
-      "name": "Wachstumstempo",
-      "value": "168 %",
-      "points": 20,
-      "max": 20,
-      "hint": "Umsatzwachstum – ein Vervielfacher wächst > 30 % pro Jahr"
-     },
-     {
-      "name": "Wachstums-Beständigkeit",
-      "value": "3/3 Jahre gestiegen",
-      "points": 7,
-      "max": 10,
-      "hint": "Jedes Jahr mehr Umsatz, idealerweise schneller werdend"
-     },
-     {
-      "name": "Größe / Luft nach oben",
-      "value": "24.6 Mrd.",
-      "points": 8,
-      "max": 15,
-      "hint": "100-Bagger starten klein – ab 100 Mrd. wird 100x unrealistisch"
-     },
-     {
-      "name": "Skalierbarkeit (Bruttomarge)",
-      "value": "67 %",
-      "points": 7,
-      "max": 10,
-      "hint": "Jeder zusätzliche Umsatz bringt viel Gewinn"
-     },
-     {
-      "name": "Gründer/Insider-Anteil",
-      "value": "18.4 %",
-      "points": 10,
-      "max": 10,
-      "hint": "Mayer: Eigentümer-Manager mit eigenem Geld im Spiel"
-     },
-     {
-      "name": "Innovationskraft",
-      "value": "F&E – · KI-Cloud",
-      "points": 4,
-      "max": 10,
-      "hint": "Forschungsquote und Zukunftsthema"
-     },
-     {
-      "name": "Weg zur Profitabilität",
-      "value": "Marge -182 % → -23 %",
-      "points": 8,
-      "max": 10,
-      "hint": "Mit dem Wachstum sollten die Verluste schrumpfen"
-     },
-     {
-      "name": "Preis vs. Wachstum",
-      "value": "KUV 2.5 bei 168 % Wachstum",
+      "value": "KUV 21.7 bei 313 % Wachstum",
       "points": 10,
       "max": 10,
       "hint": "Nicht zu teuer einsteigen: KUV ÷ Wachstum in % klein"
      },
      {
       "name": "Finanzielle Reichweite",
-      "value": "mehr Schulden als Cash",
+      "value": "Geld reicht ~0.9 Jahre",
       "points": 0,
       "max": 5,
       "hint": "Genug Geld, um bis zur Profitabilität durchzuhalten"
      }
     ],
     "reasons": [
-     "Wächst den Umsatz um 168 % pro Jahr",
-     "Skalierbares Geschäftsmodell (Bruttomarge 67 %)",
-     "Insider halten 18 % – Management zieht mit den Aktionären an einem Strang",
-     "Zukunftsthema: KI-Cloud",
-     "Verluste schrumpfen schnell (Nettomarge -182 % → -23 %)",
-     "Günstig im Verhältnis zum Wachstum (KUV 2.5)"
+     "Wächst den Umsatz um 313 % pro Jahr",
+     "Wachstum beschleunigt sich (313 % zuletzt vs. 191 % im Schnitt)",
+     "Noch klein (Börsenwert 215.3 Mio.) – viel Raum für Vervielfachung",
+     "Zukunftsthema: Liefer-Roboter",
+     "Verluste schrumpfen schnell (Nettomarge -20075 % → -3835 %)",
+     "Günstig im Verhältnis zum Wachstum (KUV 21.7)"
     ],
     "risks": [
+     "Niedrige Bruttomarge (0 %) – Wachstum ist teuer erkauft",
      "Geld reicht nicht lange – Kapitalerhöhung (Verwässerung) wahrscheinlich",
      "Mehr als 50 % unter dem 52-Wochen-Hoch – hohe Schwankungen",
+     "Sehr volatil (Beta 2.9)",
      "Spekulativ: Totalverlust möglich – nur kleine Positionen"
     ],
-    "fair_value": 133.3278,
-    "fair_low": 0.0,
-    "fair_high": 540.2224,
-    "valuation_method": "Wachstumsmodell: Umsatz 5 Jahre (Start max. 100 %), Wachstumschance mittel → Wachstum flacht mittel ab; reife Gewinnmarge, Exit-KGV 25 (optimistisch 40; pessimistisch 12 bei stockendem Wachstum und halber Marge), 12 % Mindestrendite",
-    "potential": 2.0199,
-    "potential_low": -1.0,
-    "potential_high": 11.2361,
+    "fair_value": null,
+    "fair_low": null,
+    "fair_high": null,
+    "potential": null,
+    "potential_low": null,
+    "potential_high": null,
+    "valuation_method": "Nicht berechenbar: erst 9.9 Mio. Umsatz – der Wert hängt allein an künftigen Durchbrüchen (Produkt, Zulassung, Aufträge). Reine Wette auf die Innovation.",
     "risk": {
      "level": 4,
      "name": "Sehr hoch",
-     "points": 7,
+     "points": 10,
      "factors": [
+      "sehr volatil (Beta 2.9)",
       "über 50 % unter dem Jahreshoch",
-      "macht Verluste",
-      "hohe Verschuldung",
-      "mehr Schulden als Cash bei Verlusten",
+      "geringe Gewinnmarge",
+      "sehr hohe Bewertung",
+      "kaum Umsatz – Geschäftsmodell noch unbewiesen",
+      "kleines Unternehmen"
+     ]
+    },
+    "theme": "Liefer-Roboter",
+    "upside": 2.3401,
+    "growth_chance": "Hoch",
+    "growth_points": "48/55",
+    "bagger": null,
+    "metrics": {
+     "Umsatzwachstum": "313 %",
+     "Bruttomarge": "0 %",
+     "KUV": "21.7",
+     "Marktkap.": "215.3 Mio.",
+     "Insider": "5.9 %",
+     "Kursziel Analysten": "8.18"
+    },
+    "new_today": true
+   },
+   {
+    "symbol": "SOFI",
+    "name": "SoFi Technologies, Inc.",
+    "sector": "Financial Services",
+    "industry": "Credit Services",
+    "country": "United States",
+    "currency": "USD",
+    "price": 13.37,
+    "market_cap": 17352126464,
+    "summary": "SoFi Technologies, Inc. provides various financial services in the United States, Latin America, Canada, and Hong Kong. The company operates through three segments: Lending, Technology Platform, and Financial Services. It offers lending and financial services and products that allows its members to borrow, save, spend, invest, and protect money; and personal loans, student loans, home loans, and r",
+    "score": 72,
+    "label": "Hohes Bagger-Potenzial",
+    "criteria": [
+     {
+      "name": "Wachstumstempo",
+      "value": "44 %",
+      "points": 15,
+      "max": 20,
+      "hint": "Umsatzwachstum – ein Vervielfacher wächst > 30 % pro Jahr"
+     },
+     {
+      "name": "Wachstums-Beständigkeit",
+      "value": "3/3 Jahre gestiegen · beschleunigt",
+      "points": 10,
+      "max": 10,
+      "hint": "Jedes Jahr mehr Umsatz, idealerweise schneller werdend"
+     },
+     {
+      "name": "Größe / Luft nach oben",
+      "value": "17.4 Mrd.",
+      "points": 8,
+      "max": 15,
+      "hint": "100-Bagger starten klein – ab 100 Mrd. wird 100x unrealistisch"
+     },
+     {
+      "name": "Skalierbarkeit (Bruttomarge)",
+      "value": "84 %",
+      "points": 10,
+      "max": 10,
+      "hint": "Jeder zusätzliche Umsatz bringt viel Gewinn"
+     },
+     {
+      "name": "Gründer/Insider-Anteil",
+      "value": "1.4 %",
+      "points": 2,
+      "max": 10,
+      "hint": "Mayer: Eigentümer-Manager mit eigenem Geld im Spiel"
+     },
+     {
+      "name": "Innovationskraft",
+      "value": "F&E – · Digitalbank",
+      "points": 4,
+      "max": 10,
+      "hint": "Forschungsquote und Zukunftsthema"
+     },
+     {
+      "name": "Weg zur Profitabilität",
+      "value": "profitabel (13 % Nettomarge)",
+      "points": 10,
+      "max": 10,
+      "hint": "Mit dem Wachstum sollten die Verluste schrumpfen"
+     },
+     {
+      "name": "Preis vs. Wachstum",
+      "value": "KUV 3.7 bei 44 % Wachstum",
+      "points": 10,
+      "max": 10,
+      "hint": "Nicht zu teuer einsteigen: KUV ÷ Wachstum in % klein"
+     },
+     {
+      "name": "Finanzielle Reichweite",
+      "value": "profitabel · Cash 2.8 Mrd. / Schulden 4.0 Mrd.",
+      "points": 3,
+      "max": 5,
+      "hint": "Genug Geld, um bis zur Profitabilität durchzuhalten"
+     }
+    ],
+    "reasons": [
+     "Wächst den Umsatz um 44 % pro Jahr",
+     "Wachstum beschleunigt sich (44 % zuletzt vs. 32 % im Schnitt)",
+     "Skalierbares Geschäftsmodell (Bruttomarge 84 %)",
+     "Zukunftsthema: Digitalbank",
+     "Günstig im Verhältnis zum Wachstum (KUV 3.7)"
+    ],
+    "risks": [
+     "Mehr als 50 % unter dem 52-Wochen-Hoch – hohe Schwankungen",
+     "Sehr volatil (Beta 2.2)",
+     "Spekulativ: Totalverlust möglich – nur kleine Positionen"
+    ],
+    "fair_value": 31.8107,
+    "fair_low": 3.881,
+    "fair_high": 100.1197,
+    "valuation_method": "Wachstumsmodell: Umsatz 5 Jahre (Start max. 100 %), Wachstumschance mittel → Wachstum flacht mittel ab; reife Gewinnmarge, Exit-KGV 25 (optimistisch 40; pessimistisch 12 bei stockendem Wachstum und halber Marge), 12 % Mindestrendite",
+    "potential": 1.3793,
+    "potential_low": -0.7097,
+    "potential_high": 6.4884,
+    "risk": {
+     "level": 3,
+     "name": "Hoch",
+     "points": 5,
+     "factors": [
+      "sehr volatil (Beta 2.2)",
+      "über 50 % unter dem Jahreshoch",
       "Wert schwer zu schätzen (große Spanne)"
      ]
     },
-    "theme": "KI-Cloud",
-    "upside": 1.5922,
+    "theme": "Digitalbank",
+    "upside": 0.5377,
     "growth_chance": "Mittel",
-    "growth_points": "39/55",
+    "growth_points": "42/55",
     "bagger": {
-     "low": 0.0,
-     "base": 6.0265,
-     "high": 27.8113
+     "low": 0.5436,
+     "base": 4.4921,
+     "high": 16.301
     },
     "metrics": {
-     "Umsatzwachstum": "168 %",
-     "Bruttomarge": "67 %",
-     "KUV": "2.5",
-     "Marktkap.": "24.6 Mrd.",
-     "Insider": "18.4 %",
-     "Kursziel Analysten": "114.45"
+     "Umsatzwachstum": "44 %",
+     "Bruttomarge": "84 %",
+     "KUV": "3.7",
+     "Marktkap.": "17.4 Mrd.",
+     "Insider": "1.4 %",
+     "Kursziel Analysten": "20.56"
     },
     "new_today": true
    },
@@ -510,128 +632,6 @@
     "new_today": false
    },
    {
-    "symbol": "PATH",
-    "name": "UiPath, Inc.",
-    "sector": "Technology",
-    "industry": "Software - Infrastructure",
-    "country": "United States",
-    "currency": "USD",
-    "price": 12.65,
-    "market_cap": 6592615936,
-    "summary": "UiPath, Inc. provides an automation platform that offers a range of robotic process automation (RPA) solutions primarily in the United States, Romania, the United Kingdom, the Netherlands, and internationally. It offers the UiPath platform, an integrated enterprise software platform that enables AI agents, robots, people, and models to work together in coordinated workflows. The company's UiPath p",
-    "score": 71,
-    "label": "Hohes Bagger-Potenzial",
-    "criteria": [
-     {
-      "name": "Wachstumstempo",
-      "value": "13 %",
-      "points": 4,
-      "max": 20,
-      "hint": "Umsatzwachstum – ein Vervielfacher wächst > 30 % pro Jahr"
-     },
-     {
-      "name": "Wachstums-Beständigkeit",
-      "value": "3/3 Jahre gestiegen",
-      "points": 7,
-      "max": 10,
-      "hint": "Jedes Jahr mehr Umsatz, idealerweise schneller werdend"
-     },
-     {
-      "name": "Größe / Luft nach oben",
-      "value": "6.6 Mrd.",
-      "points": 12,
-      "max": 15,
-      "hint": "100-Bagger starten klein – ab 100 Mrd. wird 100x unrealistisch"
-     },
-     {
-      "name": "Skalierbarkeit (Bruttomarge)",
-      "value": "83 %",
-      "points": 10,
-      "max": 10,
-      "hint": "Jeder zusätzliche Umsatz bringt viel Gewinn"
-     },
-     {
-      "name": "Gründer/Insider-Anteil",
-      "value": "10.2 %",
-      "points": 6,
-      "max": 10,
-      "hint": "Mayer: Eigentümer-Manager mit eigenem Geld im Spiel"
-     },
-     {
-      "name": "Innovationskraft",
-      "value": "F&E 24 % · Automatisierung",
-      "points": 10,
-      "max": 10,
-      "hint": "Forschungsquote und Zukunftsthema"
-     },
-     {
-      "name": "Weg zur Profitabilität",
-      "value": "profitabel (18 % Nettomarge)",
-      "points": 10,
-      "max": 10,
-      "hint": "Mit dem Wachstum sollten die Verluste schrumpfen"
-     },
-     {
-      "name": "Preis vs. Wachstum",
-      "value": "KUV 3.8 bei 13 % Wachstum",
-      "points": 7,
-      "max": 10,
-      "hint": "Nicht zu teuer einsteigen: KUV ÷ Wachstum in % klein"
-     },
-     {
-      "name": "Finanzielle Reichweite",
-      "value": "profitabel · Cash 1.3 Mrd. / Schulden 79.8 Mio.",
-      "points": 5,
-      "max": 5,
-      "hint": "Genug Geld, um bis zur Profitabilität durchzuhalten"
-     }
-    ],
-    "reasons": [
-     "Noch klein (Börsenwert 6.6 Mrd.) – viel Raum für Vervielfachung",
-     "Skalierbares Geschäftsmodell (Bruttomarge 83 %)",
-     "Insider halten 10 % – Management zieht mit den Aktionären an einem Strang",
-     "Zukunftsthema: Automatisierung"
-    ],
-    "risks": [
-     "Spekulativ: Totalverlust möglich – nur kleine Positionen"
-    ],
-    "fair_value": 18.054,
-    "fair_low": 4.4327,
-    "fair_high": 40.9932,
-    "valuation_method": "Wachstumsmodell: Umsatz 5 Jahre (Start max. 100 %), Wachstumschance mittel → Wachstum flacht mittel ab; reife Gewinnmarge, Exit-KGV 25 (optimistisch 40; pessimistisch 12 bei stockendem Wachstum und halber Marge), 12 % Mindestrendite",
-    "potential": 0.4272,
-    "potential_low": -0.6496,
-    "potential_high": 2.2406,
-    "risk": {
-     "level": 2,
-     "name": "Mittel",
-     "points": 3,
-     "factors": [
-      "über 30 % unter dem Jahreshoch",
-      "mittelgroßes Unternehmen",
-      "Wert schwer zu schätzen (große Spanne)"
-     ]
-    },
-    "theme": "Automatisierung",
-    "upside": 0.2178,
-    "growth_chance": "Mittel",
-    "growth_points": "36/55",
-    "bagger": {
-     "low": 0.6315,
-     "base": 2.6204,
-     "high": 7.1566
-    },
-    "metrics": {
-     "Umsatzwachstum": "13 %",
-     "Bruttomarge": "83 %",
-     "KUV": "3.8",
-     "Marktkap.": "6.6 Mrd.",
-     "Insider": "10.2 %",
-     "Kursziel Analysten": "15.40"
-    },
-    "new_today": true
-   },
-   {
     "symbol": "PLTR",
     "name": "Palantir Technologies Inc.",
     "sector": "Technology",
@@ -753,7 +753,7 @@
      "Insider": "3.5 %",
      "Kursziel Analysten": "221.93"
     },
-    "new_today": true
+    "new_today": false
    }
   ],
   "ranking": [
@@ -1331,7 +1331,7 @@
     "symbol": "ARM",
     "name": "Arm Holdings plc",
     "score": 56,
-    "price": 171.55,
+    "price": 171.57,
     "currency": "USD",
     "label": "Spannend",
     "fair_value": 36.8389,
@@ -1617,661 +1617,6 @@
  "buffett": {
   "picks": [
    {
-    "symbol": "GOOGL",
-    "name": "Alphabet Inc.",
-    "sector": "Communication Services",
-    "industry": "Internet Content & Information",
-    "country": "United States",
-    "currency": "USD",
-    "price": 274.96,
-    "market_cap": 3380358152192,
-    "summary": "Alphabet Inc. offers various products and platforms in the United States, Europe, the Middle East, Africa, the Asia-Pacific, Canada, and Latin America. It operates through Google Services, Google Cloud, and Other Bets segments. The Google Services segment provides products and services, including ads, Android, Chrome, devices, Gmail, Google Drive, Google Maps, Google Photos, Google Play, Search, a",
-    "score": 100,
-    "label": "Starker Buffett-Kandidat",
-    "criteria": [
-     {
-      "name": "Eigenkapitalrendite Ø",
-      "value": "27 %",
-      "points": 12,
-      "max": 12,
-      "hint": "Mindestens 15 % (schwächstes Jahr 25 %)"
-     },
-     {
-      "name": "Gesamtkapitalrendite Ø (ROA)",
-      "value": "19.3 %",
-      "points": 10,
-      "max": 10,
-      "hint": "Mindestens 10 % – Gewinn im Verhältnis zum ganzen Vermögen"
-     },
-     {
-      "name": "Bruttomarge Ø",
-      "value": "57 %",
-      "points": 8,
-      "max": 8,
-      "hint": "Mindestens 40 % – Preissetzungsmacht"
-     },
-     {
-      "name": "Nettomarge Ø",
-      "value": "26 %",
-      "points": 8,
-      "max": 8,
-      "hint": "Mindestens 15 % bleiben als Gewinn übrig"
-     },
-     {
-      "name": "Stetiges Umsatzwachstum",
-      "value": "3/3 Jahre gestiegen · 12.5 % p. a.",
-      "points": 10,
-      "max": 10,
-      "hint": "Umsatz steigt Jahr für Jahr"
-     },
-     {
-      "name": "Gewinnwachstum",
-      "value": "3/3 Jahre gestiegen · 20.3 % p. a.",
-      "points": 10,
-      "max": 10,
-      "hint": "Jedes Jahr Gewinn, Tendenz steigend"
-     },
-     {
-      "name": "Cashflow stets positiv",
-      "value": "4/4 Jahre positiv",
-      "points": 10,
-      "max": 10,
-      "hint": "Free Cashflow / Owner Earnings in jedem Jahr positiv"
-     },
-     {
-      "name": "Verschuldung (Debt/Equity)",
-      "value": "0.22",
-      "points": 5,
-      "max": 5,
-      "hint": "Ideal < 0,5"
-     },
-     {
-      "name": "KGV",
-      "value": "14.4",
-      "points": 10,
-      "max": 10,
-      "hint": "Ideal ≤ 15, höchstens 25"
-     },
-     {
-      "name": "Sicherheitsmarge (Owner Earnings)",
-      "value": "Kurs 46 % unter innerem Wert",
-      "points": 17,
-      "max": 17,
-      "hint": "Owner-Earnings-Rendite 4.0 % · innerer Wert ≈ 402.71 USD"
-     }
-    ],
-    "reasons": [
-     "Eigenkapitalrendite im Schnitt 27 % – Zeichen für einen Burggraben",
-     "Gesamtkapitalrendite im Schnitt 19 % – arbeitet mit wenig Kapital sehr profitabel",
-     "Gute Margen: brutto 57 %, netto 26 %",
-     "Umsatz in jedem der letzten 3 Jahre gestiegen (12.5 % p. a.)",
-     "Gewinn in jedem der letzten 3 Jahre gestiegen (20.3 % p. a.)",
-     "In allen 4 Jahren positiver Free Cashflow",
-     "Günstiges KGV von 14.4",
-     "Sicherheitsmarge von 32 %: Kurs liegt klar unter dem inneren Wert"
-    ],
-    "risks": [],
-    "fair_value": 402.7054,
-    "fair_low": 264.051,
-    "fair_high": 574.0247,
-    "valuation_method": "DCF auf Owner Earnings (133.7 Mrd./Jahr, letzte 12 Monate): 15 % Wachstum (Historie 13 %, Analysten 23 %) für 5 Jahre, dann abflachend auf 3 %, 8.5 % Mindestrendite (Risiko niedrig)",
-    "potential": 0.4646,
-    "potential_low": -0.0397,
-    "potential_high": 1.0877,
-    "risk": {
-     "level": 1,
-     "name": "Niedrig",
-     "points": 1,
-     "factors": [
-      "über 30 % unter dem Jahreshoch"
-     ]
-    },
-    "intrinsic_value": 402.7054,
-    "margin_of_safety": 0.3172,
-    "owner_earnings": 133742130000.0,
-    "owner_earnings_yield": 0.0396,
-    "rules": [
-     {
-      "name": "Eigenkapitalrendite Ø ≥ 15 %",
-      "ok": true
-     },
-     {
-      "name": "Gesamtkapitalrendite Ø ≥ 10 %",
-      "ok": true
-     },
-     {
-      "name": "Bruttomarge ≥ 40 %",
-      "ok": true
-     },
-     {
-      "name": "Nettomarge Ø ≥ 15 %",
-      "ok": true
-     },
-     {
-      "name": "Umsatz stetig wachsend",
-      "ok": true
-     },
-     {
-      "name": "Gewinn wachsend",
-      "ok": true
-     },
-     {
-      "name": "Cashflow jedes Jahr positiv",
-      "ok": true
-     },
-     {
-      "name": "KGV ≤ 25",
-      "ok": true
-     },
-     {
-      "name": "Kurs unter innerem Wert",
-      "ok": true
-     }
-    ],
-    "rules_met": "9/9",
-    "metrics": {
-     "KGV": "14.4",
-     "ROE Ø": "27 %",
-     "ROA Ø": "19 %",
-     "Bruttomarge": "57 %",
-     "Nettomarge": "26 %",
-     "Owner Earn. Rendite": "4.0 %"
-    },
-    "new_today": false
-   },
-   {
-    "symbol": "ZTS",
-    "name": "Zoetis Inc.",
-    "sector": "Healthcare",
-    "industry": "Drug Manufacturers - Specialty & Generic",
-    "country": "United States",
-    "currency": "USD",
-    "price": 82.45,
-    "market_cap": 33500766208,
-    "summary": "Zoetis Inc. engages in the discovery, development, manufacture, and commercialization of medicines, vaccines, diagnostic products and services, biodevices, genetic tests, and precision animal health solutions for the animal health industry in the United States and internationally. The company commercializes products primarily across companion animals comprising dogs, cats, and horses; and species,",
-    "score": 95,
-    "label": "Starker Buffett-Kandidat",
-    "criteria": [
-     {
-      "name": "Eigenkapitalrendite Ø",
-      "value": "59 %",
-      "points": 12,
-      "max": 12,
-      "hint": "Mindestens 15 % (schwächstes Jahr 47 %)"
-     },
-     {
-      "name": "Gesamtkapitalrendite Ø (ROA)",
-      "value": "16.9 %",
-      "points": 10,
-      "max": 10,
-      "hint": "Mindestens 10 % – Gewinn im Verhältnis zum ganzen Vermögen"
-     },
-     {
-      "name": "Bruttomarge Ø",
-      "value": "71 %",
-      "points": 8,
-      "max": 8,
-      "hint": "Mindestens 40 % – Preissetzungsmacht"
-     },
-     {
-      "name": "Nettomarge Ø",
-      "value": "28 %",
-      "points": 8,
-      "max": 8,
-      "hint": "Mindestens 15 % bleiben als Gewinn übrig"
-     },
-     {
-      "name": "Stetiges Umsatzwachstum",
-      "value": "3/3 Jahre gestiegen · 5.4 % p. a.",
-      "points": 10,
-      "max": 10,
-      "hint": "Umsatz steigt Jahr für Jahr"
-     },
-     {
-      "name": "Gewinnwachstum",
-      "value": "3/3 Jahre gestiegen · 7.7 % p. a.",
-      "points": 10,
-      "max": 10,
-      "hint": "Jedes Jahr Gewinn, Tendenz steigend"
-     },
-     {
-      "name": "Cashflow stets positiv",
-      "value": "4/4 Jahre positiv",
-      "points": 10,
-      "max": 10,
-      "hint": "Free Cashflow / Owner Earnings in jedem Jahr positiv"
-     },
-     {
-      "name": "Verschuldung (Debt/Equity)",
-      "value": "2.80",
-      "points": 0,
-      "max": 5,
-      "hint": "Ideal < 0,5"
-     },
-     {
-      "name": "KGV",
-      "value": "14.0",
-      "points": 10,
-      "max": 10,
-      "hint": "Ideal ≤ 15, höchstens 25"
-     },
-     {
-      "name": "Sicherheitsmarge (Owner Earnings)",
-      "value": "Kurs 47 % unter innerem Wert",
-      "points": 17,
-      "max": 17,
-      "hint": "Owner-Earnings-Rendite 8.0 % · innerer Wert ≈ 120.87 USD"
-     }
-    ],
-    "reasons": [
-     "Eigenkapitalrendite im Schnitt 59 % – Zeichen für einen Burggraben",
-     "Gesamtkapitalrendite im Schnitt 17 % – arbeitet mit wenig Kapital sehr profitabel",
-     "Gute Margen: brutto 71 %, netto 28 %",
-     "Umsatz in jedem der letzten 3 Jahre gestiegen (5.4 % p. a.)",
-     "Gewinn in jedem der letzten 3 Jahre gestiegen (7.7 % p. a.)",
-     "In allen 4 Jahren positiver Free Cashflow",
-     "Günstiges KGV von 14.0",
-     "Sicherheitsmarge von 32 %: Kurs liegt klar unter dem inneren Wert",
-     "Owner-Earnings-Rendite von 8.0 % – wie eine Anleihe mit wachsendem Kupon",
-     "Zahlt 2.6 % Dividende"
-    ],
-    "risks": [
-     "Hohe Verschuldung bzw. negatives Eigenkapital"
-    ],
-    "fair_value": 120.8742,
-    "fair_low": 105.6833,
-    "fair_high": 145.1061,
-    "valuation_method": "DCF auf Owner Earnings (2.7 Mrd./Jahr, letzte 12 Monate): 4 % Wachstum (Historie 5 %, Analysten 1 %) für 5 Jahre, dann abflachend auf 3 %, 9.0 % Mindestrendite (Risiko mittel)",
-    "potential": 0.466,
-    "potential_low": 0.2818,
-    "potential_high": 0.7599,
-    "risk": {
-     "level": 2,
-     "name": "Mittel",
-     "points": 2,
-     "factors": [
-      "über 30 % unter dem Jahreshoch",
-      "hohe Verschuldung"
-     ]
-    },
-    "intrinsic_value": 120.8742,
-    "margin_of_safety": 0.3179,
-    "owner_earnings": 2694560000.0,
-    "owner_earnings_yield": 0.0804,
-    "rules": [
-     {
-      "name": "Eigenkapitalrendite Ø ≥ 15 %",
-      "ok": true
-     },
-     {
-      "name": "Gesamtkapitalrendite Ø ≥ 10 %",
-      "ok": true
-     },
-     {
-      "name": "Bruttomarge ≥ 40 %",
-      "ok": true
-     },
-     {
-      "name": "Nettomarge Ø ≥ 15 %",
-      "ok": true
-     },
-     {
-      "name": "Umsatz stetig wachsend",
-      "ok": true
-     },
-     {
-      "name": "Gewinn wachsend",
-      "ok": true
-     },
-     {
-      "name": "Cashflow jedes Jahr positiv",
-      "ok": true
-     },
-     {
-      "name": "KGV ≤ 25",
-      "ok": true
-     },
-     {
-      "name": "Kurs unter innerem Wert",
-      "ok": true
-     }
-    ],
-    "rules_met": "9/9",
-    "metrics": {
-     "KGV": "14.0",
-     "ROE Ø": "59 %",
-     "ROA Ø": "17 %",
-     "Bruttomarge": "71 %",
-     "Nettomarge": "28 %",
-     "Owner Earn. Rendite": "8.0 %"
-    },
-    "new_today": true
-   },
-   {
-    "symbol": "NVO",
-    "name": "Novo Nordisk A/S",
-    "sector": "Healthcare",
-    "industry": "Drug Manufacturers - General",
-    "country": "Denmark",
-    "currency": "USD",
-    "price": 41.07,
-    "market_cap": 180964474880,
-    "summary": "Novo Nordisk A/S, together with its subsidiaries, engages in the research and development, manufacture, and distribution of pharmaceutical products. It operates through two segments, Obesity and Diabetes Care, and Rare Disease. The Obesity and Diabetes care segment provides products for diabetes, obesity, cardiovascular, and other emerging therapy areas. The Rare Disease segment offers products in",
-    "score": 94,
-    "label": "Starker Buffett-Kandidat",
-    "criteria": [
-     {
-      "name": "Eigenkapitalrendite Ø",
-      "value": "68 %",
-      "points": 12,
-      "max": 12,
-      "hint": "Mindestens 15 % (schwächstes Jahr 50 %)"
-     },
-     {
-      "name": "Gesamtkapitalrendite Ø (ROA)",
-      "value": "22.7 %",
-      "points": 10,
-      "max": 10,
-      "hint": "Mindestens 10 % – Gewinn im Verhältnis zum ganzen Vermögen"
-     },
-     {
-      "name": "Bruttomarge Ø",
-      "value": "84 %",
-      "points": 8,
-      "max": 8,
-      "hint": "Mindestens 40 % – Preissetzungsmacht"
-     },
-     {
-      "name": "Nettomarge Ø",
-      "value": "34 %",
-      "points": 8,
-      "max": 8,
-      "hint": "Mindestens 15 % bleiben als Gewinn übrig"
-     },
-     {
-      "name": "Stetiges Umsatzwachstum",
-      "value": "3/3 Jahre gestiegen · 20.4 % p. a.",
-      "points": 10,
-      "max": 10,
-      "hint": "Umsatz steigt Jahr für Jahr"
-     },
-     {
-      "name": "Gewinnwachstum",
-      "value": "2/3 Jahre gestiegen · 17.8 % p. a.",
-      "points": 6,
-      "max": 10,
-      "hint": "Jedes Jahr Gewinn, Tendenz steigend"
-     },
-     {
-      "name": "Cashflow stets positiv",
-      "value": "4/4 Jahre positiv",
-      "points": 10,
-      "max": 10,
-      "hint": "Free Cashflow / Owner Earnings in jedem Jahr positiv"
-     },
-     {
-      "name": "Verschuldung (Debt/Equity)",
-      "value": "0.62",
-      "points": 3,
-      "max": 5,
-      "hint": "Ideal < 0,5"
-     },
-     {
-      "name": "KGV",
-      "value": "10.4",
-      "points": 10,
-      "max": 10,
-      "hint": "Ideal ≤ 15, höchstens 25"
-     },
-     {
-      "name": "Sicherheitsmarge (Owner Earnings)",
-      "value": "Kurs 161 % unter innerem Wert",
-      "points": 17,
-      "max": 17,
-      "hint": "Owner-Earnings-Rendite 9.2 % · innerer Wert ≈ 107.25 USD"
-     }
-    ],
-    "reasons": [
-     "Eigenkapitalrendite im Schnitt 68 % – Zeichen für einen Burggraben",
-     "Gesamtkapitalrendite im Schnitt 23 % – arbeitet mit wenig Kapital sehr profitabel",
-     "Gute Margen: brutto 84 %, netto 34 %",
-     "Umsatz in jedem der letzten 3 Jahre gestiegen (20.4 % p. a.)",
-     "In allen 4 Jahren positiver Free Cashflow",
-     "Günstiges KGV von 10.4",
-     "Sicherheitsmarge von 62 %: Kurs liegt klar unter dem inneren Wert",
-     "Owner-Earnings-Rendite von 9.2 % – wie eine Anleihe mit wachsendem Kupon",
-     "Zahlt 4.4 % Dividende"
-    ],
-    "risks": [],
-    "fair_value": 107.2532,
-    "fair_low": 76.5671,
-    "fair_high": 145.84,
-    "valuation_method": "DCF auf Owner Earnings (16.6 Mrd./Jahr, letzte 12 Monate): 12 % Wachstum (Historie 18 %, Analysten 5 %) für 5 Jahre, dann abflachend auf 3 %, 9.0 % Mindestrendite (Risiko mittel)",
-    "potential": 1.6115,
-    "potential_low": 0.8643,
-    "potential_high": 2.551,
-    "risk": {
-     "level": 2,
-     "name": "Mittel",
-     "points": 2,
-     "factors": [
-      "über 30 % unter dem Jahreshoch",
-      "Analysten erwarten Gewinnrückgang (-11 %)"
-     ]
-    },
-    "intrinsic_value": 107.2532,
-    "margin_of_safety": 0.6171,
-    "owner_earnings": 16560630385.8161,
-    "owner_earnings_yield": 0.0915,
-    "rules": [
-     {
-      "name": "Eigenkapitalrendite Ø ≥ 15 %",
-      "ok": true
-     },
-     {
-      "name": "Gesamtkapitalrendite Ø ≥ 10 %",
-      "ok": true
-     },
-     {
-      "name": "Bruttomarge ≥ 40 %",
-      "ok": true
-     },
-     {
-      "name": "Nettomarge Ø ≥ 15 %",
-      "ok": true
-     },
-     {
-      "name": "Umsatz stetig wachsend",
-      "ok": true
-     },
-     {
-      "name": "Gewinn wachsend",
-      "ok": true
-     },
-     {
-      "name": "Cashflow jedes Jahr positiv",
-      "ok": true
-     },
-     {
-      "name": "KGV ≤ 25",
-      "ok": true
-     },
-     {
-      "name": "Kurs unter innerem Wert",
-      "ok": true
-     }
-    ],
-    "rules_met": "9/9",
-    "metrics": {
-     "KGV": "10.4",
-     "ROE Ø": "68 %",
-     "ROA Ø": "23 %",
-     "Bruttomarge": "84 %",
-     "Nettomarge": "34 %",
-     "Owner Earn. Rendite": "9.2 %"
-    },
-    "new_today": false
-   },
-   {
-    "symbol": "META",
-    "name": "Meta Platforms, Inc.",
-    "sector": "Communication Services",
-    "industry": "Internet Content & Information",
-    "country": "United States",
-    "currency": "USD",
-    "price": 628.96,
-    "market_cap": 1607773454336,
-    "summary": "Meta Platforms, Inc. engages in the development of products that enable people to connect and share with friends and family through mobile devices, personal computers, virtual reality (VR) headsets, and AI glasses in the United States, Canada, Europe, Asia-Pacific, and internationally. It operates through two segments, Family of Apps (FoA) and Reality Labs (RL). The FoA segment offers Facebook, wh",
-    "score": 90,
-    "label": "Starker Buffett-Kandidat",
-    "criteria": [
-     {
-      "name": "Eigenkapitalrendite Ø",
-      "value": "27 %",
-      "points": 12,
-      "max": 12,
-      "hint": "Mindestens 15 % (schwächstes Jahr 19 %)"
-     },
-     {
-      "name": "Gesamtkapitalrendite Ø (ROA)",
-      "value": "17.2 %",
-      "points": 10,
-      "max": 10,
-      "hint": "Mindestens 10 % – Gewinn im Verhältnis zum ganzen Vermögen"
-     },
-     {
-      "name": "Bruttomarge Ø",
-      "value": "81 %",
-      "points": 8,
-      "max": 8,
-      "hint": "Mindestens 40 % – Preissetzungsmacht"
-     },
-     {
-      "name": "Nettomarge Ø",
-      "value": "29 %",
-      "points": 8,
-      "max": 8,
-      "hint": "Mindestens 15 % bleiben als Gewinn übrig"
-     },
-     {
-      "name": "Stetiges Umsatzwachstum",
-      "value": "3/3 Jahre gestiegen · 19.9 % p. a.",
-      "points": 10,
-      "max": 10,
-      "hint": "Umsatz steigt Jahr für Jahr"
-     },
-     {
-      "name": "Gewinnwachstum",
-      "value": "2/3 Jahre gestiegen · 37.3 % p. a.",
-      "points": 6,
-      "max": 10,
-      "hint": "Jedes Jahr Gewinn, Tendenz steigend"
-     },
-     {
-      "name": "Cashflow stets positiv",
-      "value": "4/4 Jahre positiv",
-      "points": 10,
-      "max": 10,
-      "hint": "Free Cashflow / Owner Earnings in jedem Jahr positiv"
-     },
-     {
-      "name": "Verschuldung (Debt/Equity)",
-      "value": "0.42",
-      "points": 5,
-      "max": 5,
-      "hint": "Ideal < 0,5"
-     },
-     {
-      "name": "KGV",
-      "value": "20.8",
-      "points": 4,
-      "max": 10,
-      "hint": "Ideal ≤ 15, höchstens 25"
-     },
-     {
-      "name": "Sicherheitsmarge (Owner Earnings)",
-      "value": "Kurs 76 % unter innerem Wert",
-      "points": 17,
-      "max": 17,
-      "hint": "Owner-Earnings-Rendite 4.8 % · innerer Wert ≈ 1106.40 USD"
-     }
-    ],
-    "reasons": [
-     "Eigenkapitalrendite im Schnitt 27 % – Zeichen für einen Burggraben",
-     "Gesamtkapitalrendite im Schnitt 17 % – arbeitet mit wenig Kapital sehr profitabel",
-     "Gute Margen: brutto 81 %, netto 29 %",
-     "Umsatz in jedem der letzten 3 Jahre gestiegen (19.9 % p. a.)",
-     "In allen 4 Jahren positiver Free Cashflow",
-     "Sicherheitsmarge von 43 %: Kurs liegt klar unter dem inneren Wert"
-    ],
-    "risks": [],
-    "fair_value": 1106.4025,
-    "fair_low": 725.4599,
-    "fair_high": 1577.0891,
-    "valuation_method": "DCF auf Owner Earnings (76.4 Mrd./Jahr, letzte 12 Monate): 15 % Wachstum (Historie 20 %, Analysten 16 %) für 5 Jahre, dann abflachend auf 3 %, 8.5 % Mindestrendite (Risiko niedrig)",
-    "potential": 0.7591,
-    "potential_low": 0.1534,
-    "potential_high": 1.5075,
-    "risk": {
-     "level": 1,
-     "name": "Niedrig",
-     "points": 0,
-     "factors": []
-    },
-    "intrinsic_value": 1106.4025,
-    "margin_of_safety": 0.4315,
-    "owner_earnings": 76401610000.0,
-    "owner_earnings_yield": 0.0475,
-    "rules": [
-     {
-      "name": "Eigenkapitalrendite Ø ≥ 15 %",
-      "ok": true
-     },
-     {
-      "name": "Gesamtkapitalrendite Ø ≥ 10 %",
-      "ok": true
-     },
-     {
-      "name": "Bruttomarge ≥ 40 %",
-      "ok": true
-     },
-     {
-      "name": "Nettomarge Ø ≥ 15 %",
-      "ok": true
-     },
-     {
-      "name": "Umsatz stetig wachsend",
-      "ok": true
-     },
-     {
-      "name": "Gewinn wachsend",
-      "ok": true
-     },
-     {
-      "name": "Cashflow jedes Jahr positiv",
-      "ok": true
-     },
-     {
-      "name": "KGV ≤ 25",
-      "ok": true
-     },
-     {
-      "name": "Kurs unter innerem Wert",
-      "ok": true
-     }
-    ],
-    "rules_met": "9/9",
-    "metrics": {
-     "KGV": "20.8",
-     "ROE Ø": "27 %",
-     "ROA Ø": "17 %",
-     "Bruttomarge": "81 %",
-     "Nettomarge": "29 %",
-     "Owner Earn. Rendite": "4.8 %"
-    },
-    "new_today": true
-   },
-   {
     "symbol": "ACN",
     "name": "Accenture plc",
     "sector": "Technology",
@@ -2342,17 +1687,17 @@
      },
      {
       "name": "KGV",
-      "value": "17.8",
+      "value": "17.7",
       "points": 7,
       "max": 10,
       "hint": "Ideal ≤ 15, höchstens 25"
      },
      {
       "name": "Sicherheitsmarge (Owner Earnings)",
-      "value": "Kurs 49 % unter innerem Wert",
+      "value": "Kurs 48 % unter innerem Wert",
       "points": 17,
       "max": 17,
-      "hint": "Owner-Earnings-Rendite 6.7 % · innerer Wert ≈ 360.71 USD"
+      "hint": "Owner-Earnings-Rendite 6.7 % · innerer Wert ≈ 356.79 USD"
      }
     ],
     "reasons": [
@@ -2361,26 +1706,26 @@
      "Umsatz in jedem der letzten 3 Jahre gestiegen (5.0 % p. a.)",
      "Gewinn in jedem der letzten 3 Jahre gestiegen (6.8 % p. a.)",
      "In allen 4 Jahren positiver Free Cashflow",
-     "Sicherheitsmarge von 33 %: Kurs liegt klar unter dem inneren Wert",
+     "Sicherheitsmarge von 32 %: Kurs liegt klar unter dem inneren Wert",
      "Owner-Earnings-Rendite von 6.7 % – wie eine Anleihe mit wachsendem Kupon",
      "Zahlt 2.8 % Dividende"
     ],
     "risks": [],
-    "fair_value": 360.7107,
-    "fair_low": 303.9964,
-    "fair_high": 447.1515,
-    "valuation_method": "DCF auf Owner Earnings (9.6 Mrd./Jahr, letzte 12 Monate): 6 % Wachstum (Historie 5 %, Analysten 8 %) für 5 Jahre, dann abflachend auf 3 %, 8.5 % Mindestrendite (Risiko niedrig)",
-    "potential": 0.4915,
-    "potential_low": 0.257,
-    "potential_high": 0.849,
+    "fair_value": 356.7905,
+    "fair_low": 301.762,
+    "fair_high": 440.9351,
+    "valuation_method": "DCF auf Owner Earnings (9.6 Mrd./Jahr, letzte 12 Monate): 6 % Wachstum (Historie 5 %, Analysten 7 %) für 5 Jahre, dann abflachend auf 3 %, 8.5 % Mindestrendite (Risiko niedrig)",
+    "potential": 0.4753,
+    "potential_low": 0.2478,
+    "potential_high": 0.8233,
     "risk": {
      "level": 1,
      "name": "Niedrig",
      "points": 0,
      "factors": []
     },
-    "intrinsic_value": 360.7107,
-    "margin_of_safety": 0.3295,
+    "intrinsic_value": 356.7905,
+    "margin_of_safety": 0.3222,
     "owner_earnings": 9635782943.7914,
     "owner_earnings_yield": 0.0674,
     "rules": [
@@ -2423,7 +1768,7 @@
     ],
     "rules_met": "7/9",
     "metrics": {
-     "KGV": "17.8",
+     "KGV": "17.7",
      "ROE Ø": "26 %",
      "ROA Ø": "13 %",
      "Bruttomarge": "32 %",
@@ -2433,57 +1778,57 @@
     "new_today": false
    },
    {
-    "symbol": "ROL",
-    "name": "Rollins, Inc.",
-    "sector": "Consumer Cyclical",
-    "industry": "Personal Services",
+    "symbol": "QCOM",
+    "name": "QUALCOMM Incorporated",
+    "sector": "Technology",
+    "industry": "Semiconductors",
     "country": "United States",
     "currency": "USD",
-    "price": 38.37,
-    "market_cap": 18342596608,
-    "summary": "Rollins, Inc., through its subsidiaries, provides pest and wildlife control services and protection to residential and commercial customers in the United States and internationally. The company offers pest control services to residential properties protecting from common pests, including rodents, insects, and wildlife. It also provides workplace pest control solutions for customers across various ",
-    "score": 74,
-    "label": "Top-Firma, aber zu teuer",
+    "price": 179.27,
+    "market_cap": 191818907648,
+    "summary": "QUALCOMM Incorporated engages in the development and commercialization of foundational technologies for the wireless industry in China, the United States, South Korea, and internationally. It operates through three segments: Qualcomm CDMA Technologies (QCT); Qualcomm Technology Licensing (QTL); and Qualcomm Strategic Initiatives (QSI). The QCT segment develops and supplies integrated circuits and ",
+    "score": 85,
+    "label": "Starker Buffett-Kandidat",
     "criteria": [
      {
       "name": "Eigenkapitalrendite Ø",
-      "value": "35 %",
+      "value": "36 %",
       "points": 12,
       "max": 12,
-      "hint": "Mindestens 15 % (schwächstes Jahr 29 %)"
+      "hint": "Mindestens 15 % (schwächstes Jahr 25 %)"
      },
      {
       "name": "Gesamtkapitalrendite Ø (ROA)",
-      "value": "16.9 %",
+      "value": "16.6 %",
       "points": 10,
       "max": 10,
       "hint": "Mindestens 10 % – Gewinn im Verhältnis zum ganzen Vermögen"
      },
      {
       "name": "Bruttomarge Ø",
-      "value": "52 %",
+      "value": "55 %",
       "points": 8,
       "max": 8,
       "hint": "Mindestens 40 % – Preissetzungsmacht"
      },
      {
       "name": "Nettomarge Ø",
-      "value": "14 %",
-      "points": 3,
+      "value": "23 %",
+      "points": 8,
       "max": 8,
       "hint": "Mindestens 15 % bleiben als Gewinn übrig"
      },
      {
       "name": "Stetiges Umsatzwachstum",
-      "value": "3/3 Jahre gestiegen · 11.7 % p. a.",
-      "points": 10,
+      "value": "2/3 Jahre gestiegen · 6.4 % p. a.",
+      "points": 5,
       "max": 10,
       "hint": "Umsatz steigt Jahr für Jahr"
      },
      {
       "name": "Gewinnwachstum",
-      "value": "3/3 Jahre gestiegen · 12.6 % p. a.",
-      "points": 10,
+      "value": "2/3 Jahre gestiegen · 18.3 % p. a.",
+      "points": 6,
       "max": 10,
       "hint": "Jedes Jahr Gewinn, Tendenz steigend"
      },
@@ -2496,56 +1841,57 @@
      },
      {
       "name": "Verschuldung (Debt/Equity)",
-      "value": "0.81",
+      "value": "0.53",
       "points": 3,
       "max": 5,
       "hint": "Ideal < 0,5"
      },
      {
       "name": "KGV",
-      "value": "35.2",
-      "points": 0,
+      "value": "14.1",
+      "points": 10,
       "max": 10,
       "hint": "Ideal ≤ 15, höchstens 25"
      },
      {
       "name": "Sicherheitsmarge (Owner Earnings)",
-      "value": "Kurs 7 % unter innerem Wert",
-      "points": 8,
+      "value": "Kurs 27 % unter innerem Wert",
+      "points": 13,
       "max": 17,
-      "hint": "Owner-Earnings-Rendite 3.4 % · innerer Wert ≈ 41.03 USD"
+      "hint": "Owner-Earnings-Rendite 6.8 % · innerer Wert ≈ 227.73 USD"
      }
     ],
     "reasons": [
-     "Eigenkapitalrendite im Schnitt 35 % – Zeichen für einen Burggraben",
+     "Eigenkapitalrendite im Schnitt 36 % – Zeichen für einen Burggraben",
      "Gesamtkapitalrendite im Schnitt 17 % – arbeitet mit wenig Kapital sehr profitabel",
-     "Umsatz in jedem der letzten 3 Jahre gestiegen (11.7 % p. a.)",
-     "Gewinn in jedem der letzten 3 Jahre gestiegen (12.6 % p. a.)",
+     "Gute Margen: brutto 55 %, netto 23 %",
      "In allen 4 Jahren positiver Free Cashflow",
+     "Günstiges KGV von 14.1",
+     "Sicherheitsmarge von 21 %: Kurs liegt klar unter dem inneren Wert",
+     "Owner-Earnings-Rendite von 6.8 % – wie eine Anleihe mit wachsendem Kupon",
      "Zahlt 2.1 % Dividende"
     ],
-    "risks": [
-     "KGV von 35.2 ist für Buffett zu hoch"
-    ],
-    "fair_value": 41.032,
-    "fair_low": 29.0978,
-    "fair_high": 56.0481,
-    "valuation_method": "DCF auf Owner Earnings (622.7 Mio./Jahr, letzte 12 Monate): 12 % Wachstum (Historie 12 %, Analysten 13 %) für 5 Jahre, dann abflachend auf 3 %, 8.5 % Mindestrendite (Risiko niedrig)",
-    "potential": 0.0694,
-    "potential_low": -0.2417,
-    "potential_high": 0.4607,
+    "risks": [],
+    "fair_value": 227.725,
+    "fair_low": 197.7494,
+    "fair_high": 274.9811,
+    "valuation_method": "DCF auf Owner Earnings (13.1 Mrd./Jahr, letzte 12 Monate): 4 % Wachstum (Historie 6 %, Analysten -0 %) für 5 Jahre, dann abflachend auf 3 %, 9.0 % Mindestrendite (Risiko mittel)",
+    "potential": 0.2703,
+    "potential_low": 0.1031,
+    "potential_high": 0.5339,
     "risk": {
-     "level": 1,
-     "name": "Niedrig",
-     "points": 1,
+     "level": 2,
+     "name": "Mittel",
+     "points": 2,
      "factors": [
+      "schwankungsfreudig (Beta 1.8)",
       "über 30 % unter dem Jahreshoch"
      ]
     },
-    "intrinsic_value": 41.032,
-    "margin_of_safety": 0.0649,
-    "owner_earnings": 622665909.9648,
-    "owner_earnings_yield": 0.0339,
+    "intrinsic_value": 227.725,
+    "margin_of_safety": 0.2128,
+    "owner_earnings": 13097700000.0,
+    "owner_earnings_yield": 0.0683,
     "rules": [
      {
       "name": "Eigenkapitalrendite Ø ≥ 15 %",
@@ -2561,7 +1907,326 @@
      },
      {
       "name": "Nettomarge Ø ≥ 15 %",
-      "ok": false
+      "ok": true
+     },
+     {
+      "name": "Umsatz stetig wachsend",
+      "ok": true
+     },
+     {
+      "name": "Gewinn wachsend",
+      "ok": true
+     },
+     {
+      "name": "Cashflow jedes Jahr positiv",
+      "ok": true
+     },
+     {
+      "name": "KGV ≤ 25",
+      "ok": true
+     },
+     {
+      "name": "Kurs unter innerem Wert",
+      "ok": true
+     }
+    ],
+    "rules_met": "9/9",
+    "metrics": {
+     "KGV": "14.1",
+     "ROE Ø": "36 %",
+     "ROA Ø": "17 %",
+     "Bruttomarge": "55 %",
+     "Nettomarge": "23 %",
+     "Owner Earn. Rendite": "6.8 %"
+    },
+    "new_today": true
+   },
+   {
+    "symbol": "TSM",
+    "name": "Taiwan Semiconductor Manufacturing Company Limited",
+    "sector": "Technology",
+    "industry": "Semiconductors",
+    "country": "Taiwan",
+    "currency": "USD",
+    "price": 353.34,
+    "market_cap": 1832588279808,
+    "summary": "Taiwan Semiconductor Manufacturing Company Limited, together with its subsidiaries, manufactures, packages, tests, and sells integrated circuits and other semiconductor devices in Taiwan, China, Europe, the Middle East, Africa, Japan, the United States, and internationally. It provides various wafer fabrication processes, such as processes to manufacture complementary metal- oxide-semiconductor (C",
+    "score": 85,
+    "label": "Starker Buffett-Kandidat",
+    "criteria": [
+     {
+      "name": "Eigenkapitalrendite Ø",
+      "value": "29 %",
+      "points": 12,
+      "max": 12,
+      "hint": "Mindestens 15 % (schwächstes Jahr 25 %)"
+     },
+     {
+      "name": "Gesamtkapitalrendite Ø (ROA)",
+      "value": "18.5 %",
+      "points": 10,
+      "max": 10,
+      "hint": "Mindestens 10 % – Gewinn im Verhältnis zum ganzen Vermögen"
+     },
+     {
+      "name": "Bruttomarge Ø",
+      "value": "57 %",
+      "points": 8,
+      "max": 8,
+      "hint": "Mindestens 40 % – Preissetzungsmacht"
+     },
+     {
+      "name": "Nettomarge Ø",
+      "value": "42 %",
+      "points": 8,
+      "max": 8,
+      "hint": "Mindestens 15 % bleiben als Gewinn übrig"
+     },
+     {
+      "name": "Stetiges Umsatzwachstum",
+      "value": "2/3 Jahre gestiegen · 18.9 % p. a.",
+      "points": 5,
+      "max": 10,
+      "hint": "Umsatz steigt Jahr für Jahr"
+     },
+     {
+      "name": "Gewinnwachstum",
+      "value": "2/3 Jahre gestiegen · 19.6 % p. a.",
+      "points": 6,
+      "max": 10,
+      "hint": "Jedes Jahr Gewinn, Tendenz steigend"
+     },
+     {
+      "name": "Cashflow stets positiv",
+      "value": "4/4 Jahre positiv",
+      "points": 10,
+      "max": 10,
+      "hint": "Free Cashflow / Owner Earnings in jedem Jahr positiv"
+     },
+     {
+      "name": "Verschuldung (Debt/Equity)",
+      "value": "0.15",
+      "points": 5,
+      "max": 5,
+      "hint": "Ideal < 0,5"
+     },
+     {
+      "name": "KGV",
+      "value": "22.2",
+      "points": 4,
+      "max": 10,
+      "hint": "Ideal ≤ 15, höchstens 25"
+     },
+     {
+      "name": "Sicherheitsmarge (Owner Earnings)",
+      "value": "Kurs 52 % unter innerem Wert",
+      "points": 17,
+      "max": 17,
+      "hint": "Owner-Earnings-Rendite 4.1 % · innerer Wert ≈ 536.16 USD"
+     }
+    ],
+    "reasons": [
+     "Eigenkapitalrendite im Schnitt 29 % – Zeichen für einen Burggraben",
+     "Gesamtkapitalrendite im Schnitt 18 % – arbeitet mit wenig Kapital sehr profitabel",
+     "Gute Margen: brutto 57 %, netto 42 %",
+     "In allen 4 Jahren positiver Free Cashflow",
+     "Sicherheitsmarge von 34 %: Kurs liegt klar unter dem inneren Wert"
+    ],
+    "risks": [],
+    "fair_value": 536.1618,
+    "fair_low": 351.5573,
+    "fair_high": 764.2561,
+    "valuation_method": "DCF auf Owner Earnings (75.1 Mrd./Jahr, letzte 12 Monate): 15 % Wachstum (Historie 19 %, Analysten 25 %) für 5 Jahre, dann abflachend auf 3 %, 8.5 % Mindestrendite (Risiko niedrig)",
+    "potential": 0.5174,
+    "potential_low": -0.005,
+    "potential_high": 1.1629,
+    "risk": {
+     "level": 1,
+     "name": "Niedrig",
+     "points": 0,
+     "factors": []
+    },
+    "intrinsic_value": 536.1618,
+    "margin_of_safety": 0.341,
+    "owner_earnings": 75119983217.801,
+    "owner_earnings_yield": 0.041,
+    "rules": [
+     {
+      "name": "Eigenkapitalrendite Ø ≥ 15 %",
+      "ok": true
+     },
+     {
+      "name": "Gesamtkapitalrendite Ø ≥ 10 %",
+      "ok": true
+     },
+     {
+      "name": "Bruttomarge ≥ 40 %",
+      "ok": true
+     },
+     {
+      "name": "Nettomarge Ø ≥ 15 %",
+      "ok": true
+     },
+     {
+      "name": "Umsatz stetig wachsend",
+      "ok": true
+     },
+     {
+      "name": "Gewinn wachsend",
+      "ok": true
+     },
+     {
+      "name": "Cashflow jedes Jahr positiv",
+      "ok": true
+     },
+     {
+      "name": "KGV ≤ 25",
+      "ok": true
+     },
+     {
+      "name": "Kurs unter innerem Wert",
+      "ok": true
+     }
+    ],
+    "rules_met": "9/9",
+    "metrics": {
+     "KGV": "22.2",
+     "ROE Ø": "29 %",
+     "ROA Ø": "18 %",
+     "Bruttomarge": "57 %",
+     "Nettomarge": "42 %",
+     "Owner Earn. Rendite": "4.1 %"
+    },
+    "new_today": true
+   },
+   {
+    "symbol": "V",
+    "name": "Visa Inc.",
+    "sector": "Financial Services",
+    "industry": "Credit Services",
+    "country": "United States",
+    "currency": "USD",
+    "price": 429.56,
+    "market_cap": 801473101824,
+    "summary": "Visa Inc. operates as a payments technology company in the United States and internationally. It operates VisaNet, a transaction processing network that enables authorization, clearing, and settlement of payment transactions. The company also offers credit, debit, and prepaid card products; tap to pay, tokenization, and click to pay services; Visa Direct, a platform which facilitates money movemen",
+    "score": 79,
+    "label": "Top-Firma, aber zu teuer",
+    "criteria": [
+     {
+      "name": "Eigenkapitalrendite Ø",
+      "value": "55 %",
+      "points": 12,
+      "max": 12,
+      "hint": "Mindestens 15 % (schwächstes Jahr 45 %)"
+     },
+     {
+      "name": "Gesamtkapitalrendite Ø (ROA)",
+      "value": "21.8 %",
+      "points": 10,
+      "max": 10,
+      "hint": "Mindestens 10 % – Gewinn im Verhältnis zum ganzen Vermögen"
+     },
+     {
+      "name": "Bruttomarge Ø",
+      "value": "80 %",
+      "points": 8,
+      "max": 8,
+      "hint": "Mindestens 40 % – Preissetzungsmacht"
+     },
+     {
+      "name": "Nettomarge Ø",
+      "value": "53 %",
+      "points": 8,
+      "max": 8,
+      "hint": "Mindestens 15 % bleiben als Gewinn übrig"
+     },
+     {
+      "name": "Stetiges Umsatzwachstum",
+      "value": "3/3 Jahre gestiegen · 12.0 % p. a.",
+      "points": 10,
+      "max": 10,
+      "hint": "Umsatz steigt Jahr für Jahr"
+     },
+     {
+      "name": "Gewinnwachstum",
+      "value": "3/3 Jahre gestiegen · 11.7 % p. a.",
+      "points": 10,
+      "max": 10,
+      "hint": "Jedes Jahr Gewinn, Tendenz steigend"
+     },
+     {
+      "name": "Cashflow stets positiv",
+      "value": "4/4 Jahre positiv",
+      "points": 10,
+      "max": 10,
+      "hint": "Free Cashflow / Owner Earnings in jedem Jahr positiv"
+     },
+     {
+      "name": "Verschuldung (Debt/Equity)",
+      "value": "0.64",
+      "points": 3,
+      "max": 5,
+      "hint": "Ideal < 0,5"
+     },
+     {
+      "name": "KGV",
+      "value": "34.9",
+      "points": 0,
+      "max": 10,
+      "hint": "Ideal ≤ 15, höchstens 25"
+     },
+     {
+      "name": "Sicherheitsmarge (Owner Earnings)",
+      "value": "Kurs 10 % unter innerem Wert",
+      "points": 8,
+      "max": 17,
+      "hint": "Owner-Earnings-Rendite 3.0 % · innerer Wert ≈ 473.14 USD"
+     }
+    ],
+    "reasons": [
+     "Eigenkapitalrendite im Schnitt 55 % – Zeichen für einen Burggraben",
+     "Gesamtkapitalrendite im Schnitt 22 % – arbeitet mit wenig Kapital sehr profitabel",
+     "Gute Margen: brutto 80 %, netto 53 %",
+     "Umsatz in jedem der letzten 3 Jahre gestiegen (12.0 % p. a.)",
+     "Gewinn in jedem der letzten 3 Jahre gestiegen (11.7 % p. a.)",
+     "In allen 4 Jahren positiver Free Cashflow"
+    ],
+    "risks": [
+     "KGV von 34.9 ist für Buffett zu hoch"
+    ],
+    "fair_value": 473.1426,
+    "fair_low": 313.147,
+    "fair_high": 671.0368,
+    "valuation_method": "DCF auf Owner Earnings (24.3 Mrd./Jahr, letzte 12 Monate): 15 % Wachstum (Historie 12 %, Analysten 22 %) für 5 Jahre, dann abflachend auf 3 %, 8.5 % Mindestrendite (Risiko niedrig)",
+    "potential": 0.1015,
+    "potential_low": -0.271,
+    "potential_high": 0.5621,
+    "risk": {
+     "level": 1,
+     "name": "Niedrig",
+     "points": 0,
+     "factors": []
+    },
+    "intrinsic_value": 473.1426,
+    "margin_of_safety": 0.0921,
+    "owner_earnings": 24312170000.0,
+    "owner_earnings_yield": 0.0303,
+    "rules": [
+     {
+      "name": "Eigenkapitalrendite Ø ≥ 15 %",
+      "ok": true
+     },
+     {
+      "name": "Gesamtkapitalrendite Ø ≥ 10 %",
+      "ok": true
+     },
+     {
+      "name": "Bruttomarge ≥ 40 %",
+      "ok": true
+     },
+     {
+      "name": "Nettomarge Ø ≥ 15 %",
+      "ok": true
      },
      {
       "name": "Umsatz stetig wachsend",
@@ -2584,16 +2249,341 @@
       "ok": true
      }
     ],
-    "rules_met": "7/9",
+    "rules_met": "8/9",
     "metrics": {
-     "KGV": "35.2",
-     "ROE Ø": "35 %",
-     "ROA Ø": "17 %",
-     "Bruttomarge": "52 %",
-     "Nettomarge": "14 %",
-     "Owner Earn. Rendite": "3.4 %"
+     "KGV": "34.9",
+     "ROE Ø": "55 %",
+     "ROA Ø": "22 %",
+     "Bruttomarge": "80 %",
+     "Nettomarge": "53 %",
+     "Owner Earn. Rendite": "3.0 %"
     },
-    "new_today": false
+    "new_today": true
+   },
+   {
+    "symbol": "TRV",
+    "name": "The Travelers Companies, Inc.",
+    "sector": "Financial Services",
+    "industry": "Insurance - Property & Casualty",
+    "country": "United States",
+    "currency": "USD",
+    "price": 407.29,
+    "market_cap": 83472605184,
+    "summary": "The Travelers Companies, Inc., through its subsidiaries, provides a range of commercial and personal property, and casualty insurance products and services to businesses, government units, associations, and individuals in the United States, Canada, and internationally. It operates through three segments: Business Insurance, Bond & Specialty Insurance, and Personal Insurance. The Business Insurance",
+    "score": 78,
+    "label": "Starker Buffett-Kandidat",
+    "criteria": [
+     {
+      "name": "Eigenkapitalrendite Ø",
+      "value": "16 %",
+      "points": 9,
+      "max": 12,
+      "hint": "Mindestens 15 % (schwächstes Jahr 12 %)"
+     },
+     {
+      "name": "Gesamtkapitalrendite Ø (ROA)",
+      "value": "3.2 % (Bank/Versicherung)",
+      "points": 5,
+      "max": 10,
+      "hint": "Mindestens 10 % – Gewinn im Verhältnis zum ganzen Vermögen"
+     },
+     {
+      "name": "Bruttomarge Ø",
+      "value": "35 %",
+      "points": 4,
+      "max": 8,
+      "hint": "Mindestens 40 % – Preissetzungsmacht"
+     },
+     {
+      "name": "Nettomarge Ø",
+      "value": "10 %",
+      "points": 0,
+      "max": 8,
+      "hint": "Mindestens 15 % bleiben als Gewinn übrig"
+     },
+     {
+      "name": "Stetiges Umsatzwachstum",
+      "value": "3/3 Jahre gestiegen · 9.8 % p. a.",
+      "points": 10,
+      "max": 10,
+      "hint": "Umsatz steigt Jahr für Jahr"
+     },
+     {
+      "name": "Gewinnwachstum",
+      "value": "3/3 Jahre gestiegen · 30.2 % p. a.",
+      "points": 10,
+      "max": 10,
+      "hint": "Jedes Jahr Gewinn, Tendenz steigend"
+     },
+     {
+      "name": "Cashflow stets positiv",
+      "value": "4/4 Jahre positiv",
+      "points": 10,
+      "max": 10,
+      "hint": "Free Cashflow / Owner Earnings in jedem Jahr positiv"
+     },
+     {
+      "name": "Verschuldung (Debt/Equity)",
+      "value": "Bank/Versicherung",
+      "points": 3,
+      "max": 5,
+      "hint": "Ideal < 0,5"
+     },
+     {
+      "name": "KGV",
+      "value": "10.7",
+      "points": 10,
+      "max": 10,
+      "hint": "Ideal ≤ 15, höchstens 25"
+     },
+     {
+      "name": "Sicherheitsmarge (Owner Earnings)",
+      "value": "Kurs 49 % unter innerem Wert",
+      "points": 17,
+      "max": 17,
+      "hint": "Owner-Earnings-Rendite 16.8 % · innerer Wert ≈ 608.48 USD"
+     }
+    ],
+    "reasons": [
+     "Eigenkapitalrendite im Schnitt 16 % – Zeichen für einen Burggraben",
+     "Umsatz in jedem der letzten 3 Jahre gestiegen (9.8 % p. a.)",
+     "Gewinn in jedem der letzten 3 Jahre gestiegen (30.2 % p. a.)",
+     "Günstiges KGV von 10.7",
+     "Sicherheitsmarge von 33 %: Kurs liegt klar unter dem inneren Wert",
+     "Owner-Earnings-Rendite von 16.8 % – wie eine Anleihe mit wachsendem Kupon"
+    ],
+    "risks": [],
+    "fair_value": 608.48,
+    "fair_low": 456.36,
+    "fair_high": 760.6,
+    "valuation_method": "Faires KGV 16 (8 + Gewinnwachstum in %) × Gewinn je Aktie",
+    "potential": 0.494,
+    "potential_low": 0.1205,
+    "potential_high": 0.8675,
+    "risk": {
+     "level": 1,
+     "name": "Niedrig",
+     "points": 1,
+     "factors": [
+      "Analysten erwarten Gewinnrückgang (-19 %)"
+     ]
+    },
+    "intrinsic_value": 608.48,
+    "margin_of_safety": 0.3306,
+    "owner_earnings": 14053624681.9338,
+    "owner_earnings_yield": 0.1684,
+    "rules": [
+     {
+      "name": "Eigenkapitalrendite Ø ≥ 15 %",
+      "ok": true
+     },
+     {
+      "name": "Gesamtkapitalrendite Ø ≥ 10 %",
+      "ok": null
+     },
+     {
+      "name": "Bruttomarge ≥ 40 %",
+      "ok": false
+     },
+     {
+      "name": "Nettomarge Ø ≥ 15 %",
+      "ok": false
+     },
+     {
+      "name": "Umsatz stetig wachsend",
+      "ok": true
+     },
+     {
+      "name": "Gewinn wachsend",
+      "ok": true
+     },
+     {
+      "name": "Cashflow jedes Jahr positiv",
+      "ok": null
+     },
+     {
+      "name": "KGV ≤ 25",
+      "ok": true
+     },
+     {
+      "name": "Kurs unter innerem Wert",
+      "ok": true
+     }
+    ],
+    "rules_met": "5/7",
+    "metrics": {
+     "KGV": "10.7",
+     "ROE Ø": "16 %",
+     "ROA Ø": "3 %",
+     "Bruttomarge": "35 %",
+     "Nettomarge": "10 %",
+     "Owner Earn. Rendite": "16.8 %"
+    },
+    "new_today": true
+   },
+   {
+    "symbol": "MA",
+    "name": "Mastercard Incorporated",
+    "sector": "Financial Services",
+    "industry": "Credit Services",
+    "country": "United States",
+    "currency": "USD",
+    "price": 666.96,
+    "market_cap": 581039620096,
+    "summary": "Mastercard Incorporated, a technology company, provides transaction processing and other payment-related products and services in the United States and internationally. The company offers products and services for account holders, merchants, financial institutions, digital partners, businesses, governments, and other organizations, such as programs that enable issuers to provide consumers with cre",
+    "score": 76,
+    "label": "Top-Firma, aber zu teuer",
+    "criteria": [
+     {
+      "name": "Eigenkapitalrendite Ø",
+      "value": "183 %",
+      "points": 12,
+      "max": 12,
+      "hint": "Mindestens 15 % (schwächstes Jahr 164 %)"
+     },
+     {
+      "name": "Gesamtkapitalrendite Ø (ROA)",
+      "value": "27.4 %",
+      "points": 10,
+      "max": 10,
+      "hint": "Mindestens 10 % – Gewinn im Verhältnis zum ganzen Vermögen"
+     },
+     {
+      "name": "Bruttomarge Ø",
+      "value": "77 %",
+      "points": 8,
+      "max": 8,
+      "hint": "Mindestens 40 % – Preissetzungsmacht"
+     },
+     {
+      "name": "Nettomarge Ø",
+      "value": "46 %",
+      "points": 8,
+      "max": 8,
+      "hint": "Mindestens 15 % bleiben als Gewinn übrig"
+     },
+     {
+      "name": "Stetiges Umsatzwachstum",
+      "value": "3/3 Jahre gestiegen · 13.8 % p. a.",
+      "points": 10,
+      "max": 10,
+      "hint": "Umsatz steigt Jahr für Jahr"
+     },
+     {
+      "name": "Gewinnwachstum",
+      "value": "3/3 Jahre gestiegen · 13.8 % p. a.",
+      "points": 10,
+      "max": 10,
+      "hint": "Jedes Jahr Gewinn, Tendenz steigend"
+     },
+     {
+      "name": "Cashflow stets positiv",
+      "value": "4/4 Jahre positiv",
+      "points": 10,
+      "max": 10,
+      "hint": "Free Cashflow / Owner Earnings in jedem Jahr positiv"
+     },
+     {
+      "name": "Verschuldung (Debt/Equity)",
+      "value": "3.55",
+      "points": 0,
+      "max": 5,
+      "hint": "Ideal < 0,5"
+     },
+     {
+      "name": "KGV",
+      "value": "34.9",
+      "points": 0,
+      "max": 10,
+      "hint": "Ideal ≤ 15, höchstens 25"
+     },
+     {
+      "name": "Sicherheitsmarge (Owner Earnings)",
+      "value": "Kurs 10 % unter innerem Wert",
+      "points": 8,
+      "max": 17,
+      "hint": "Owner-Earnings-Rendite 3.0 % · innerer Wert ≈ 732.93 USD"
+     }
+    ],
+    "reasons": [
+     "Eigenkapitalrendite im Schnitt 183 % – Zeichen für einen Burggraben",
+     "Gesamtkapitalrendite im Schnitt 27 % – arbeitet mit wenig Kapital sehr profitabel",
+     "Gute Margen: brutto 77 %, netto 46 %",
+     "Umsatz in jedem der letzten 3 Jahre gestiegen (13.8 % p. a.)",
+     "Gewinn in jedem der letzten 3 Jahre gestiegen (13.8 % p. a.)",
+     "In allen 4 Jahren positiver Free Cashflow"
+    ],
+    "risks": [
+     "Hohe Verschuldung bzw. negatives Eigenkapital",
+     "KGV von 34.9 ist für Buffett zu hoch"
+    ],
+    "fair_value": 732.9315,
+    "fair_low": 480.5777,
+    "fair_high": 1044.7358,
+    "valuation_method": "DCF auf Owner Earnings (17.2 Mrd./Jahr, letzte 12 Monate): 15 % Wachstum (Historie 14 %, Analysten 19 %) für 5 Jahre, dann abflachend auf 3 %, 8.5 % Mindestrendite (Risiko niedrig)",
+    "potential": 0.0989,
+    "potential_low": -0.2795,
+    "potential_high": 0.5664,
+    "risk": {
+     "level": 1,
+     "name": "Niedrig",
+     "points": 1,
+     "factors": [
+      "hohe Verschuldung"
+     ]
+    },
+    "intrinsic_value": 732.9315,
+    "margin_of_safety": 0.09,
+    "owner_earnings": 17248720000.0,
+    "owner_earnings_yield": 0.0297,
+    "rules": [
+     {
+      "name": "Eigenkapitalrendite Ø ≥ 15 %",
+      "ok": true
+     },
+     {
+      "name": "Gesamtkapitalrendite Ø ≥ 10 %",
+      "ok": true
+     },
+     {
+      "name": "Bruttomarge ≥ 40 %",
+      "ok": true
+     },
+     {
+      "name": "Nettomarge Ø ≥ 15 %",
+      "ok": true
+     },
+     {
+      "name": "Umsatz stetig wachsend",
+      "ok": true
+     },
+     {
+      "name": "Gewinn wachsend",
+      "ok": true
+     },
+     {
+      "name": "Cashflow jedes Jahr positiv",
+      "ok": true
+     },
+     {
+      "name": "KGV ≤ 25",
+      "ok": false
+     },
+     {
+      "name": "Kurs unter innerem Wert",
+      "ok": true
+     }
+    ],
+    "rules_met": "8/9",
+    "metrics": {
+     "KGV": "34.9",
+     "ROE Ø": "183 %",
+     "ROA Ø": "27 %",
+     "Bruttomarge": "77 %",
+     "Nettomarge": "46 %",
+     "Owner Earn. Rendite": "3.0 %"
+    },
+    "new_today": true
    }
   ],
   "ranking": [
@@ -2634,8 +2624,8 @@
     "price": 41.07,
     "currency": "USD",
     "label": "Starker Buffett-Kandidat",
-    "fair_value": 107.2532,
-    "potential": 1.6115,
+    "fair_value": 107.0751,
+    "potential": 1.6071,
     "risk": "Mittel",
     "risk_level": 2,
     "ms_fair_value": null,
@@ -2664,8 +2654,8 @@
     "price": 241.84,
     "currency": "USD",
     "label": "Starker Buffett-Kandidat",
-    "fair_value": 360.7107,
-    "potential": 0.4915,
+    "fair_value": 356.7905,
+    "potential": 0.4753,
     "risk": "Niedrig",
     "risk_level": 1,
     "ms_fair_value": null,
@@ -2709,8 +2699,8 @@
     "price": 353.34,
     "currency": "USD",
     "label": "Starker Buffett-Kandidat",
-    "fair_value": 536.6031,
-    "potential": 0.5187,
+    "fair_value": 536.1618,
+    "potential": 0.5174,
     "risk": "Niedrig",
     "risk_level": 1,
     "ms_fair_value": null,
@@ -2739,8 +2729,8 @@
     "price": 40.72,
     "currency": "USD",
     "label": "Starker Buffett-Kandidat",
-    "fair_value": 42.7491,
-    "potential": 0.0498,
+    "fair_value": 42.663,
+    "potential": 0.0477,
     "risk": "Niedrig",
     "risk_level": 1,
     "ms_fair_value": null,
@@ -2829,8 +2819,8 @@
     "price": 1325.82,
     "currency": "USD",
     "label": "Top-Firma, aber zu teuer",
-    "fair_value": 1291.707,
-    "potential": -0.0257,
+    "fair_value": 1285.501,
+    "potential": -0.0304,
     "risk": "Mittel",
     "risk_level": 2,
     "ms_fair_value": null,
@@ -2874,8 +2864,8 @@
     "price": 178.49,
     "currency": "USD",
     "label": "Interessant",
-    "fair_value": 299.004,
-    "potential": 0.6752,
+    "fair_value": 296.577,
+    "potential": 0.6616,
     "risk": "Niedrig",
     "risk_level": 1,
     "ms_fair_value": null,
@@ -2889,8 +2879,8 @@
     "price": 172.86,
     "currency": "USD",
     "label": "Interessant",
-    "fair_value": 139.9938,
-    "potential": -0.1901,
+    "fair_value": 140.3966,
+    "potential": -0.1878,
     "risk": "Niedrig",
     "risk_level": 1,
     "ms_fair_value": null,
@@ -2919,8 +2909,8 @@
     "price": 164.49,
     "currency": "USD",
     "label": "Interessant",
-    "fair_value": 434.3943,
-    "potential": 1.6409,
+    "fair_value": 434.2983,
+    "potential": 1.6403,
     "risk": "Mittel",
     "risk_level": 2,
     "ms_fair_value": null,
@@ -2949,8 +2939,8 @@
     "price": 144.6,
     "currency": "USD",
     "label": "Interessant",
-    "fair_value": 161.12,
-    "potential": 0.1142,
+    "fair_value": 159.627,
+    "potential": 0.1039,
     "risk": "Niedrig",
     "risk_level": 1,
     "ms_fair_value": null,
@@ -2994,8 +2984,8 @@
     "price": 358.54,
     "currency": "USD",
     "label": "Top-Firma, aber zu teuer",
-    "fair_value": 273.5577,
-    "potential": -0.237,
+    "fair_value": 269.5316,
+    "potential": -0.2483,
     "risk": "Niedrig",
     "risk_level": 1,
     "ms_fair_value": null,
@@ -3024,8 +3014,8 @@
     "price": 53.41,
     "currency": "USD",
     "label": "Top-Firma, aber zu teuer",
-    "fair_value": 30.8811,
-    "potential": -0.4218,
+    "fair_value": 30.4211,
+    "potential": -0.4304,
     "risk": "Niedrig",
     "risk_level": 1,
     "ms_fair_value": null,
@@ -3054,8 +3044,8 @@
     "price": 282.62,
     "currency": "USD",
     "label": "Interessant",
-    "fair_value": 282.6925,
-    "potential": 0.0003,
+    "fair_value": 284.367,
+    "potential": 0.0062,
     "risk": "Niedrig",
     "risk_level": 1,
     "ms_fair_value": null,
@@ -3099,8 +3089,8 @@
     "price": 182.77,
     "currency": "USD",
     "label": "Top-Firma, aber zu teuer",
-    "fair_value": 115.8973,
-    "potential": -0.3659,
+    "fair_value": 115.5762,
+    "potential": -0.3676,
     "risk": "Niedrig",
     "risk_level": 1,
     "ms_fair_value": null,
@@ -3129,8 +3119,8 @@
     "price": 76.89,
     "currency": "USD",
     "label": "Interessant",
-    "fair_value": 99.8803,
-    "potential": 0.299,
+    "fair_value": 97.8371,
+    "potential": 0.2724,
     "risk": "Niedrig",
     "risk_level": 1,
     "ms_fair_value": null,
@@ -3204,8 +3194,8 @@
     "price": 66.42,
     "currency": "USD",
     "label": "Top-Firma, aber zu teuer",
-    "fair_value": 42.341,
-    "potential": -0.3625,
+    "fair_value": 42.1376,
+    "potential": -0.3656,
     "risk": "Niedrig",
     "risk_level": 1,
     "ms_fair_value": null,
@@ -3249,8 +3239,8 @@
     "price": 213.65,
     "currency": "USD",
     "label": "Beobachten",
-    "fair_value": 220.2348,
-    "potential": 0.0308,
+    "fair_value": 219.1767,
+    "potential": 0.0259,
     "risk": "Niedrig",
     "risk_level": 1,
     "ms_fair_value": null,
@@ -3279,8 +3269,8 @@
     "price": 143.77,
     "currency": "USD",
     "label": "Beobachten",
-    "fair_value": 123.8529,
-    "potential": -0.1385,
+    "fair_value": 127.3813,
+    "potential": -0.114,
     "risk": "Niedrig",
     "risk_level": 1,
     "ms_fair_value": null,
@@ -3294,7 +3284,7 @@
     "price": 284.14,
     "currency": "USD",
     "label": "Top-Firma, aber zu teuer",
-    "fair_value": 215.5919,
+    "fair_value": 215.6156,
     "potential": -0.2412,
     "risk": "Niedrig",
     "risk_level": 1,
@@ -3369,8 +3359,23 @@
     "price": 96.28,
     "currency": "USD",
     "label": "Beobachten",
-    "fair_value": 81.866,
-    "potential": -0.1497,
+    "fair_value": 82.3532,
+    "potential": -0.1446,
+    "risk": "Niedrig",
+    "risk_level": 1,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": "5/9"
+   },
+   {
+    "symbol": "UNH",
+    "name": "UnitedHealth Group Incorporated",
+    "score": 55,
+    "price": 351.41,
+    "currency": "USD",
+    "label": "Beobachten",
+    "fair_value": 357.8496,
+    "potential": 0.0183,
     "risk": "Niedrig",
     "risk_level": 1,
     "ms_fair_value": null,
@@ -3414,8 +3419,8 @@
     "price": 246.49,
     "currency": "USD",
     "label": "Top-Firma, aber zu teuer",
-    "fair_value": 228.7527,
-    "potential": -0.072,
+    "fair_value": 229.9378,
+    "potential": -0.0672,
     "risk": "Niedrig",
     "risk_level": 1,
     "ms_fair_value": null,
@@ -3444,8 +3449,8 @@
     "price": 253.26,
     "currency": "USD",
     "label": "Top-Firma, aber zu teuer",
-    "fair_value": 187.892,
-    "potential": -0.2581,
+    "fair_value": 189.3778,
+    "potential": -0.2522,
     "risk": "Niedrig",
     "risk_level": 1,
     "ms_fair_value": null,
@@ -3483,21 +3488,6 @@
     "rules_met": "5/9"
    },
    {
-    "symbol": "UNH",
-    "name": "UnitedHealth Group Incorporated",
-    "score": 52,
-    "price": 351.41,
-    "currency": "USD",
-    "label": "Beobachten",
-    "fair_value": 357.8496,
-    "potential": 0.0183,
-    "risk": "Niedrig",
-    "risk_level": 1,
-    "ms_fair_value": null,
-    "ms_stars": null,
-    "rules_met": "5/9"
-   },
-   {
     "symbol": "KMB",
     "name": "Kimberly-Clark Corporation",
     "score": 49,
@@ -3515,12 +3505,12 @@
    {
     "symbol": "POOL",
     "name": "Pool Corporation",
-    "score": 46,
+    "score": 49,
     "price": 218.2,
     "currency": "USD",
     "label": "Beobachten",
-    "fair_value": 183.3206,
-    "potential": -0.1599,
+    "fair_value": 182.101,
+    "potential": -0.1654,
     "risk": "Niedrig",
     "risk_level": 1,
     "ms_fair_value": null,
@@ -3534,8 +3524,8 @@
     "price": 49.07,
     "currency": "USD",
     "label": "Beobachten",
-    "fair_value": 48.1292,
-    "potential": -0.0192,
+    "fair_value": 48.7035,
+    "potential": -0.0075,
     "risk": "Niedrig",
     "risk_level": 1,
     "ms_fair_value": null,
@@ -3624,8 +3614,8 @@
     "price": 236.46,
     "currency": "USD",
     "label": "Eher nicht",
-    "fair_value": 208.8677,
-    "potential": -0.1167,
+    "fair_value": 207.1283,
+    "potential": -0.124,
     "risk": "Niedrig",
     "risk_level": 1,
     "ms_fair_value": null,
@@ -3684,8 +3674,8 @@
     "price": 580.79,
     "currency": "USD",
     "label": "Eher nicht",
-    "fair_value": 285.84,
-    "potential": -0.5078,
+    "fair_value": 286.56,
+    "potential": -0.5066,
     "risk": "Niedrig",
     "risk_level": 1,
     "ms_fair_value": null,
