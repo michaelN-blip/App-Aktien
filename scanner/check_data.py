@@ -44,6 +44,9 @@ else:
           f"· {len(mc['candidates'])} Kandidaten")
     if not mc["min_cap"] <= p["market_cap_usd"] < mc["max_cap"]:
         problems.append(f"Small Cap {p['symbol']} außerhalb der Börsenwert-Grenzen")
+    if (p.get("revenue_growth_used") or 0) < mc.get("min_growth", 0):
+        problems.append(f"Small Cap {p['symbol']}: Umsatzwachstum unter der Mindestgrenze")
+    print("  nicht in Frage:", mc.get("excluded"))
     st = p.get("story") or {}
     if not (st.get("what") and st.get("future") and st.get("facts") and st.get("verdict")):
         problems.append(f"Small Cap {p['symbol']}: Zusammenfassung unvollständig")

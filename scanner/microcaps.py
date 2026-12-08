@@ -1,15 +1,20 @@
-"""Kandidaten für die „Small Cap des Tages“ (Börsenwert unter 1 Mrd. USD).
+"""Kandidaten für die „Small Cap des Tages“ (Börsenwert unter 3 Mrd. USD, Umsatz wächst).
 
-Jeden Tag wird genau EINE Aktie daraus vorgeschlagen. Der Börsenwert wird beim Scan live geprüft:
-Nur Aktien zwischen MIN_CAP und MAX_CAP kommen in die Auswahl. Wächst eine Firma über 1 Mrd.,
-fällt sie automatisch heraus (und kommt zurück, wenn sie wieder darunter fällt).
+Jeden Tag wird genau EINE Aktie daraus vorgeschlagen. Beim Scan wird live geprüft:
+  - Börsenwert zwischen MIN_CAP und MAX_CAP
+  - echter Umsatz (mindestens MIN_REVENUE in den letzten 12 Monaten)
+  - Umsatzwachstum von mindestens MIN_GROWTH zum Vorjahr (letztes Quartal; ohne Quartalszahl: Ø der letzten Jahre)
+Wer die Bedingungen heute nicht erfüllt (zu groß, noch kein Umsatz, Umsatz schrumpft), fällt automatisch
+heraus und kommt zurück, sobald er sie wieder erfüllt.
 
 Eintrag: "TICKER": (Thema, Was macht die Firma?, Warum könnte sie in Zukunft wichtig sein?)
 Einfach neue Ticker ergänzen (Yahoo-Finance-Symbole).
 """
 
-MAX_CAP = 1e9    # höchstens 1 Mrd. USD Börsenwert
-MIN_CAP = 50e6   # Kleinstwerte (Penny Stocks) unter 50 Mio. USD werden ausgelassen
+MAX_CAP = 3e9        # höchstens 3 Mrd. USD Börsenwert
+MIN_CAP = 50e6       # Kleinstwerte (Penny Stocks) unter 50 Mio. USD werden ausgelassen
+MIN_REVENUE = 20e6   # mindestens 20 Mio. USD Umsatz in den letzten 12 Monaten
+MIN_GROWTH = 0.10    # Umsatz wächst mindestens 10 % zum Vorjahr
 
 MICROCAPS = {
     # ---------------------------------------------------- Quanten & Sicherheit
@@ -343,4 +348,117 @@ MICROCAPS = {
     "SERA": ("Schwangerschafts-Diagnostik",
              "Sera Prognostics bietet einen Bluttest, der das Risiko einer Frühgeburt früh in der Schwangerschaft einschätzt.",
              "Frühgeburten sind teuer und gefährlich. Früherkennung ermöglicht gezielte Vorsorge."),
+
+    # ------------------------------------------- Größere Kandidaten (1–3 Mrd. USD)
+    "INOD": ("Trainingsdaten für KI",
+             "Innodata liefert Trainingsdaten, Datenaufbereitung und Qualitätsprüfungen für große KI-Modelle – "
+             "zu den Kunden gehören große Technologiekonzerne.",
+             "Je besser KI-Modelle werden sollen, desto mehr hochwertige, von Menschen geprüfte Daten brauchen sie. "
+             "Auch die Sicherheitsprüfung von KI wird ein eigener Markt."),
+    "WRD": ("Robotaxis",
+            "WeRide (China) entwickelt autonome Fahrzeuge – Robotaxis, Roboterbusse und autonome Kehrmaschinen – "
+            "und ist in China, im Nahen Osten und in Europa im Einsatz, teils zusammen mit Uber.",
+            "Fahrerlose Taxis könnten Mobilität deutlich billiger machen. WeRide hat Genehmigungen in mehreren Ländern "
+            "und skaliert seine Flotten."),
+    "PONY": ("Robotaxis",
+             "Pony.ai (China) betreibt Robotaxi-Flotten ohne Sicherheitsfahrer in chinesischen Großstädten und "
+             "expandiert ins Ausland.",
+             "Wer als Erster große fahrerlose Flotten profitabel betreibt, kann einen riesigen Mobilitätsmarkt erobern."),
+    "TNDM": ("Automatische Insulinpumpen",
+             "Tandem Diabetes Care baut Insulinpumpen, die zusammen mit Glukosesensoren Insulin automatisch dosieren – "
+             "eine Art künstliche Bauchspeicheldrüse.",
+             "Weltweit steigt die Zahl der Diabetiker. Automatisierte Systeme verbessern die Therapie und werden "
+             "zunehmend auch für Typ-2-Diabetiker erstattet."),
+    "SHLS": ("Technik für Solar & Speicher",
+             "Shoals Technologies liefert Verkabelungs- und Anschlusssysteme für große Solarparks und Batteriespeicher.",
+             "Solar und Speicher sind die am schnellsten wachsenden Stromquellen – auch wegen des Strombedarfs "
+             "von Rechenzentren. Jede Anlage braucht diese Technik."),
+    "VOYG": ("Raumstationen & Verteidigung",
+             "Voyager Technologies arbeitet an Raumfahrt- und Verteidigungstechnik und entwickelt mit Partnern die "
+             "private Raumstation Starlab als Nachfolger der ISS.",
+             "Die ISS geht um 2030 außer Dienst. Private Raumstationen sollen sie ersetzen – wer dabei ist, "
+             "gestaltet die Wirtschaft im Erdorbit mit."),
+    "SOUN": ("Sprach-KI",
+             "SoundHound AI bietet Sprach-KI für Autos, Restaurants (z. B. Bestellannahme am Telefon und Drive-in) "
+             "und den Kundenservice.",
+             "Gespräche mit Maschinen werden alltäglich. Unabhängige Sprach-KI ist für Firmen interessant, die nicht "
+             "von den großen Tech-Konzernen abhängig sein wollen."),
+    "NVCR": ("Krebstherapie mit Feldern",
+             "Novocure behandelt Tumore mit elektrischen Wechselfeldern (Tumor Treating Fields), die über Pflaster "
+             "am Körper wirken – zugelassen u. a. bei Hirntumoren und Lungenkrebs.",
+             "Eine Krebstherapie ohne Medikament, die sich mit anderen Behandlungen kombinieren lässt – neue "
+             "Zulassungen könnten den Markt deutlich vergrößern."),
+    "PRCT": ("Urologie-Robotik",
+             "PROCEPT BioRobotics behandelt die gutartige Prostatavergrößerung robotergestützt mit einem Wasserstrahl "
+             "(Aquablation).",
+             "Prostatavergrößerung betrifft einen großen Teil der älteren Männer. Ein reproduzierbares, robotisches "
+             "Verfahren kann sich als neuer Standard etablieren."),
+    "BFLY": ("Ultraschall auf einem Chip",
+             "Butterfly Network baut tragbare Ganzkörper-Ultraschallgeräte auf Chip-Basis, die mit dem Smartphone funktionieren.",
+             "Ultraschall in der Kitteltasche – günstig und überall verfügbar – könnte Diagnostik in Praxen, "
+             "Notfällen und Entwicklungsländern verändern."),
+    "SKYT": ("Chip-Fertigung in den USA",
+             "SkyWater Technology ist eine reine Auftragsfertigung (Foundry) für Chips in den USA – auch für "
+             "Verteidigung, Raumfahrt und Quantencomputer.",
+             "Die USA wollen wichtige Chips im eigenen Land herstellen. Vertrauenswürdige heimische Fabriken "
+             "sind strategisch gefragt."),
+    "PLUG": ("Wasserstoff",
+             "Plug Power baut Brennstoffzellen (z. B. für Gabelstapler), Elektrolyseure und eigene Anlagen zur "
+             "Herstellung von grünem Wasserstoff.",
+             "Wasserstoff wird für Industrie, Schwerlast und Energiespeicherung gebraucht. Plug ist einer der "
+             "größten Anbieter entlang der ganzen Kette – aber mit hohen Verlusten."),
+    "LUNR": ("Mondmissionen",
+             "Intuitive Machines baut Mondlander – 2024 gelang die erste private Mondlandung – und Datennetze für "
+             "Missionen rund um den Mond, vor allem für die NASA.",
+             "Mit dem Artemis-Programm kehren Menschen zum Mond zurück. Transport und Kommunikation dort werden "
+             "zunehmend bei privaten Firmen eingekauft."),
+    "SDGR": ("Wirkstoffe am Computer",
+             "Schrödinger entwickelt Software, die mit Physik-Simulationen und KI neue Wirkstoffe und Materialien am "
+             "Computer entwirft, und hat eine eigene Medikamenten-Pipeline.",
+             "Wer Moleküle am Computer zuverlässig vorhersagt, spart Jahre und Milliarden in der Medikamentenentwicklung."),
+    "HSAI": ("Lidar-Sensoren",
+             "Hesai (China) ist einer der weltweit größten Hersteller von Lidar-Sensoren für Autos, Robotaxis und Roboter.",
+             "Lidar wird für Fahrerassistenz und autonomes Fahren immer häufiger Standard. Hesai produziert in großer "
+             "Stückzahl zu sinkenden Preisen."),
+    "RXRX": ("KI-Medikamentenforschung",
+             "Recursion verbindet automatisierte Labore mit KI, um Millionen Experimente auszuwerten und neue "
+             "Medikamente schneller zu finden.",
+             "Gelingt es, mit KI mehr Wirkstoffe erfolgreich durch die Studien zu bringen, ändert das die Ökonomie "
+             "der ganzen Pharmabranche."),
+    "NVTS": ("Galliumnitrid-Chips",
+             "Navitas entwickelt Leistungshalbleiter aus Galliumnitrid (GaN) und Siliziumkarbid – für Schnellladegeräte, "
+             "E-Autos und die Stromversorgung von KI-Rechenzentren.",
+             "KI-Rechenzentren brauchen effizientere Stromversorgung mit höheren Spannungen. GaN-Chips sind kleiner "
+             "und verlieren weniger Energie als Silizium."),
+    "OUST": ("Digitale Lidar-Sensoren",
+             "Ouster baut digitale Lidar-Sensoren für Industrie, Robotik, Verkehrsinfrastruktur und Fahrzeuge.",
+             "3D-Sensoren werden zum „Auge“ von Robotern, Lagern und intelligenten Kreuzungen – ein breiter "
+             "Markt über Autos hinaus."),
+    "AXTI": ("Material für optische Chips",
+             "AXT stellt Substrat-Wafer aus Indiumphosphid und Galliumarsenid her – das Grundmaterial für Laser und "
+             "optische Chips in Rechenzentren.",
+             "Optische Verbindungen in KI-Rechenzentren wachsen rasant, und Indiumphosphid ist dafür unverzichtbar."),
+    "LASR": ("Hochleistungslaser",
+             "nLIGHT stellt Halbleiter- und Faserlaser für Industrie und Verteidigung her, u. a. für Laserwaffen.",
+             "Laserwaffen gegen Drohnen sind billig pro Schuss und werden für Armeen immer wichtiger."),
+    "ONDS": ("Autonome Drohnen & Abwehr",
+             "Ondas Holdings bietet autonome Drohnensysteme, Drohnenabwehr und private Funknetze für Bahnen an.",
+             "Drohnenabwehr ist für Militär, Flughäfen und kritische Infrastruktur dringend gefragt."),
+    "ACMR": ("Chip-Fertigungsanlagen",
+             "ACM Research baut Anlagen für die Chip-Fertigung (z. B. Wafer-Reinigung und Galvanik) mit starker "
+             "Stellung in China.",
+             "Jede neue Chipfabrik braucht diese Anlagen. Komplexere Chips erfordern mehr Reinigungsschritte."),
+    "CLBT": ("Digitale Forensik",
+             "Cellebrite (Israel) liefert Software, mit der Polizei und Behörden Smartphones und digitale Beweise "
+             "für Ermittlungen auswerten.",
+             "Fast jede Straftat hinterlässt heute digitale Spuren. Behörden weltweit modernisieren ihre Ermittlungen."),
+    "LMND": ("KI-Versicherung",
+             "Lemonade verkauft Versicherungen (Hausrat, Tier, Auto, Leben) komplett per App – Abschluss und "
+             "Schadenbearbeitung laufen größtenteils über KI.",
+             "Wenn KI Schäden schneller und günstiger bearbeitet als klassische Versicherer, kann Lemonade mit "
+             "niedrigeren Kosten Marktanteile gewinnen."),
+    "TSSI": ("Racks für KI-Rechenzentren",
+             "TSS baut und integriert komplette Server-Racks für KI-Rechenzentren im Auftrag großer Hardware-Hersteller.",
+             "Der Ausbau von KI-Rechenzentren braucht fertig montierte, getestete Racks – ein Engpass, von dem "
+             "spezialisierte Dienstleister profitieren."),
 }

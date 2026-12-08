@@ -4,15 +4,22 @@ Eine Web-App, die dir **jeden Tag neue Aktien-Vorschläge** macht:
 
 ## 💎 Small Cap des Tages
 
-Jeden Tag **eine** neue innovative Aktie mit **weniger als 1 Mrd. USD Börsenwert** – mit Zusammenfassung auf Deutsch:
+Jeden Tag **eine** neue innovative Aktie mit **weniger als 3 Mrd. USD Börsenwert**, deren **Umsatz schon wächst** –
+mit Zusammenfassung auf Deutsch:
 
 - **Was macht die Firma?** und **Warum könnte sie in Zukunft wichtig sein?** (kuratiert in `scanner/microcaps.py`)
 - **Zahlen auf einen Blick**: Börsenwert, Umsatz & Wachstum, Gewinn/Verlust, Bruttomarge, wie lange das Geld reicht,
   Insider-Anteil, 52-Wochen-Spanne, Analysten-Kursziel (täglich live von Yahoo Finance)
 - **Worauf achten?** (Risiken) und ein **Fazit** mit Innovations-Score und Risikostufe
 
-Auswahl: ~75 Firmen aus Zukunftsfeldern (Quantensicherheit, Raumfahrt, Batterien, Kernkraft, Photonik, KI, Robotik,
-Drohnen, Gen- und Zelltherapie …). Nur wer heute zwischen 50 Mio. und 1 Mrd. USD wert ist, kommt in Frage.
+Auswahl: ~100 Firmen aus Zukunftsfeldern (Quantensicherheit, Raumfahrt, Batterien, Kernkraft, Photonik, KI, Robotik,
+Drohnen, Robotaxis, Medizintechnik, Gen- und Zelltherapie …). Täglich live geprüft:
+
+- Börsenwert zwischen 50 Mio. und 3 Mrd. USD
+- mindestens 20 Mio. USD Umsatz in den letzten 12 Monaten
+- Umsatzwachstum mindestens 10 % zum Vorjahr (letztes Quartal; sonst Ø der letzten Jahre)
+
+Wer das heute nicht erfüllt (zu groß, noch kein Umsatz, Umsatz schrumpft), bleibt draußen, bis er es wieder erfüllt.
 Gezogen wird gewichtet nach Innovations-Score; keine Aktie wiederholt sich, bevor ~75 % der Kandidaten dran waren.
 Eigene Kandidaten: in `scanner/microcaps.py` mit Thema und zwei Sätzen Beschreibung ergänzen.
 
@@ -82,7 +89,7 @@ TSM,500,4,wide,medium,2026-11-25,EUR
 
 ## Anpassen
 
-- **Small-Cap-Kandidaten & Grenze 1 Mrd.:** `scanner/microcaps.py` (`MAX_CAP`, `MIN_CAP`, `MICROCAPS`).
+- **Small-Cap-Kandidaten & Regeln:** `scanner/microcaps.py` (`MAX_CAP`, `MIN_CAP`, `MIN_REVENUE`, `MIN_GROWTH`, `MICROCAPS`).
 - **Aktien-Universum:** `scanner/universe.py` – Ticker hinzufügen/entfernen (Yahoo-Symbole, z. B. `SAP`, `ASML`).
 - **Bewertungsregeln & Gewichte:** `scanner/scoring.py`.
 - **Anzahl Vorschläge:** `PICKS_PER_DAY` / `POOL_SIZE` in `scanner/scan.py`.
