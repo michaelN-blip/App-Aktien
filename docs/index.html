@@ -159,11 +159,12 @@ footer { margin-top: 30px; font-size: 12px; color: var(--muted); }
 
 <script>
 const INTRO = {
-  microcap: `<b>Jeden Tag eine neue innovative Aktie unter 1 Mrd. USD Börsenwert</b> – mit Zusammenfassung.
+  microcap: `<b>Jeden Tag eine neue innovative Aktie unter 3 Mrd. USD Börsenwert, deren Umsatz schon wächst</b> – mit Zusammenfassung.
     <details style="border:0;padding:4px 0 0"><summary>So wird ausgewählt</summary>
     Die Auswahl kommt aus einer kuratierten Liste von Firmen mit Zukunftstechnologien (Quantensicherheit, Raumfahrt,
-    Batterien, Kernkraft, Photonik, KI, Robotik, Drohnen, Gen- und Zelltherapie …). Der Börsenwert wird täglich live geprüft
-    (50 Mio. bis 1 Mrd. USD). Gewählt wird gewichtet nach dem Innovations-Score – und keine Aktie kommt wieder, bevor die
+    Batterien, Kernkraft, Photonik, KI, Robotik, Drohnen, Robotaxis, Medizintechnik …). Täglich live geprüft wird:
+    Börsenwert 50 Mio. bis 3 Mrd. USD, mindestens 20 Mio. USD Umsatz und mindestens 10 % Umsatzwachstum zum Vorjahr.
+    Firmen ohne Umsatz oder mit schrumpfendem Umsatz bleiben draußen, bis sie wieder wachsen. Gewählt wird gewichtet nach dem Innovations-Score – und keine Aktie kommt wieder, bevor die
     meisten anderen einmal dran waren. Small Caps sind <b>sehr riskant</b>: starke Schwankungen, Kapitalerhöhungen und
     Totalverlust sind möglich.</details>`,
   innovation: `<b>10- bis 100-Bagger nach Christopher Mayer („100 Baggers“).</b> Bewertet wird nicht der Cashflow, sondern
@@ -316,13 +317,14 @@ function microcapView(m) {
       <td class="r" style="--c:#7048e8">${c.score}<div class="bar"><i style="width:${c.score}%"></i></div></td>
       <td>${c.shown ? '<span class="chip">schon gezeigt</span>' : ""}</td></tr>`).join("");
   return `<article class="panel hero">
-      <div class="kicker">💎 Small Cap des Tages · unter 1 Mrd. USD Börsenwert</div>
+      <div class="kicker">💎 Small Cap des Tages · unter ${fmtCap(m.max_cap).replace(",00", "")} Börsenwert · Umsatz wächst</div>
       <h2>${esc(p.name)}</h2>
       <div class="sub">${esc(p.symbol)}${p.sector ? " · " + esc(p.sector) : ""}${p.country ? " · " + esc(p.country) : ""}</div>
       <div class="chips" style="margin:10px 0 4px">
         <span class="chip label">${esc(st.theme || p.theme || "")}</span>
         <span class="chip">Kurs ${fmtPrice(p.price, p.currency)}</span>
         <span class="chip">Börsenwert ${fmtCap(p.market_cap_usd)}</span>
+        ${p.revenue_growth_used != null ? `<span class="chip">Umsatz ${fmtPct(p.revenue_growth_used)}</span>` : ""}
         <span class="chip">Score ${p.score}/100 · ${esc(p.label)}</span>
         ${p.risk ? `<span class="risk risk${p.risk.level}">Risiko ${esc(p.risk.name)}</span>` : ""}
       </div>
@@ -347,7 +349,9 @@ function microcapView(m) {
     </article>
     ${recent ? `<div class="panel"><div class="rules-head" style="margin-bottom:8px">Bisherige Vorschläge</div><div class="recent">${recent}</div></div>` : ""}
     <div class="grid"><div><p class="kind-head">🚀 Bewertung im Detail</p>${card({...p, new_today: false}, "innovation")}</div></div>
-    <h3>Alle ${(m.candidates || []).length} Kandidaten unter 1 Mrd. USD</h3>
+    <h3>Alle ${(m.candidates || []).length} Kandidaten unter ${fmtCap(m.max_cap).replace(",00", "")} mit Umsatzwachstum</h3>
+    ${m.excluded && Object.keys(m.excluded).length ? `<p class="sub" style="font-size:13px">Heute nicht in Frage: ${
+      Object.entries(m.excluded).map(([k, v]) => `${v}× ${esc(k)}`).join(" · ")}</p>` : ""}
     <div class="table-card"><table><tr><th>#</th><th>Aktie</th><th>Thema</th><th class="r">Börsenwert</th>
       <th class="r">Wachstum</th><th>Risiko</th><th class="r">Score</th><th></th></tr>${cands}</table></div>`;
 }

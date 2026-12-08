@@ -21,8 +21,8 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 import re  # noqa: E402
 
-from microcaps import MAX_CAP, MICROCAPS, MIN_CAP  # noqa: E402
-from scoring import big, classify, pct, score_buffett, score_innovation  # noqa: E402
+from microcaps import MAX_CAP, MICROCAPS, MIN_CAP, MIN_GROWTH, MIN_REVENUE  # noqa: E402
+from scoring import _series_cagr, big, classify, pct, score_buffett, score_innovation  # noqa: E402
 from universe import INNOVATION, VALUE  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -337,14 +337,44 @@ def theme_of(symbol: str) -> str | None:
     return INNOVATION.get(symbol) or (MICROCAPS.get(symbol) or ("",))[0] or None
 
 
-def market_cap_usd(s: dict) -> float | None:
-    mc, cur = s.get("market_cap"), s.get("currency") or "USD"
-    if not mc:
+def to_usd(x: float | None, cur: str | None) -> float | None:
+    """Betrag in Handelswährung -> USD."""
+    if x is None:
         return None
+    cur = cur or "USD"
     if cur in ("GBp", "GBX"):  # London notiert in Pence
-        mc, cur = mc / 100, "GBP"
+        x, cur = x / 100, "GBP"
     rate = fx_rate(cur, "USD")
-    return mc * rate if math.isfinite(rate) else None
+    return x * rate if math.isfinite(rate) else None
+
+
+def market_cap_usd(s: dict) -> float | None:
+    return to_usd(s.get("market_cap"), s.get("currency")) if s.get("market_cap") else None
+
+
+def revenue_growth(s: dict) -> float | None:
+    """Umsatzwachstum zum Vorjahr (letztes Quartal), ohne Quartalszahl: Ø pro Jahr laut Jahresberichten."""
+    if s.get("revenue_growth") is not None:
+        return s["revenue_growth"]
+    return _series_cagr((s.get("history") or {}).get("revenue") or {})
+
+
+def microcap_reason(s: dict) -> str | None:
+    """Warum eine Aktie heute NICHT in Frage kommt (None = sie kommt in Frage)."""
+    mc = market_cap_usd(s)
+    if mc is None:
+        return "kein Börsenwert"
+    if mc >= MAX_CAP:
+        return "zu groß"
+    if mc < MIN_CAP:
+        return "zu klein"
+    rev = to_usd(s.get("revenue_ttm"), s.get("currency"))
+    if rev is None or rev < MIN_REVENUE:
+        return "noch kaum Umsatz"
+    g = revenue_growth(s)
+    if g is None or g < MIN_GROWTH:
+        return "Umsatz wächst zu wenig"
+    return None
 
 
 def _de(x, digits=2):
@@ -365,12 +395,14 @@ def microcap_story(s: dict, r: dict, mc_usd: float) -> dict:
     """Zusammenfassung auf Deutsch: Was macht die Firma, warum Zukunft, Zahlen, Risiken, Fazit."""
     theme, what, future = MICROCAPS[s["symbol"]]
     cur = s["currency"]
-    facts = [f"Börsenwert {_cur(mc_usd, 'USD')} – damit ein Small Cap mit viel Luft nach oben."]
-    rev, growth = s.get("revenue_ttm"), s.get("revenue_growth")
+    facts = [f"Börsenwert {_cur(mc_usd, 'USD')} – "
+             + ("ein kleines Unternehmen mit viel Luft nach oben." if mc_usd < 1e9 else "noch klein genug für eine Vervielfachung.")]
+    rev, growth = s.get("revenue_ttm"), revenue_growth(s)
     if rev is None or rev < 10e6:
         facts.append("Noch kaum Umsatz: Die Firma ist in der Entwicklungsphase, der Wert hängt an künftigen Durchbrüchen.")
     else:
-        g = f" ({'+' if growth >= 0 else '−'}{abs(growth) * 100:.0f} % zum Vorjahresquartal)" if growth is not None else ""
+        basis = "zum Vorjahresquartal" if s.get("revenue_growth") is not None else "pro Jahr"
+        g = f" ({'+' if growth >= 0 else '−'}{abs(growth) * 100:.0f} % {basis})" if growth is not None else ""
         facts.append(f"Umsatz der letzten 12 Monate: {_cur(rev, cur)}{g}.")
     gm, pm = s.get("gross_margin"), s.get("profit_margin")
     if pm is not None and pm > 0:
@@ -432,13 +464,15 @@ def recent_microcaps(day: str, n: int) -> list[dict]:
 
 def build_microcap(stocks: list[dict], day: str) -> dict | None:
     """Genau eine Small Cap pro Tag – keine Wiederholung, bis die meisten Kandidaten einmal dran waren."""
-    cands = []
+    cands, excluded = [], {}
     for s in stocks:
-        mc = market_cap_usd(s)
-        if mc is None or not MIN_CAP <= mc < MAX_CAP:
+        why = microcap_reason(s)
+        if why:
+            excluded[why] = excluded.get(why, 0) + 1
             continue
         r = score_innovation(s, MICROCAPS[s["symbol"]][0])
-        r["market_cap_usd"] = mc
+        r["market_cap_usd"] = market_cap_usd(s)
+        r["revenue_growth_used"] = revenue_growth(s)
         cands.append((s, r))
     if not cands:
         return None
@@ -453,11 +487,12 @@ def build_microcap(stocks: list[dict], day: str) -> dict | None:
     ranking = [{"symbol": r["symbol"], "name": r["name"], "theme": r["theme"], "score": r["score"],
                 "label": r["label"], "price": r["price"], "currency": r["currency"],
                 "market_cap_usd": r["market_cap_usd"], "risk": r["risk"]["name"], "risk_level": r["risk"]["level"],
-                "growth": s.get("revenue_growth"), "shown": r["symbol"] in block}
+                "growth": r["revenue_growth_used"], "shown": r["symbol"] in block}
                for s, r in cands]
     return {"pick": pick, "candidates": ranking,
             "recent": [{"date": day, "symbol": r["symbol"], "name": r["name"], "theme": r["theme"]}] + recent[:13],
-            "max_cap": MAX_CAP, "min_cap": MIN_CAP, "universe": len(MICROCAPS)}
+            "max_cap": MAX_CAP, "min_cap": MIN_CAP, "min_revenue": MIN_REVENUE, "min_growth": MIN_GROWTH,
+            "universe": len(MICROCAPS), "excluded": excluded}
 
 
 LOOKUP = DATA / "lookup"
