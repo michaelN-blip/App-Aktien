@@ -35,6 +35,19 @@ for k in ("innovation", "buffett"):
     if len(sec["picks"]) != 6:
         problems.append(f"{k}: nicht 6 Vorschläge")
 
+mc = latest.get("microcap")
+if not mc or not mc.get("pick"):
+    problems.append("keine Small Cap des Tages")
+else:
+    p = mc["pick"]
+    print(f"Small Cap des Tages: {p['symbol']} {p['name']} · {p['market_cap_usd'] / 1e6:.0f} Mio. USD · Score {p['score']} "
+          f"· {len(mc['candidates'])} Kandidaten")
+    if not mc["min_cap"] <= p["market_cap_usd"] < mc["max_cap"]:
+        problems.append(f"Small Cap {p['symbol']} außerhalb der Börsenwert-Grenzen")
+    st = p.get("story") or {}
+    if not (st.get("what") and st.get("future") and st.get("facts") and st.get("verdict")):
+        problems.append(f"Small Cap {p['symbol']}: Zusammenfassung unvollständig")
+
 idx = json.loads((D / "lookup" / "index.json").read_text())["stocks"]
 print("Such-Index:", len(idx), "Aktien")
 styles, outl, nofair, divs = Counter(), [], [], []
