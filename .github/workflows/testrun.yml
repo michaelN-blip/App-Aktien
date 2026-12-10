@@ -8,26 +8,35 @@ on:
 jobs:
   test:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install -r requirements.txt lxml html5lib
-      - name: S&P 500 und Europa-Daten
+      - run: pip install -r requirements.txt lxml
+      - name: Tiefen-Scan (Stichprobe jede 6. Aktie)
+        env:
+          DEEP_SAMPLE_STEP: "6"
+        run: |
+          start=$(date +%s); python scanner/scan.py --deep > deep.log 2>&1; echo "exit=$?"
+          echo "DAUER_SEK $(( $(date +%s) - start ))"; grep -cE " ok$" deep.log; grep -E "keine Daten|Fehler" deep.log | head -20; tail -2 deep.log
+      - name: Tages-Scan
+        run: python scanner/scan.py > daily.log 2>&1; tail -2 daily.log; grep "Tiefen-Scan" daily.log
+      - name: Prüfung
+        run: python scanner/check_data.py docs | grep -E "PROBLEME|Such-Index"
+      - name: Ergebnisse
         run: |
           python - <<'PY'
-          import io, requests, pandas as pd, yfinance as yf
-          html = requests.get("https://en.wikipedia.org/wiki/List_of_S%26P_500_companies",
-                              headers={"User-Agent": "Mozilla/5.0 (aktien-app)"}, timeout=30).text
-          t = pd.read_html(io.StringIO(html))[0]
-          syms = [s.replace(".", "-") for s in t["Symbol"]]
-          print("SP500_COUNT", len(syms))
-          print("SP500_LIST", ",".join(syms))
-          for sym in ("AZN.L", "SHEL.L", "NESN.SW", "SAP.DE", "MC.PA", "NOVO-B.CO", "ASML.AS"):
-              i = yf.Ticker(sym).info
-              print("EU", sym, {k: i.get(k) for k in ("currency", "financialCurrency", "currentPrice", "marketCap",
-                    "sharesOutstanding", "impliedSharesOutstanding", "trailingPE", "trailingEps", "dividendRate",
-                    "netIncomeToCommon", "totalRevenue", "targetMeanPrice", "fiftyTwoWeekHigh")})
+          import json
+          e = json.load(open("docs/data/extended.json"))
+          print("EXT", e["loaded"], "/", e["universe"])
+          for r in e["stocks"][:15]:
+              print("TOP", r["symbol"], r["name"][:30], r["currency"], r["price"], "B", r["buffett"], r["rules_met"], r["potential"], "|", r["style"])
+          eu = [r for r in e["stocks"] if "." in r["symbol"]]
+          print("EUROPA", len(eu), "geladen")
+          for r in eu[:12]:
+              print("EU", r["symbol"], r["name"][:30], r["currency"], r["price"], "B", r["buffett"], r["rules_met"], "Pot", r["potential"])
+          b = json.load(open("docs/data/latest.json"))["buffett"]
+          print("BUFFETT90", b["count_top"], [(p["symbol"], p["score"]) for p in b["picks"]], "Ranking", len(b["ranking"]))
           PY

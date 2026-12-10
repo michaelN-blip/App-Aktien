@@ -22,6 +22,7 @@ sys.path.insert(0, str(Path(__file__).parent))
 import re  # noqa: E402
 
 from microcaps import MAX_CAP, MICROCAPS, MIN_CAP, MIN_GROWTH, MIN_REVENUE  # noqa: E402
+from universe_ext import EUROPE, sp500_live  # noqa: E402
 from scoring import _series_cagr, big, classify, pct, score_buffett, score_innovation  # noqa: E402
 from universe import INNOVATION, VALUE  # noqa: E402
 
@@ -136,11 +137,31 @@ def _sanitize(info: dict) -> dict:
     return out
 
 
+# Börsen, die in Untereinheiten notieren (London: Pence). Yahoo liefert dort Kurse in der
+# Untereinheit, Börsenwert, Dividende und Gewinn je Aktie aber in der Hauptwährung.
+SUBUNITS = {"GBp": ("GBP", 100), "GBX": ("GBP", 100), "ZAc": ("ZAR", 100), "ILA": ("ILS", 100)}
+_PRICE_KEYS = ("currentPrice", "regularMarketPrice", "previousClose", "targetMeanPrice", "targetHighPrice",
+               "targetLowPrice", "fiftyTwoWeekHigh", "fiftyTwoWeekLow", "twoHundredDayAverage", "fiftyDayAverage")
+
+
+def _normalize_subunit(info: dict) -> dict:
+    """Pence-Kurse in Pfund umrechnen, damit alle Werte in derselben Währung sind."""
+    sub = SUBUNITS.get(info.get("currency"))
+    if not sub:
+        return info
+    main_cur, factor = sub
+    info = dict(info, currency=main_cur)
+    for k in _PRICE_KEYS:
+        if isinstance(info.get(k), (int, float)):
+            info[k] = info[k] / factor
+    return info
+
+
 def fetch(symbol: str) -> dict | None:
     import yfinance as yf
 
     t = yf.Ticker(symbol)
-    info = _sanitize(t.info or {})
+    info = _normalize_subunit(_sanitize(t.info or {}))
     price = info.get("currentPrice") or info.get("regularMarketPrice")
     if not price or not info.get("marketCap"):
         return None
@@ -589,19 +610,29 @@ def lookup(query: str) -> str:
             f"Ergebnis in der App unter 🔎 Suche (nach ca. 1 Minute sichtbar).")
 
 
-def run(symbols):
-    out = []
+def run(symbols, pause=0.3):
+    """Kennzahlen für viele Ticker laden. Bei 8 Fehlschlägen in Folge (Yahoo-Sperre)
+    2 Minuten Pause, dann weiter (höchstens 3 Pausen pro Lauf)."""
+    out, streak, breaks = [], 0, 0
     for i, sym in enumerate(symbols, 1):
         try:
             d = fetch(sym)
-            if d:
-                out.append(d)
-                print(f"[{i}/{len(symbols)}] {sym} ok", flush=True)
-            else:
-                print(f"[{i}/{len(symbols)}] {sym} keine Daten", flush=True)
         except Exception as e:  # noqa: BLE001
+            d = None
             print(f"[{i}/{len(symbols)}] {sym} Fehler: {e}", flush=True)
-        time.sleep(0.3)
+        if d:
+            out.append(d)
+            streak = 0
+            print(f"[{i}/{len(symbols)}] {sym} ok", flush=True)
+        else:
+            streak += 1
+            print(f"[{i}/{len(symbols)}] {sym} keine Daten", flush=True)
+            if streak >= 8 and breaks < 3:
+                breaks += 1
+                print(f"{streak} Fehlschläge in Folge – Yahoo blockiert evtl., Pause 2 Minuten", flush=True)
+                time.sleep(120)
+                streak = 0
+        time.sleep(pause)
     return out
 
 
@@ -621,10 +652,58 @@ def microcap_only():
     print(f"Small Cap des Tages ({result['date']}): {p['symbol'] + ' – ' + p['name'] if p else 'keine'}")
 
 
+EXTENDED = DATA / "extended.json"
+DAILY_BUFFETT_MIN = 80     # aus dem Tiefen-Scan täglich mitgeprüft: Buffett-Score ab 80 …
+DAILY_INNOVATION_MIN = 65  # … bzw. Innovations-Score ab 65
+
+
+def deep_scan() -> None:
+    """Wöchentlicher Tiefen-Scan: S&P 500 + Europa bewerten, Kandidaten für den Tages-Scan merken."""
+    core = set(INNOVATION) | set(VALUE) | set(MICROCAPS)
+    syms = [x for x in dict.fromkeys(sp500_live() + EUROPE) if x not in core]
+    step = int(os.environ.get("DEEP_SAMPLE_STEP", "1"))  # nur für Tests: jede n-te Aktie
+    syms = syms[::step]
+    print(f"Tiefen-Scan: {len(syms)} Aktien (S&P 500 + Europa, ohne Kern-Universum)", flush=True)
+    stocks = run(syms, pause=0.5)
+    if len(stocks) < len(syms) * 0.5:
+        sys.exit(f"Nur {len(stocks)} von {len(syms)} Aktien geladen – Tiefen-Scan verworfen, alte Daten bleiben.")
+    ms = load_morningstar()
+    rows = []
+    for x in stocks:
+        try:
+            a = analyze(x, ms)
+        except Exception as e:  # noqa: BLE001
+            print(f"{x['symbol']}: Bewertung fehlgeschlagen: {e}")
+            continue
+        b, i = a["buffett"], a["innovation"]
+        rows.append({"symbol": x["symbol"], "name": x["name"], "currency": x["currency"], "price": x["price"],
+                     "country": x.get("country"), "buffett": b["score"], "buffett_label": b["label"],
+                     "rules_met": b.get("rules_met"), "potential": b.get("potential"),
+                     "innovation": i["score"], "style": a["style"], "fits": a["fits"]})
+        if b["score"] >= 60 or i["score"] >= 55:  # nur interessante Aktien in die Suche
+            write_lookup(a, custom=False)
+    rows.sort(key=lambda r: -r["buffett"])
+    EXTENDED.write_text(json.dumps(clean({
+        "date": dt.date.today().isoformat(), "universe": len(syms), "loaded": len(stocks), "stocks": rows,
+    }), ensure_ascii=False))
+    top = [r["symbol"] for r in rows if r["buffett"] >= 90]
+    print(f"Tiefen-Scan fertig: {len(stocks)}/{len(syms)} geladen, {len(top)} mit Buffett-Score 90+: {top}")
+
+
+def extended_candidates() -> tuple[list[str], list[str]]:
+    """Aus dem letzten Tiefen-Scan: Kandidaten für Buffett- bzw. Innovations-Ranking."""
+    if not EXTENDED.exists():
+        return [], []
+    rows = json.loads(EXTENDED.read_text()).get("stocks", [])
+    return ([r["symbol"] for r in rows if r["buffett"] >= DAILY_BUFFETT_MIN],
+            [r["symbol"] for r in rows if r["innovation"] >= DAILY_INNOVATION_MIN])
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--limit", type=int, default=0, help="nur die ersten N Ticker je Liste (Test)")
     ap.add_argument("--lookup", help="nur eine Aktie bewerten (Ticker oder Name)")
+    ap.add_argument("--deep", action="store_true", help="wöchentlicher Tiefen-Scan: S&P 500 + Europa")
     ap.add_argument("--microcap-only", action="store_true",
                     help="nur die Small Cap des Tages berechnen und in die heutigen Daten einfügen")
     args = ap.parse_args()
@@ -641,6 +720,8 @@ def main():
 
     if args.microcap_only:
         return microcap_only()
+    if args.deep:
+        return deep_scan()
 
     innov_syms = list(INNOVATION)
     value_syms = list(VALUE)
@@ -654,17 +735,28 @@ def main():
         custom_syms = [e["symbol"] for e in json.loads(idx_file.read_text())["stocks"]
                        if e.get("custom") and e["symbol"] not in known]
 
+    ext_value, ext_innov = ([], []) if args.limit else extended_candidates()
+    known = set(innov_syms) | set(value_syms) | set(micro_syms) | set(custom_syms)
+    ext_value = [x for x in ext_value if x not in known]
+    ext_innov = [x for x in ext_innov if x not in known and x not in ext_value]
     stocks_innov = run(innov_syms)
     stocks_value = run(value_syms)
+    stocks_ext_v = run(ext_value)
+    stocks_ext_i = run(ext_innov)
     stocks_custom = run(custom_syms)
     stocks_micro = run(micro_syms)
     if len(stocks_innov) + len(stocks_value) < 10:
         sys.exit("Zu wenige Daten geladen – Scan abgebrochen, alte Daten bleiben erhalten.")
 
+    # Kandidaten aus dem Tiefen-Scan (S&P 500 + Europa) – Buffett-Kandidaten können auch Innovation sein
+    stocks_value += stocks_ext_v
+    stocks_innov += stocks_ext_i
+    print(f"Aus dem Tiefen-Scan: {len(stocks_ext_v)} Buffett- und {len(stocks_ext_i)} Innovations-Kandidaten")
+
     # Selbst gesuchte Aktien in die passenden Rankings aufnehmen (Buffett, Innovation oder beide)
     have_v = {x["symbol"] for x in stocks_value}
     have_i = {x["symbol"] for x in stocks_innov}
-    for x in stocks_custom:
+    for x in stocks_custom + stocks_ext_v + stocks_ext_i:
         try:
             b, i = score_buffett(x), score_innovation(x, INNOVATION.get(x["symbol"]))
             info = classify(x, b, i)
