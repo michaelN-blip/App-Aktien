@@ -641,7 +641,9 @@ def main():
     idx_file = LOOKUP / "index.json"
     custom_syms = []
     if idx_file.exists() and not args.limit:
-        custom_syms = [e["symbol"] for e in json.loads(idx_file.read_text())["stocks"] if e.get("custom")]
+        known = set(innov_syms) | set(value_syms) | set(micro_syms)
+        custom_syms = [e["symbol"] for e in json.loads(idx_file.read_text())["stocks"]
+                       if e.get("custom") and e["symbol"] not in known]
 
     stocks_innov = run(innov_syms)
     stocks_value = run(value_syms)
@@ -649,6 +651,21 @@ def main():
     stocks_micro = run(micro_syms)
     if len(stocks_innov) + len(stocks_value) < 10:
         sys.exit("Zu wenige Daten geladen – Scan abgebrochen, alte Daten bleiben erhalten.")
+
+    # Selbst gesuchte Aktien in die passenden Rankings aufnehmen (Buffett, Innovation oder beide)
+    have_v = {x["symbol"] for x in stocks_value}
+    have_i = {x["symbol"] for x in stocks_innov}
+    for x in stocks_custom:
+        try:
+            b, i = score_buffett(x), score_innovation(x, INNOVATION.get(x["symbol"]))
+            info = classify(x, b, i)
+        except Exception as e:  # noqa: BLE001
+            print(f"{x['symbol']}: Einordnung fehlgeschlagen: {e}")
+            continue
+        if (info["primary"] == "buffett" or "Buffett-Value" in info["fits"]) and x["symbol"] not in have_v:
+            stocks_value.append(x)
+        if (info["primary"] == "innovation" or "Innovation / Vervielfacher" in info["fits"]) and x["symbol"] not in have_i:
+            stocks_innov.append(x)
 
     day = dt.date.today().isoformat()
     latest = DATA / "latest.json"

@@ -47,7 +47,7 @@ VALUE = [
     # Zahlungsverkehr & Finanzinfrastruktur
     "V", "MA", "SPGI", "MSCI", "ICE", "CME", "TRV", "AON", "MMC",
     # Tech mit Burggraben
-    "MSFT", "GOOGL", "META", "TXN", "QCOM", "KLAC", "LRCX", "CSCO", "ACN", "ADP", "TSM", "ASML", "SAP",
+    "MSFT", "GOOGL", "META", "NVDA", "AVGO", "TXN", "QCOM", "KLAC", "LRCX", "CSCO", "ACN", "ADP", "TSM", "ASML", "SAP",
     # Konsum & Marken
     "PG", "PEP", "COST", "HD", "LOW", "MCD", "YUM", "SBUX", "NKE", "CL", "KMB", "HSY",
     "MO", "PM", "TJX", "ROST", "ORLY", "AZO", "DPZ", "POOL", "DEO", "UL",
