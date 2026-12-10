@@ -1,0 +1,33 @@
+name: Testlauf (temporär)
+
+on:
+  push:
+    branches: [claude/daily-stock-suggestions-app-e9nfen]
+    paths: [.github/workflows/testrun.yml]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt lxml html5lib
+      - name: S&P 500 und Europa-Daten
+        run: |
+          python - <<'PY'
+          import io, requests, pandas as pd, yfinance as yf
+          html = requests.get("https://en.wikipedia.org/wiki/List_of_S%26P_500_companies",
+                              headers={"User-Agent": "Mozilla/5.0 (aktien-app)"}, timeout=30).text
+          t = pd.read_html(io.StringIO(html))[0]
+          syms = [s.replace(".", "-") for s in t["Symbol"]]
+          print("SP500_COUNT", len(syms))
+          print("SP500_LIST", ",".join(syms))
+          for sym in ("AZN.L", "SHEL.L", "NESN.SW", "SAP.DE", "MC.PA", "NOVO-B.CO", "ASML.AS"):
+              i = yf.Ticker(sym).info
+              print("EU", sym, {k: i.get(k) for k in ("currency", "financialCurrency", "currentPrice", "marketCap",
+                    "sharesOutstanding", "impliedSharesOutstanding", "trailingPE", "trailingEps", "dividendRate",
+                    "netIncomeToCommon", "totalRevenue", "targetMeanPrice", "fiftyTwoWeekHigh")})
+          PY
