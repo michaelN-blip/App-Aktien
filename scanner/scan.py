@@ -21,7 +21,8 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 import re  # noqa: E402
 
-from scoring import classify, score_buffett, score_innovation  # noqa: E402
+from microcaps import MAX_CAP, MICROCAPS, MIN_CAP, MIN_GROWTH, MIN_REVENUE  # noqa: E402
+from scoring import _series_cagr, big, classify, pct, score_buffett, score_innovation  # noqa: E402
 from universe import INNOVATION, VALUE  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -114,11 +115,30 @@ def _forward_growth(info: dict, ni_ttm_clean: float | None) -> float | None:
     return max(-0.5, min(fwd / trail - 1, 1.0))
 
 
+NON_NUMERIC_INFO = {"longName", "shortName", "sector", "industry", "country", "currency", "financialCurrency",
+                    "longBusinessSummary", "symbol", "quoteType"}
+
+
+def _sanitize(info: dict) -> dict:
+    """Yahoo liefert manchmal Text statt Zahl (z. B. KUV "Infinity" ohne Umsatz) -> None."""
+    out = {}
+    for k, v in info.items():
+        if k not in NON_NUMERIC_INFO and isinstance(v, str):
+            try:
+                v = float(v)
+            except ValueError:
+                pass
+        if isinstance(v, float) and not math.isfinite(v):
+            v = None
+        out[k] = v
+    return out
+
+
 def fetch(symbol: str) -> dict | None:
     import yfinance as yf
 
     t = yf.Ticker(symbol)
-    info = t.info or {}
+    info = _sanitize(t.info or {})
     price = info.get("currentPrice") or info.get("regularMarketPrice")
     if not price or not info.get("marketCap"):
         return None
@@ -311,12 +331,176 @@ def build(stocks_innov: list[dict], stocks_value: list[dict], day: str, previous
     })
 
 
+# ------------------------------------------------- Small Cap des Tages ---
+
+def theme_of(symbol: str) -> str | None:
+    return INNOVATION.get(symbol) or (MICROCAPS.get(symbol) or ("",))[0] or None
+
+
+def to_usd(x: float | None, cur: str | None) -> float | None:
+    """Betrag in Handelswährung -> USD."""
+    if x is None:
+        return None
+    cur = cur or "USD"
+    if cur in ("GBp", "GBX"):  # London notiert in Pence
+        x, cur = x / 100, "GBP"
+    rate = fx_rate(cur, "USD")
+    return x * rate if math.isfinite(rate) else None
+
+
+def market_cap_usd(s: dict) -> float | None:
+    return to_usd(s.get("market_cap"), s.get("currency")) if s.get("market_cap") else None
+
+
+def revenue_growth(s: dict) -> float | None:
+    """Umsatzwachstum zum Vorjahr (letztes Quartal), ohne Quartalszahl: Ø pro Jahr laut Jahresberichten."""
+    if s.get("revenue_growth") is not None:
+        return s["revenue_growth"]
+    return _series_cagr((s.get("history") or {}).get("revenue") or {})
+
+
+def microcap_reason(s: dict) -> str | None:
+    """Warum eine Aktie heute NICHT in Frage kommt (None = sie kommt in Frage)."""
+    mc = market_cap_usd(s)
+    if mc is None:
+        return "kein Börsenwert"
+    if mc >= MAX_CAP:
+        return "zu groß"
+    if mc < MIN_CAP:
+        return "zu klein"
+    rev = to_usd(s.get("revenue_ttm"), s.get("currency"))
+    if rev is None or rev < MIN_REVENUE:
+        return "noch kaum Umsatz"
+    g = revenue_growth(s)
+    if g is None or g < MIN_GROWTH:
+        return "Umsatz wächst zu wenig"
+    return None
+
+
+def _de(x, digits=2):
+    """Zahl im deutschen Format (Komma als Dezimaltrennzeichen, Minuszeichen)."""
+    return f"{x:.{digits}f}".replace("-", "−").replace(".", ",")
+
+
+def _cur(x, cur):
+    num, _, unit = big(x).partition(" ")
+    return f"{num.replace('-', '−').replace('.', ',')} {unit} {cur}".replace("  ", " ")
+
+
+def _pct(x):
+    return pct(x).replace("-", "−")
+
+
+def microcap_story(s: dict, r: dict, mc_usd: float) -> dict:
+    """Zusammenfassung auf Deutsch: Was macht die Firma, warum Zukunft, Zahlen, Risiken, Fazit."""
+    theme, what, future = MICROCAPS[s["symbol"]]
+    cur = s["currency"]
+    facts = [f"Börsenwert {_cur(mc_usd, 'USD')} – "
+             + ("ein kleines Unternehmen mit viel Luft nach oben." if mc_usd < 1e9 else "noch klein genug für eine Vervielfachung.")]
+    rev, growth = s.get("revenue_ttm"), revenue_growth(s)
+    if rev is None or rev < 10e6:
+        facts.append("Noch kaum Umsatz: Die Firma ist in der Entwicklungsphase, der Wert hängt an künftigen Durchbrüchen.")
+    else:
+        basis = "zum Vorjahresquartal" if s.get("revenue_growth") is not None else "pro Jahr"
+        g = f" ({'+' if growth >= 0 else '−'}{abs(growth) * 100:.0f} % {basis})" if growth is not None else ""
+        facts.append(f"Umsatz der letzten 12 Monate: {_cur(rev, cur)}{g}.")
+    gm, pm = s.get("gross_margin"), s.get("profit_margin")
+    if pm is not None and pm > 0:
+        facts.append(f"Die Firma ist profitabel (Nettomarge {_pct(pm)}, letzte 12 Monate).")
+    elif pm is not None and rev and rev >= 10e6:
+        facts.append(f"Sie macht noch Verluste (Nettomarge {_pct(pm)}, letzte 12 Monate).")
+    if gm is not None and rev and rev >= 10e6:
+        facts.append(f"Bruttomarge {_pct(gm)}" + (" – skalierbares Geschäft." if gm >= 0.5 else "."))
+    cash, debt, ni = s.get("total_cash") or 0, s.get("total_debt") or 0, s.get("net_income_ttm")
+    if ni is not None and ni < 0:
+        years = (cash - debt) / -ni
+        facts.append(f"Cash {_cur(cash, cur)}, Schulden {_cur(debt, cur)} – beim aktuellen Verlust reicht das Geld "
+                     f"rechnerisch {'etwa ' + _de(years, 1) + ' Jahre' if years > 0 else 'nicht'}.")
+    ins = s.get("insider_pct")
+    if ins and ins >= 0.05:
+        facts.append(f"Insider halten {_pct(ins)} der Aktien.")
+    hi, lo, price = s.get("fifty_two_high"), s.get("fifty_two_low"), s["price"]
+    if hi and lo:
+        facts.append(f"52-Wochen-Spanne {_de(lo)}–{_de(hi)} {cur}; der Kurs liegt {_pct(1 - price / hi)} unter dem Hoch."
+                     if price < hi * 0.97 else f"Der Kurs notiert nahe dem 52-Wochen-Hoch ({_de(hi)} {cur}).")
+    tp = s.get("target_price")
+    if tp:
+        up = tp / price - 1
+        facts.append(f"Analysten sehen im Schnitt ein Kursziel von {_de(tp)} {cur} "
+                     f"({'+' if up >= 0 else '−'}{abs(up) * 100:.0f} %).")
+
+    risk = r.get("risk") or {}
+    if rev is None or rev < 100e6:
+        stage = "Eine frühe Wette auf die Technologie – nur als kleine Beimischung geeignet."
+    elif pm is not None and pm > 0:
+        stage = "Schon profitabel – das senkt das Risiko für einen Small Cap deutlich."
+    elif growth is not None and growth >= 0.3:
+        stage = "Wächst bereits kräftig – jetzt muss der Weg zur Profitabilität folgen."
+    else:
+        stage = "Spannende Technologie, aber das Wachstum muss erst noch anziehen."
+    verdict = (f"Innovations-Score {r['score']}/100 ({r['label']}), Risiko {str(risk.get('name', '–')).lower()}. {stage} "
+               "Small Caps schwanken stark – Totalverlust ist möglich.")
+    watch = [x for x in r.get("risks", []) if not x.startswith("Spekulativ")][:4]
+    watch += [f"Risikofaktoren: {', '.join(risk['factors'])}"] if risk.get("factors") else []
+    return {"theme": theme, "what": what, "future": future, "facts": facts, "watch": watch, "verdict": verdict}
+
+
+def recent_microcaps(day: str, n: int) -> list[dict]:
+    """Die letzten n Small-Cap-Vorschläge vor `day` (neueste zuerst) aus der Historie."""
+    out = []
+    for h in sorted((DATA / "history").glob("*.json"), reverse=True):
+        if h.stem >= day:
+            continue
+        try:
+            p = (json.loads(h.read_text()).get("microcap") or {}).get("pick")
+        except Exception:  # noqa: BLE001
+            p = None
+        if p:
+            out.append({"date": h.stem, "symbol": p["symbol"], "name": p["name"], "theme": p.get("theme")})
+        if len(out) >= n:
+            break
+    return out
+
+
+def build_microcap(stocks: list[dict], day: str) -> dict | None:
+    """Genau eine Small Cap pro Tag – keine Wiederholung, bis die meisten Kandidaten einmal dran waren."""
+    cands, excluded = [], {}
+    for s in stocks:
+        why = microcap_reason(s)
+        if why:
+            excluded[why] = excluded.get(why, 0) + 1
+            continue
+        r = score_innovation(s, MICROCAPS[s["symbol"]][0])
+        r["market_cap_usd"] = market_cap_usd(s)
+        r["revenue_growth_used"] = revenue_growth(s)
+        cands.append((s, r))
+    if not cands:
+        return None
+    cands.sort(key=lambda x: -x[1]["score"])
+    recent = recent_microcaps(day, 60)
+    block = {x["symbol"] for x in recent[: max(1, int(len(cands) * 0.75))]}
+    fresh = [c for c in cands if c[1]["symbol"] not in block] or cands
+    rng = random.Random(f"{day}-microcap")
+    s, r = rng.choices(fresh, weights=[max(c[1]["score"], 5) ** 2 for c in fresh], k=1)[0]
+    pick = {**r, "story": microcap_story(s, r, r["market_cap_usd"]),
+            "description_en": s.get("summary")}
+    ranking = [{"symbol": r["symbol"], "name": r["name"], "theme": r["theme"], "score": r["score"],
+                "label": r["label"], "price": r["price"], "currency": r["currency"],
+                "market_cap_usd": r["market_cap_usd"], "risk": r["risk"]["name"], "risk_level": r["risk"]["level"],
+                "growth": r["revenue_growth_used"], "shown": r["symbol"] in block}
+               for s, r in cands]
+    return {"pick": pick, "candidates": ranking,
+            "recent": [{"date": day, "symbol": r["symbol"], "name": r["name"], "theme": r["theme"]}] + recent[:13],
+            "max_cap": MAX_CAP, "min_cap": MIN_CAP, "min_revenue": MIN_REVENUE, "min_growth": MIN_GROWTH,
+            "universe": len(MICROCAPS), "excluded": excluded}
+
+
 LOOKUP = DATA / "lookup"
 
 
 def analyze(s: dict, ms: dict) -> dict:
     """Vollständige Analyse einer Aktie nach beiden Strategien (für die Suche)."""
-    theme = INNOVATION.get(s["symbol"])
+    theme = theme_of(s["symbol"])
     b, i = score_buffett(s), score_innovation(s, theme)
     attach_morningstar([b, i], ms)
     info = classify(s, b, i, theme)
@@ -390,16 +574,50 @@ def lookup(query: str) -> str:
         alias.write_text(json.dumps({"query": query, "error": "nicht gefunden", "generated_at": _now()}))
         return f"Keine Aktie zu „{query}“ gefunden. Tipp: den Yahoo-Ticker verwenden (z. B. SAP, NESN.SW, ALV.DE)."
     a = analyze(s, load_morningstar())
-    write_lookup(a, custom=sym not in INNOVATION and sym not in VALUE)
+    write_lookup(a, custom=sym not in INNOVATION and sym not in VALUE and sym not in MICROCAPS)
     alias.write_text(json.dumps({"query": query, "symbol": sym, "file": slug(sym), "generated_at": _now()}))
     return (f"**{a['name']} ({sym})** bewertet.\n\n{a['verdict']}\n\n"
             f"Ergebnis in der App unter 🔎 Suche (nach ca. 1 Minute sichtbar).")
+
+
+def run(symbols):
+    out = []
+    for i, sym in enumerate(symbols, 1):
+        try:
+            d = fetch(sym)
+            if d:
+                out.append(d)
+                print(f"[{i}/{len(symbols)}] {sym} ok", flush=True)
+            else:
+                print(f"[{i}/{len(symbols)}] {sym} keine Daten", flush=True)
+        except Exception as e:  # noqa: BLE001
+            print(f"[{i}/{len(symbols)}] {sym} Fehler: {e}", flush=True)
+        time.sleep(0.3)
+    return out
+
+
+def microcap_only():
+    """Small Cap des Tages in die vorhandenen Daten des neuesten Tages einfügen (übrige Auswahl bleibt unverändert)."""
+    latest = DATA / "latest.json"
+    result = json.loads(latest.read_text())
+    stocks = run(list(MICROCAPS))
+    result["microcap"] = clean(build_microcap(stocks, result["date"]))
+    text = json.dumps(result, ensure_ascii=False, indent=1)
+    latest.write_text(text)
+    (DATA / "history" / f"{result['date']}.json").write_text(text)
+    ms = load_morningstar()
+    for s in stocks:
+        write_lookup(analyze(s, ms), custom=False)
+    p = (result["microcap"] or {}).get("pick")
+    print(f"Small Cap des Tages ({result['date']}): {p['symbol'] + ' – ' + p['name'] if p else 'keine'}")
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--limit", type=int, default=0, help="nur die ersten N Ticker je Liste (Test)")
     ap.add_argument("--lookup", help="nur eine Aktie bewerten (Ticker oder Name)")
+    ap.add_argument("--microcap-only", action="store_true",
+                    help="nur die Small Cap des Tages berechnen und in die heutigen Daten einfügen")
     args = ap.parse_args()
 
     if args.lookup is not None:
@@ -412,33 +630,23 @@ def main():
             sys.exit(2)  # nicht gefunden (oder Yahoo kurz gesperrt) -> Workflow versucht es erneut
         return
 
+    if args.microcap_only:
+        return microcap_only()
+
     innov_syms = list(INNOVATION)
     value_syms = list(VALUE)
+    micro_syms = list(MICROCAPS)
     if args.limit:
-        innov_syms, value_syms = innov_syms[: args.limit], value_syms[: args.limit]
+        innov_syms, value_syms, micro_syms = innov_syms[: args.limit], value_syms[: args.limit], micro_syms[: args.limit]
     idx_file = LOOKUP / "index.json"
     custom_syms = []
     if idx_file.exists() and not args.limit:
         custom_syms = [e["symbol"] for e in json.loads(idx_file.read_text())["stocks"] if e.get("custom")]
 
-    def run(symbols):
-        out = []
-        for i, sym in enumerate(symbols, 1):
-            try:
-                d = fetch(sym)
-                if d:
-                    out.append(d)
-                    print(f"[{i}/{len(symbols)}] {sym} ok", flush=True)
-                else:
-                    print(f"[{i}/{len(symbols)}] {sym} keine Daten", flush=True)
-            except Exception as e:  # noqa: BLE001
-                print(f"[{i}/{len(symbols)}] {sym} Fehler: {e}", flush=True)
-            time.sleep(0.3)
-        return out
-
     stocks_innov = run(innov_syms)
     stocks_value = run(value_syms)
     stocks_custom = run(custom_syms)
+    stocks_micro = run(micro_syms)
     if len(stocks_innov) + len(stocks_value) < 10:
         sys.exit("Zu wenige Daten geladen – Scan abgebrochen, alte Daten bleiben erhalten.")
 
@@ -453,6 +661,7 @@ def main():
             previous = json.loads(hist[-1].read_text()) if hist else None
 
     result = build(stocks_innov, stocks_value, day, previous)
+    result["microcap"] = clean(build_microcap(stocks_micro, day))
 
     (DATA / "history").mkdir(parents=True, exist_ok=True)
     text = json.dumps(result, ensure_ascii=False, indent=1)
@@ -464,13 +673,15 @@ def main():
     # Such-Analysen für alle Aktien (Universum + selbst gesuchte) aktualisieren
     ms = load_morningstar()
     seen = set()
-    for s in stocks_innov + stocks_value + stocks_custom:
+    for s in stocks_innov + stocks_value + stocks_custom + stocks_micro:
         if s["symbol"] in seen:
             continue
         seen.add(s["symbol"])
         write_lookup(analyze(s, ms), custom=s["symbol"] in custom_syms)
-    print(f"Fertig: {len(stocks_innov)} Innovations-, {len(stocks_value)} Value- und "
-          f"{len(stocks_custom)} selbst gesuchte Aktien bewertet.")
+    mc = (result.get("microcap") or {}).get("pick")
+    print(f"Fertig: {len(stocks_innov)} Innovations-, {len(stocks_value)} Value-, {len(stocks_micro)} Small-Cap- und "
+          f"{len(stocks_custom)} selbst gesuchte Aktien bewertet. Small Cap des Tages: "
+          f"{mc['symbol'] + ' – ' + mc['name'] if mc else 'keine'}")
 
 
 if __name__ == "__main__":

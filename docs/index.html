@@ -106,6 +106,20 @@ td.r, th.r { text-align: right; }
 .spinner { display: inline-block; width: 14px; height: 14px; border: 2px solid var(--line); border-top-color: var(--accent);
            border-radius: 50%; animation: spin 1s linear infinite; vertical-align: -2px; margin-right: 6px; }
 @keyframes spin { to { transform: rotate(360deg); } }
+.hero { --c: #7048e8; border-top: 4px solid var(--c); }
+@media (prefers-color-scheme: dark) { .hero { --c: #9775fa; } }
+.hero .kicker { font-size: 12px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--c); }
+.hero h2 { font-size: 26px; margin: 4px 0 2px; }
+.hero h4 { margin: 16px 0 4px; font-size: 14px; }
+.hero p { margin: 0; font-size: 15px; }
+.hero .facts li::before { content: "•"; position: absolute; left: 6px; color: var(--c); font-weight: 700; }
+.hero .verdict-box { margin-top: 16px; background: color-mix(in srgb, var(--c) 10%, transparent); border-radius: 10px; padding: 10px 12px; font-size: 14px; }
+.hero-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 0 24px; }
+@media (max-width: 760px) { .hero-cols { grid-template-columns: 1fr; } }
+.recent { display: flex; flex-wrap: wrap; gap: 6px; }
+.recent button { border: 1px solid var(--line); background: var(--card); color: var(--text); border-radius: 999px; padding: 4px 12px;
+                 font: inherit; font-size: 13px; cursor: pointer; }
+.recent button.today { border-color: #7048e8; font-weight: 700; }
 .empty { text-align: center; padding: 60px 20px; color: var(--muted); }
 footer { margin-top: 30px; font-size: 12px; color: var(--muted); }
 </style>
@@ -127,7 +141,8 @@ footer { margin-top: 30px; font-size: 12px; color: var(--muted); }
   </form>
 
   <nav class="tabs" role="tablist">
-    <button class="tab" role="tab" data-tab="innovation" aria-selected="true">🚀 Innovation · 10–100-Bagger</button>
+    <button class="tab" role="tab" data-tab="microcap" aria-selected="true">💎 Small Cap des Tages</button>
+    <button class="tab" role="tab" data-tab="innovation" aria-selected="false">🚀 Innovation · 10–100-Bagger</button>
     <button class="tab" role="tab" data-tab="buffett" aria-selected="false">🏛️ Buffett-Value</button>
     <button class="tab" role="tab" data-tab="ranking" aria-selected="false">📊 Gesamt-Ranking</button>
     <button class="tab" role="tab" data-tab="suche" aria-selected="false">🔎 Suche</button>
@@ -144,6 +159,14 @@ footer { margin-top: 30px; font-size: 12px; color: var(--muted); }
 
 <script>
 const INTRO = {
+  microcap: `<b>Jeden Tag eine neue innovative Aktie unter 3 Mrd. USD Börsenwert, deren Umsatz schon wächst</b> – mit Zusammenfassung.
+    <details style="border:0;padding:4px 0 0"><summary>So wird ausgewählt</summary>
+    Die Auswahl kommt aus einer kuratierten Liste von Firmen mit Zukunftstechnologien (Quantensicherheit, Raumfahrt,
+    Batterien, Kernkraft, Photonik, KI, Robotik, Drohnen, Robotaxis, Medizintechnik …). Täglich live geprüft wird:
+    Börsenwert 50 Mio. bis 3 Mrd. USD, mindestens 20 Mio. USD Umsatz und mindestens 10 % Umsatzwachstum zum Vorjahr.
+    Firmen ohne Umsatz oder mit schrumpfendem Umsatz bleiben draußen, bis sie wieder wachsen. Gewählt wird gewichtet nach dem Innovations-Score – und keine Aktie kommt wieder, bevor die
+    meisten anderen einmal dran waren. Small Caps sind <b>sehr riskant</b>: starke Schwankungen, Kapitalerhöhungen und
+    Totalverlust sind möglich.</details>`,
   innovation: `<b>10- bis 100-Bagger nach Christopher Mayer („100 Baggers“).</b> Bewertet wird nicht der Cashflow, sondern
     die <b>Wachstumschance</b>: Wachstumstempo und -beständigkeit, kleine Größe (Luft nach oben), skalierbares Geschäft,
     Gründer mit eigenem Geld, Innovationskraft, Weg zur Profitabilität, finanzielle Reichweite – und ein Startpreis,
@@ -163,7 +186,7 @@ const INTRO = {
     <br><br><b>Fairer Wert & Potenzial</b> sind grobe Modell-Schätzungen (Buffett: Discounted Cashflow bzw. faires KGV;
     Innovation: 5-Jahres-Umsatzmodell). Sie hängen stark von den Annahmen ab – die Spanne pessimistisch/optimistisch zeigt, wie unsicher sie sind.`,
 };
-let data = null, tab = "innovation";
+let data = null, tab = "microcap";
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const fmtPrice = (p, cur) => p == null ? "–" : new Intl.NumberFormat("de-DE", {style: "currency", currency: cur || "USD"}).format(p);
@@ -274,6 +297,72 @@ function card(p, kind) {
       <a href="https://www.google.com/finance/quote/${encodeURIComponent(p.symbol)}" target="_blank" rel="noopener">Google Finance ↗</a>
     </div>
   </article>`;
+}
+
+const fmtCap = x => x == null ? "–" : x >= 1e9 ? `${(x / 1e9).toFixed(2).replace(".", ",")} Mrd. USD`
+                                                  : `${Math.round(x / 1e6)} Mio. USD`;
+
+function microcapView(m) {
+  if (!m || !m.pick) return `<div class="panel">Für diesen Tag gibt es noch keine Small Cap des Tages
+    (die Funktion gibt es seit Dezember 2026). Wähle oben „Heute / neueste“.</div>`;
+  const p = m.pick, st = p.story || {};
+  const li = (xs, cls) => (xs || []).map(x => `<li class="${cls}">${esc(x)}</li>`).join("");
+  const recent = (m.recent || []).map((r, i) => `<button class="${i === 0 ? "today" : ""}" title="${esc(r.name)} · ${esc(r.theme || "")}"
+      onclick="openDay(${esc(JSON.stringify(r.date))})">${new Date(r.date + "T12:00:00").toLocaleDateString("de-DE", {day: "numeric", month: "numeric"})}
+      · <b>${esc(r.symbol)}</b></button>`).join("");
+  const cands = (m.candidates || []).map((c, i) => `<tr><td>${i + 1}</td>
+      <td><b>${esc(c.symbol)}</b><div class="sub" style="font-size:12px">${esc(c.name)}</div></td>
+      <td>${esc(c.theme)}</td><td class="r">${fmtCap(c.market_cap_usd)}</td><td class="r">${fmtPct(c.growth)}</td>
+      <td><span class="risk risk${c.risk_level}">${esc(c.risk)}</span></td>
+      <td class="r" style="--c:#7048e8">${c.score}<div class="bar"><i style="width:${c.score}%"></i></div></td>
+      <td>${c.shown ? '<span class="chip">schon gezeigt</span>' : ""}</td></tr>`).join("");
+  return `<article class="panel hero">
+      <div class="kicker">💎 Small Cap des Tages · unter ${fmtCap(m.max_cap).replace(",00", "")} Börsenwert · Umsatz wächst</div>
+      <h2>${esc(p.name)}</h2>
+      <div class="sub">${esc(p.symbol)}${p.sector ? " · " + esc(p.sector) : ""}${p.country ? " · " + esc(p.country) : ""}</div>
+      <div class="chips" style="margin:10px 0 4px">
+        <span class="chip label">${esc(st.theme || p.theme || "")}</span>
+        <span class="chip">Kurs ${fmtPrice(p.price, p.currency)}</span>
+        <span class="chip">Börsenwert ${fmtCap(p.market_cap_usd)}</span>
+        ${p.revenue_growth_used != null ? `<span class="chip">Umsatz ${fmtPct(p.revenue_growth_used)}</span>` : ""}
+        <span class="chip">Score ${p.score}/100 · ${esc(p.label)}</span>
+        ${p.risk ? `<span class="risk risk${p.risk.level}">Risiko ${esc(p.risk.name)}</span>` : ""}
+      </div>
+      <div class="hero-cols">
+        <div>
+          <h4>🔬 Was macht die Firma?</h4><p>${esc(st.what)}</p>
+          <h4>🚀 Warum könnte sie in Zukunft wichtig sein?</h4><p>${esc(st.future)}</p>
+        </div>
+        <div>
+          <h4>📊 Zahlen auf einen Blick</h4><ul class="facts">${li(st.facts, "")}</ul>
+          ${st.watch?.length ? `<h4>⚠️ Worauf achten?</h4><ul>${li(st.watch, "con")}</ul>` : ""}
+        </div>
+      </div>
+      <div class="verdict-box"><b>Fazit:</b> ${esc(st.verdict)}</div>
+      ${p.description_en ? `<details style="margin-top:12px"><summary>Firmenbeschreibung (Yahoo, englisch)</summary>
+        <p class="summary">${esc(p.description_en)}…</p></details>` : ""}
+      <div class="links" style="margin-top:12px">
+        <a href="https://finance.yahoo.com/quote/${encodeURIComponent(p.symbol)}" target="_blank" rel="noopener">Yahoo Finance ↗</a>
+        <a href="https://www.google.com/finance/quote/${encodeURIComponent(p.symbol)}" target="_blank" rel="noopener">Google Finance ↗</a>
+        <a href="https://www.google.com/search?q=${encodeURIComponent(p.name + " news")}&tbm=nws" target="_blank" rel="noopener">Aktuelle News ↗</a>
+      </div>
+    </article>
+    ${recent ? `<div class="panel"><div class="rules-head" style="margin-bottom:8px">Bisherige Vorschläge</div><div class="recent">${recent}</div></div>` : ""}
+    <div class="grid"><div><p class="kind-head">🚀 Bewertung im Detail</p>${card({...p, new_today: false}, "innovation")}</div></div>
+    <h3>Alle ${(m.candidates || []).length} Kandidaten unter ${fmtCap(m.max_cap).replace(",00", "")} mit Umsatzwachstum</h3>
+    ${m.excluded && Object.keys(m.excluded).length ? `<p class="sub" style="font-size:13px">Heute nicht in Frage: ${
+      Object.entries(m.excluded).map(([k, v]) => `${v}× ${esc(k)}`).join(" · ")}</p>` : ""}
+    <div class="table-card"><table><tr><th>#</th><th>Aktie</th><th>Thema</th><th class="r">Börsenwert</th>
+      <th class="r">Wachstum</th><th>Risiko</th><th class="r">Score</th><th></th></tr>${cands}</table></div>`;
+}
+
+let allDates = [];
+function openDay(d) {
+  const latest = d === allDates[0];
+  if (!latest && !allDates.includes(d)) return;
+  $("#day").value = latest ? "latest" : d;
+  load(latest ? "latest.json" : `history/${d}.json`);
+  window.scrollTo({top: 0});
 }
 
 function rankingTable(list, kind, title) {
@@ -405,7 +494,9 @@ function render() {
     return;
   }
   if (!data) return;
-  if (tab === "ranking") {
+  if (tab === "microcap") {
+    $("#content").innerHTML = microcapView(data.microcap);
+  } else if (tab === "ranking") {
     $("#content").innerHTML = rankingTable(data.innovation.ranking, "innovation", "🚀 Innovation")
                             + rankingTable(data.buffett.ranking, "buffett", "🏛️ Buffett-Value");
   } else {
@@ -435,6 +526,7 @@ $("#day").onchange = e => load(e.target.value === "latest" ? "latest.json" : `hi
 (async () => {
   try {
     const idx = await (await fetch(`data/index.json?v=${Date.now()}`)).json();
+    allDates = idx.dates;
     $("#day").innerHTML = `<option value="latest">Heute / neueste</option>` +
       idx.dates.map(d => `<option value="${esc(d)}">${new Date(d + "T12:00:00").toLocaleDateString("de-DE")}</option>`).join("");
   } catch { $("#day").innerHTML = `<option value="latest">Heute / neueste</option>`; }

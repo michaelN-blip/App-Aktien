@@ -1,0 +1,3723 @@
+{
+ "date": "2026-12-07",
+ "generated_at": "2026-12-07T06:26+00:00",
+ "innovation": {
+  "picks": [
+   {
+    "symbol": "SERV",
+    "name": "Serve Robotics Inc.",
+    "sector": "Industrials",
+    "industry": "Integrated Freight & Logistics",
+    "country": "United States",
+    "currency": "USD",
+    "price": 2.45,
+    "market_cap": 215317648,
+    "summary": "Serve Robotics Inc. designs, develops, and operates low-emission robots that serve people in public and commercial spaces for food delivery activity in the United States. It builds self-driving delivery robots. Serve Robotics Inc. was founded in 2017 and is based in San Carlos, California.",
+    "score": 79,
+    "label": "Hohes Bagger-Potenzial",
+    "criteria": [
+     {
+      "name": "Wachstumstempo",
+      "value": "313 %",
+      "points": 20,
+      "max": 20,
+      "hint": "Umsatzwachstum – ein Vervielfacher wächst > 30 % pro Jahr"
+     },
+     {
+      "name": "Wachstums-Beständigkeit",
+      "value": "3/3 Jahre gestiegen · beschleunigt",
+      "points": 10,
+      "max": 10,
+      "hint": "Jedes Jahr mehr Umsatz, idealerweise schneller werdend"
+     },
+     {
+      "name": "Größe / Luft nach oben",
+      "value": "215.3 Mio.",
+      "points": 15,
+      "max": 15,
+      "hint": "100-Bagger starten klein – ab 100 Mrd. wird 100x unrealistisch"
+     },
+     {
+      "name": "Skalierbarkeit (Bruttomarge)",
+      "value": "0 %",
+      "points": 0,
+      "max": 10,
+      "hint": "Jeder zusätzliche Umsatz bringt viel Gewinn"
+     },
+     {
+      "name": "Gründer/Insider-Anteil",
+      "value": "5.9 %",
+      "points": 6,
+      "max": 10,
+      "hint": "Mayer: Eigentümer-Manager mit eigenem Geld im Spiel"
+     },
+     {
+      "name": "Innovationskraft",
+      "value": "F&E 1708 % · Liefer-Roboter",
+      "points": 10,
+      "max": 10,
+      "hint": "Forschungsquote und Zukunftsthema"
+     },
+     {
+      "name": "Weg zur Profitabilität",
+      "value": "Marge -20075 % → -3835 %",
+      "points": 8,
+      "max": 10,
+      "hint": "Mit dem Wachstum sollten die Verluste schrumpfen"
+     },
+     {
+      "name": "Preis vs. Wachstum",
+      "value": "KUV 21.7 bei 313 % Wachstum",
+      "points": 10,
+      "max": 10,
+      "hint": "Nicht zu teuer einsteigen: KUV ÷ Wachstum in % klein"
+     },
+     {
+      "name": "Finanzielle Reichweite",
+      "value": "Geld reicht ~0.9 Jahre",
+      "points": 0,
+      "max": 5,
+      "hint": "Genug Geld, um bis zur Profitabilität durchzuhalten"
+     }
+    ],
+    "reasons": [
+     "Wächst den Umsatz um 313 % pro Jahr",
+     "Wachstum beschleunigt sich (313 % zuletzt vs. 191 % im Schnitt)",
+     "Noch klein (Börsenwert 215.3 Mio.) – viel Raum für Vervielfachung",
+     "Zukunftsthema: Liefer-Roboter",
+     "Verluste schrumpfen schnell (Nettomarge -20075 % → -3835 %)",
+     "Günstig im Verhältnis zum Wachstum (KUV 21.7)"
+    ],
+    "risks": [
+     "Niedrige Bruttomarge (0 %) – Wachstum ist teuer erkauft",
+     "Geld reicht nicht lange – Kapitalerhöhung (Verwässerung) wahrscheinlich",
+     "Mehr als 50 % unter dem 52-Wochen-Hoch – hohe Schwankungen",
+     "Sehr volatil (Beta 3.0)",
+     "Spekulativ: Totalverlust möglich – nur kleine Positionen"
+    ],
+    "fair_value": null,
+    "fair_low": null,
+    "fair_high": null,
+    "potential": null,
+    "potential_low": null,
+    "potential_high": null,
+    "valuation_method": "Nicht berechenbar: erst 9.9 Mio. Umsatz – der Wert hängt allein an künftigen Durchbrüchen (Produkt, Zulassung, Aufträge). Reine Wette auf die Innovation.",
+    "risk": {
+     "level": 4,
+     "name": "Sehr hoch",
+     "points": 10,
+     "factors": [
+      "sehr volatil (Beta 3.0)",
+      "über 50 % unter dem Jahreshoch",
+      "geringe Gewinnmarge",
+      "sehr hohe Bewertung",
+      "kaum Umsatz – Geschäftsmodell noch unbewiesen",
+      "kleines Unternehmen"
+     ]
+    },
+    "theme": "Liefer-Roboter",
+    "upside": 2.3401,
+    "growth_chance": "Hoch",
+    "growth_points": "48/55",
+    "bagger": null,
+    "metrics": {
+     "Umsatzwachstum": "313 %",
+     "Bruttomarge": "0 %",
+     "KUV": "21.7",
+     "Marktkap.": "215.3 Mio.",
+     "Insider": "5.9 %",
+     "Kursziel Analysten": "8.18"
+    },
+    "new_today": false
+   },
+   {
+    "symbol": "CRWV",
+    "name": "CoreWeave, Inc.",
+    "sector": "Technology",
+    "industry": "Software - Infrastructure",
+    "country": "United States",
+    "currency": "USD",
+    "price": 47.94,
+    "market_cap": 26660665344,
+    "summary": "CoreWeave, Inc. operates as a cloud infrastructure technology company in the United States, Denmark, Middle East and Asia Pacific. The company offers CoreWeave Cloud platform that comprises proprietary software and cloud services that deliver the automation and efficiency needed to manage complex artificial intelligence (AI) infrastructure at scale. It also offers data and storage solutions, such ",
+    "score": 74,
+    "label": "Hohes Bagger-Potenzial",
+    "criteria": [
+     {
+      "name": "Wachstumstempo",
+      "value": "168 %",
+      "points": 20,
+      "max": 20,
+      "hint": "Umsatzwachstum – ein Vervielfacher wächst > 30 % pro Jahr"
+     },
+     {
+      "name": "Wachstums-Beständigkeit",
+      "value": "3/3 Jahre gestiegen",
+      "points": 7,
+      "max": 10,
+      "hint": "Jedes Jahr mehr Umsatz, idealerweise schneller werdend"
+     },
+     {
+      "name": "Größe / Luft nach oben",
+      "value": "26.7 Mrd.",
+      "points": 8,
+      "max": 15,
+      "hint": "100-Bagger starten klein – ab 100 Mrd. wird 100x unrealistisch"
+     },
+     {
+      "name": "Skalierbarkeit (Bruttomarge)",
+      "value": "67 %",
+      "points": 7,
+      "max": 10,
+      "hint": "Jeder zusätzliche Umsatz bringt viel Gewinn"
+     },
+     {
+      "name": "Gründer/Insider-Anteil",
+      "value": "18.4 %",
+      "points": 10,
+      "max": 10,
+      "hint": "Mayer: Eigentümer-Manager mit eigenem Geld im Spiel"
+     },
+     {
+      "name": "Innovationskraft",
+      "value": "F&E – · KI-Cloud",
+      "points": 4,
+      "max": 10,
+      "hint": "Forschungsquote und Zukunftsthema"
+     },
+     {
+      "name": "Weg zur Profitabilität",
+      "value": "Marge -182 % → -23 %",
+      "points": 8,
+      "max": 10,
+      "hint": "Mit dem Wachstum sollten die Verluste schrumpfen"
+     },
+     {
+      "name": "Preis vs. Wachstum",
+      "value": "KUV 2.7 bei 168 % Wachstum",
+      "points": 10,
+      "max": 10,
+      "hint": "Nicht zu teuer einsteigen: KUV ÷ Wachstum in % klein"
+     },
+     {
+      "name": "Finanzielle Reichweite",
+      "value": "mehr Schulden als Cash",
+      "points": 0,
+      "max": 5,
+      "hint": "Genug Geld, um bis zur Profitabilität durchzuhalten"
+     }
+    ],
+    "reasons": [
+     "Wächst den Umsatz um 168 % pro Jahr",
+     "Skalierbares Geschäftsmodell (Bruttomarge 67 %)",
+     "Insider halten 18 % – Management zieht mit den Aktionären an einem Strang",
+     "Zukunftsthema: KI-Cloud",
+     "Verluste schrumpfen schnell (Nettomarge -182 % → -23 %)",
+     "Günstig im Verhältnis zum Wachstum (KUV 2.7)"
+    ],
+    "risks": [
+     "Geld reicht nicht lange – Kapitalerhöhung (Verwässerung) wahrscheinlich",
+     "Mehr als 50 % unter dem 52-Wochen-Hoch – hohe Schwankungen",
+     "Spekulativ: Totalverlust möglich – nur kleine Positionen"
+    ],
+    "fair_value": 133.3278,
+    "fair_low": 0.0,
+    "fair_high": 540.2224,
+    "valuation_method": "Wachstumsmodell: Umsatz 5 Jahre (Start max. 100 %), Wachstumschance mittel → Wachstum flacht mittel ab; reife Gewinnmarge, Exit-KGV 25 (optimistisch 40; pessimistisch 12 bei stockendem Wachstum und halber Marge), 12 % Mindestrendite",
+    "potential": 1.7811,
+    "potential_low": -1.0,
+    "potential_high": 10.2687,
+    "risk": {
+     "level": 4,
+     "name": "Sehr hoch",
+     "points": 7,
+     "factors": [
+      "über 50 % unter dem Jahreshoch",
+      "macht Verluste",
+      "hohe Verschuldung",
+      "mehr Schulden als Cash bei Verlusten",
+      "Wert schwer zu schätzen (große Spanne)"
+     ]
+    },
+    "theme": "KI-Cloud",
+    "upside": 1.3201,
+    "growth_chance": "Mittel",
+    "growth_points": "39/55",
+    "bagger": {
+     "low": 0.0,
+     "base": 5.55,
+     "high": 25.6126
+    },
+    "metrics": {
+     "Umsatzwachstum": "168 %",
+     "Bruttomarge": "67 %",
+     "KUV": "2.7",
+     "Marktkap.": "26.7 Mrd.",
+     "Insider": "18.4 %",
+     "Kursziel Analysten": "111.22"
+    },
+    "new_today": true
+   },
+   {
+    "symbol": "HIMS",
+    "name": "Hims & Hers Health, Inc.",
+    "sector": "Healthcare",
+    "industry": "Drug Manufacturers - Specialty & Generic",
+    "country": "United States",
+    "currency": "USD",
+    "price": 14.87,
+    "market_cap": 3485712640,
+    "summary": "Hims & Hers Health, Inc. operates as a consumer-first health and wellness platform that connects consumers to licensed healthcare professionals in the United States, the United Kingdom, Canada, Germany, the Republic of Ireland, France, Spain, Australia, and internationally. The company offers a range of curated prescription and non-prescription health and wellness products and services available t",
+    "score": 71,
+    "label": "Hohes Bagger-Potenzial",
+    "criteria": [
+     {
+      "name": "Wachstumstempo",
+      "value": "49 %",
+      "points": 15,
+      "max": 20,
+      "hint": "Umsatzwachstum – ein Vervielfacher wächst > 30 % pro Jahr"
+     },
+     {
+      "name": "Wachstums-Beständigkeit",
+      "value": "3/3 Jahre gestiegen",
+      "points": 7,
+      "max": 10,
+      "hint": "Jedes Jahr mehr Umsatz, idealerweise schneller werdend"
+     },
+     {
+      "name": "Größe / Luft nach oben",
+      "value": "3.5 Mrd.",
+      "points": 12,
+      "max": 15,
+      "hint": "100-Bagger starten klein – ab 100 Mrd. wird 100x unrealistisch"
+     },
+     {
+      "name": "Skalierbarkeit (Bruttomarge)",
+      "value": "65 %",
+      "points": 7,
+      "max": 10,
+      "hint": "Jeder zusätzliche Umsatz bringt viel Gewinn"
+     },
+     {
+      "name": "Gründer/Insider-Anteil",
+      "value": "5.0 %",
+      "points": 6,
+      "max": 10,
+      "hint": "Mayer: Eigentümer-Manager mit eigenem Geld im Spiel"
+     },
+     {
+      "name": "Innovationskraft",
+      "value": "F&E 6 % · Digitale Gesundheit",
+      "points": 6,
+      "max": 10,
+      "hint": "Forschungsquote und Zukunftsthema"
+     },
+     {
+      "name": "Weg zur Profitabilität",
+      "value": "Marge -12 % → 5 %",
+      "points": 8,
+      "max": 10,
+      "hint": "Mit dem Wachstum sollten die Verluste schrumpfen"
+     },
+     {
+      "name": "Preis vs. Wachstum",
+      "value": "KUV 1.2 bei 49 % Wachstum",
+      "points": 10,
+      "max": 10,
+      "hint": "Nicht zu teuer einsteigen: KUV ÷ Wachstum in % klein"
+     },
+     {
+      "name": "Finanzielle Reichweite",
+      "value": "mehr Schulden als Cash",
+      "points": 0,
+      "max": 5,
+      "hint": "Genug Geld, um bis zur Profitabilität durchzuhalten"
+     }
+    ],
+    "reasons": [
+     "Wächst den Umsatz um 49 % pro Jahr",
+     "Noch klein (Börsenwert 3.5 Mrd.) – viel Raum für Vervielfachung",
+     "Skalierbares Geschäftsmodell (Bruttomarge 65 %)",
+     "Zukunftsthema: Digitale Gesundheit",
+     "Verluste schrumpfen schnell (Nettomarge -12 % → 5 %)",
+     "Günstig im Verhältnis zum Wachstum (KUV 1.2)"
+    ],
+    "risks": [
+     "Geld reicht nicht lange – Kapitalerhöhung (Verwässerung) wahrscheinlich",
+     "Mehr als 50 % unter dem 52-Wochen-Hoch – hohe Schwankungen",
+     "Sehr volatil (Beta 2.6)",
+     "Spekulativ: Totalverlust möglich – nur kleine Positionen"
+    ],
+    "fair_value": 93.0882,
+    "fair_low": 6.9877,
+    "fair_high": 335.5592,
+    "valuation_method": "Wachstumsmodell: Umsatz 5 Jahre (Start max. 100 %), Wachstumschance mittel → Wachstum flacht mittel ab; reife Gewinnmarge, Exit-KGV 25 (optimistisch 40; pessimistisch 12 bei stockendem Wachstum und halber Marge), 12 % Mindestrendite",
+    "potential": 5.2601,
+    "potential_low": -0.5301,
+    "potential_high": 21.5662,
+    "risk": {
+     "level": 4,
+     "name": "Sehr hoch",
+     "points": 10,
+     "factors": [
+      "sehr volatil (Beta 2.6)",
+      "über 50 % unter dem Jahreshoch",
+      "macht Verluste",
+      "hohe Verschuldung",
+      "mehr Schulden als Cash bei Verlusten",
+      "mittelgroßes Unternehmen",
+      "Wert schwer zu schätzen (große Spanne)"
+     ]
+    },
+    "theme": "Digitale Gesundheit",
+    "upside": 0.7588,
+    "growth_chance": "Mittel",
+    "growth_points": "36/55",
+    "bagger": {
+     "low": 0.8466,
+     "base": 11.5106,
+     "high": 48.9753
+    },
+    "metrics": {
+     "Umsatzwachstum": "49 %",
+     "Bruttomarge": "65 %",
+     "KUV": "1.2",
+     "Marktkap.": "3.5 Mrd.",
+     "Insider": "5.0 %",
+     "Kursziel Analysten": "26.15"
+    },
+    "new_today": true
+   },
+   {
+    "symbol": "SOUN",
+    "name": "SoundHound AI, Inc.",
+    "sector": "Technology",
+    "industry": "Software - Application",
+    "country": "United States",
+    "currency": "USD",
+    "price": 2.98,
+    "market_cap": 1455412352,
+    "summary": "SoundHound AI, Inc. provides independent voice artificial intelligence (AI) solutions that enables businesses across the automotive, TV, IoT, and customer service industries to deliver conversational experiences to customers in the United States, Korea, France, Japan, Germany, and internationally. The company offers Houndify platform, which provides a suite of Houndify tools to help brands build c",
+    "score": 71,
+    "label": "Hohes Bagger-Potenzial",
+    "criteria": [
+     {
+      "name": "Wachstumstempo",
+      "value": "48 %",
+      "points": 15,
+      "max": 20,
+      "hint": "Umsatzwachstum – ein Vervielfacher wächst > 30 % pro Jahr"
+     },
+     {
+      "name": "Wachstums-Beständigkeit",
+      "value": "3/3 Jahre gestiegen",
+      "points": 7,
+      "max": 10,
+      "hint": "Jedes Jahr mehr Umsatz, idealerweise schneller werdend"
+     },
+     {
+      "name": "Größe / Luft nach oben",
+      "value": "1.5 Mrd.",
+      "points": 15,
+      "max": 15,
+      "hint": "100-Bagger starten klein – ab 100 Mrd. wird 100x unrealistisch"
+     },
+     {
+      "name": "Skalierbarkeit (Bruttomarge)",
+      "value": "40 %",
+      "points": 4,
+      "max": 10,
+      "hint": "Jeder zusätzliche Umsatz bringt viel Gewinn"
+     },
+     {
+      "name": "Gründer/Insider-Anteil",
+      "value": "1.9 %",
+      "points": 2,
+      "max": 10,
+      "hint": "Mayer: Eigentümer-Manager mit eigenem Geld im Spiel"
+     },
+     {
+      "name": "Innovationskraft",
+      "value": "F&E 58 % · Sprach-KI",
+      "points": 10,
+      "max": 10,
+      "hint": "Forschungsquote und Zukunftsthema"
+     },
+     {
+      "name": "Weg zur Profitabilität",
+      "value": "Marge -371 % → -87 %",
+      "points": 8,
+      "max": 10,
+      "hint": "Mit dem Wachstum sollten die Verluste schrumpfen"
+     },
+     {
+      "name": "Preis vs. Wachstum",
+      "value": "KUV 6.5 bei 48 % Wachstum",
+      "points": 10,
+      "max": 10,
+      "hint": "Nicht zu teuer einsteigen: KUV ÷ Wachstum in % klein"
+     },
+     {
+      "name": "Finanzielle Reichweite",
+      "value": "Geld reicht ~1.1 Jahre",
+      "points": 0,
+      "max": 5,
+      "hint": "Genug Geld, um bis zur Profitabilität durchzuhalten"
+     }
+    ],
+    "reasons": [
+     "Wächst den Umsatz um 48 % pro Jahr",
+     "Noch klein (Börsenwert 1.5 Mrd.) – viel Raum für Vervielfachung",
+     "Zukunftsthema: Sprach-KI",
+     "Verluste schrumpfen schnell (Nettomarge -371 % → -87 %)",
+     "Günstig im Verhältnis zum Wachstum (KUV 6.5)"
+    ],
+    "risks": [
+     "Geld reicht nicht lange – Kapitalerhöhung (Verwässerung) wahrscheinlich",
+     "Mehr als 50 % unter dem 52-Wochen-Hoch – hohe Schwankungen",
+     "Sehr volatil (Beta 3.1)",
+     "Spekulativ: Totalverlust möglich – nur kleine Positionen"
+    ],
+    "fair_value": 2.8463,
+    "fair_low": 0.3901,
+    "fair_high": 9.3159,
+    "valuation_method": "Wachstumsmodell: Umsatz 5 Jahre (Start max. 100 %), Wachstumschance mittel → Wachstum flacht mittel ab; reife Gewinnmarge, Exit-KGV 25 (optimistisch 40; pessimistisch 12 bei stockendem Wachstum und halber Marge), 12 % Mindestrendite",
+    "potential": -0.0449,
+    "potential_low": -0.8691,
+    "potential_high": 2.1261,
+    "risk": {
+     "level": 4,
+     "name": "Sehr hoch",
+     "points": 9,
+     "factors": [
+      "sehr volatil (Beta 3.1)",
+      "über 50 % unter dem Jahreshoch",
+      "macht Verluste",
+      "kleines Unternehmen",
+      "Wert schwer zu schätzen (große Spanne)"
+     ]
+    },
+    "theme": "Sprach-KI",
+    "upside": 2.7472,
+    "growth_chance": "Mittel",
+    "growth_points": "40/55",
+    "bagger": {
+     "low": 0.22,
+     "base": 1.7678,
+     "high": 6.88
+    },
+    "metrics": {
+     "Umsatzwachstum": "48 %",
+     "Bruttomarge": "40 %",
+     "KUV": "6.5",
+     "Marktkap.": "1.5 Mrd.",
+     "Insider": "1.9 %",
+     "Kursziel Analysten": "11.17"
+    },
+    "new_today": true
+   },
+   {
+    "symbol": "IOT",
+    "name": "Samsara Inc.",
+    "sector": "Technology",
+    "industry": "Software - Infrastructure",
+    "country": "United States",
+    "currency": "USD",
+    "price": 43.02,
+    "market_cap": 25192734720,
+    "summary": "Samsara Inc. provides solutions to connect physical operations data to its connected operations platform in the United States and internationally. The company's Connected Operations Platform includes Data Platform, which ingests, aggregates, and enriches data from its IoT devices and a growing ecosystem of connected assets and third-party systems, and which has embedded capabilities for AI, workfl",
+    "score": 69,
+    "label": "Spannend",
+    "criteria": [
+     {
+      "name": "Wachstumstempo",
+      "value": "30 %",
+      "points": 15,
+      "max": 20,
+      "hint": "Umsatzwachstum – ein Vervielfacher wächst > 30 % pro Jahr"
+     },
+     {
+      "name": "Wachstums-Beständigkeit",
+      "value": "3/3 Jahre gestiegen",
+      "points": 7,
+      "max": 10,
+      "hint": "Jedes Jahr mehr Umsatz, idealerweise schneller werdend"
+     },
+     {
+      "name": "Größe / Luft nach oben",
+      "value": "25.2 Mrd.",
+      "points": 8,
+      "max": 15,
+      "hint": "100-Bagger starten klein – ab 100 Mrd. wird 100x unrealistisch"
+     },
+     {
+      "name": "Skalierbarkeit (Bruttomarge)",
+      "value": "77 %",
+      "points": 10,
+      "max": 10,
+      "hint": "Jeder zusätzliche Umsatz bringt viel Gewinn"
+     },
+     {
+      "name": "Gründer/Insider-Anteil",
+      "value": "3.8 %",
+      "points": 2,
+      "max": 10,
+      "hint": "Mayer: Eigentümer-Manager mit eigenem Geld im Spiel"
+     },
+     {
+      "name": "Innovationskraft",
+      "value": "F&E 21 % · Industrie-IoT",
+      "points": 10,
+      "max": 10,
+      "hint": "Forschungsquote und Zukunftsthema"
+     },
+     {
+      "name": "Weg zur Profitabilität",
+      "value": "Marge -38 % → -1 %",
+      "points": 8,
+      "max": 10,
+      "hint": "Mit dem Wachstum sollten die Verluste schrumpfen"
+     },
+     {
+      "name": "Preis vs. Wachstum",
+      "value": "KUV 12.8 bei 30 % Wachstum",
+      "points": 4,
+      "max": 10,
+      "hint": "Nicht zu teuer einsteigen: KUV ÷ Wachstum in % klein"
+     },
+     {
+      "name": "Finanzielle Reichweite",
+      "value": "profitabel · Cash 765.3 Mio. / Schulden 65.7 Mio.",
+      "points": 5,
+      "max": 5,
+      "hint": "Genug Geld, um bis zur Profitabilität durchzuhalten"
+     }
+    ],
+    "reasons": [
+     "Wächst den Umsatz um 30 % pro Jahr",
+     "Skalierbares Geschäftsmodell (Bruttomarge 77 %)",
+     "Zukunftsthema: Industrie-IoT",
+     "Verluste schrumpfen schnell (Nettomarge -38 % → -1 %)"
+    ],
+    "risks": [
+     "Spekulativ: Totalverlust möglich – nur kleine Positionen"
+    ],
+    "fair_value": 28.9636,
+    "fair_low": 4.7136,
+    "fair_high": 87.3095,
+    "valuation_method": "Wachstumsmodell: Umsatz 5 Jahre (Start max. 100 %), Wachstumschance hoch → Wachstum flacht langsam ab; reife Gewinnmarge, Exit-KGV 25 (optimistisch 40; pessimistisch 12 bei stockendem Wachstum und halber Marge), 12 % Mindestrendite",
+    "potential": -0.3267,
+    "potential_low": -0.8904,
+    "potential_high": 1.0295,
+    "risk": {
+     "level": 2,
+     "name": "Mittel",
+     "points": 3,
+     "factors": [
+      "schwankungsfreudig (Beta 1.3)",
+      "sehr hohe Bewertung",
+      "Wert schwer zu schätzen (große Spanne)"
+     ]
+    },
+    "theme": "Industrie-IoT",
+    "upside": 0.2151,
+    "growth_chance": "Hoch",
+    "growth_points": "45/55",
+    "bagger": {
+     "low": 0.2002,
+     "base": 1.2866,
+     "high": 4.5526
+    },
+    "metrics": {
+     "Umsatzwachstum": "30 %",
+     "Bruttomarge": "77 %",
+     "KUV": "12.8",
+     "Marktkap.": "25.2 Mrd.",
+     "Insider": "3.8 %",
+     "Kursziel Analysten": "52.27"
+    },
+    "new_today": false
+   },
+   {
+    "symbol": "PLTR",
+    "name": "Palantir Technologies Inc.",
+    "sector": "Technology",
+    "industry": "Software - Infrastructure",
+    "country": "United States",
+    "currency": "USD",
+    "price": 177.92,
+    "market_cap": 428697812992,
+    "summary": "Palantir Technologies Inc. builds and deploys software platforms for the intelligence community to assist in counterterrorism investigations and operations in the United States, the United Kingdom, and internationally. It provides Palantir Gotham integrates with other platforms for defense offerings which enables users to see, understand, and act in the modern battlespace; operations centers to th",
+    "score": 67,
+    "label": "Spannend",
+    "criteria": [
+     {
+      "name": "Wachstumstempo",
+      "value": "96 %",
+      "points": 20,
+      "max": 20,
+      "hint": "Umsatzwachstum – ein Vervielfacher wächst > 30 % pro Jahr"
+     },
+     {
+      "name": "Wachstums-Beständigkeit",
+      "value": "3/3 Jahre gestiegen · beschleunigt",
+      "points": 10,
+      "max": 10,
+      "hint": "Jedes Jahr mehr Umsatz, idealerweise schneller werdend"
+     },
+     {
+      "name": "Größe / Luft nach oben",
+      "value": "428.7 Mrd.",
+      "points": 1,
+      "max": 15,
+      "hint": "100-Bagger starten klein – ab 100 Mrd. wird 100x unrealistisch"
+     },
+     {
+      "name": "Skalierbarkeit (Bruttomarge)",
+      "value": "85 %",
+      "points": 10,
+      "max": 10,
+      "hint": "Jeder zusätzliche Umsatz bringt viel Gewinn"
+     },
+     {
+      "name": "Gründer/Insider-Anteil",
+      "value": "3.5 %",
+      "points": 2,
+      "max": 10,
+      "hint": "Mayer: Eigentümer-Manager mit eigenem Geld im Spiel"
+     },
+     {
+      "name": "Innovationskraft",
+      "value": "F&E 12 % · Künstliche Intelligenz",
+      "points": 8,
+      "max": 10,
+      "hint": "Forschungsquote und Zukunftsthema"
+     },
+     {
+      "name": "Weg zur Profitabilität",
+      "value": "profitabel (36 % Nettomarge)",
+      "points": 10,
+      "max": 10,
+      "hint": "Mit dem Wachstum sollten die Verluste schrumpfen"
+     },
+     {
+      "name": "Preis vs. Wachstum",
+      "value": "KUV 58.8 bei 96 % Wachstum",
+      "points": 1,
+      "max": 10,
+      "hint": "Nicht zu teuer einsteigen: KUV ÷ Wachstum in % klein"
+     },
+     {
+      "name": "Finanzielle Reichweite",
+      "value": "profitabel · Cash 10.6 Mrd. / Schulden 225.3 Mio.",
+      "points": 5,
+      "max": 5,
+      "hint": "Genug Geld, um bis zur Profitabilität durchzuhalten"
+     }
+    ],
+    "reasons": [
+     "Wächst den Umsatz um 96 % pro Jahr",
+     "Wachstum beschleunigt sich (96 % zuletzt vs. 33 % im Schnitt)",
+     "Skalierbares Geschäftsmodell (Bruttomarge 85 %)",
+     "Zukunftsthema: Künstliche Intelligenz"
+    ],
+    "risks": [
+     "Schon sehr groß (428.7 Mrd.) – eine Vervielfachung ist schwer",
+     "Sehr hoch bewertet: 59-facher Umsatz – viel Erfolg schon eingepreist",
+     "Spekulativ: Totalverlust möglich – nur kleine Positionen"
+    ],
+    "fair_value": 66.945,
+    "fair_low": 6.1538,
+    "fair_high": 219.6277,
+    "valuation_method": "Wachstumsmodell: Umsatz 5 Jahre (Start max. 100 %), Wachstumschance hoch → Wachstum flacht langsam ab; reife Gewinnmarge, Exit-KGV 25 (optimistisch 40; pessimistisch 12 bei stockendem Wachstum und halber Marge), 12 % Mindestrendite",
+    "potential": -0.6237,
+    "potential_low": -0.9654,
+    "potential_high": 0.2344,
+    "risk": {
+     "level": 2,
+     "name": "Mittel",
+     "points": 3,
+     "factors": [
+      "schwankungsfreudig (Beta 1.6)",
+      "sehr hohe Bewertung",
+      "Wert schwer zu schätzen (große Spanne)"
+     ]
+    },
+    "theme": "Künstliche Intelligenz",
+    "upside": 0.2537,
+    "growth_chance": "Hoch",
+    "growth_points": "53/55",
+    "bagger": {
+     "low": 0.0618,
+     "base": 0.8472,
+     "high": 3.5394
+    },
+    "metrics": {
+     "Umsatzwachstum": "96 %",
+     "Bruttomarge": "85 %",
+     "KUV": "58.8",
+     "Marktkap.": "428.7 Mrd.",
+     "Insider": "3.5 %",
+     "Kursziel Analysten": "223.06"
+    },
+    "new_today": true
+   }
+  ],
+  "ranking": [
+   {
+    "symbol": "CRDO",
+    "name": "Credo Technology Group Holding Ltd",
+    "score": 86,
+    "price": 102.25,
+    "currency": "USD",
+    "label": "Hohes Bagger-Potenzial",
+    "fair_value": 197.1608,
+    "potential": 0.9282,
+    "risk": "Hoch",
+    "risk_level": 3,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": null
+   },
+   {
+    "symbol": "ALAB",
+    "name": "Astera Labs, Inc.",
+    "score": 85,
+    "price": 201.43,
+    "currency": "USD",
+    "label": "Hohes Bagger-Potenzial",
+    "fair_value": 194.3621,
+    "potential": -0.0351,
+    "risk": "Sehr hoch",
+    "risk_level": 4,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": null
+   },
+   {
+    "symbol": "RDDT",
+    "name": "Reddit, Inc.",
+    "score": 83,
+    "price": 97.39,
+    "currency": "USD",
+    "label": "Hohes Bagger-Potenzial",
+    "fair_value": 207.4324,
+    "potential": 1.1299,
+    "risk": "Hoch",
+    "risk_level": 3,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": null
+   },
+   {
+    "symbol": "PL",
+    "name": "Planet Labs PBC",
+    "score": 79,
+    "price": 11.31,
+    "currency": "USD",
+    "label": "Hohes Bagger-Potenzial",
+    "fair_value": 7.7176,
+    "potential": -0.3176,
+    "risk": "Sehr hoch",
+    "risk_level": 4,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": null
+   },
+   {
+    "symbol": "SERV",
+    "name": "Serve Robotics Inc.",
+    "score": 79,
+    "price": 2.45,
+    "currency": "USD",
+    "label": "Hohes Bagger-Potenzial",
+    "fair_value": null,
+    "potential": null,
+    "risk": "Sehr hoch",
+    "risk_level": 4,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": null
+   },
+   {
+    "symbol": "JOBY",
+    "name": "Joby Aviation, Inc.",
+    "score": 75,
+    "price": 3.74,
+    "currency": "USD",
+    "label": "Hohes Bagger-Potenzial",
+    "fair_value": 2.0475,
+    "potential": -0.4525,
+    "risk": "Sehr hoch",
+    "risk_level": 4,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": null
+   },
+   {
+    "symbol": "CRWV",
+    "name": "CoreWeave, Inc.",
+    "score": 74,
+    "price": 47.94,
+    "currency": "USD",
+    "label": "Hohes Bagger-Potenzial",
+    "fair_value": 133.3278,
+    "potential": 1.7811,
+    "risk": "Sehr hoch",
+    "risk_level": 4,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": null
+   },
+   {
+    "symbol": "SOFI",
+    "name": "SoFi Technologies, Inc.",
+    "score": 72,
+    "price": 12.94,
+    "currency": "USD",
+    "label": "Hohes Bagger-Potenzial",
+    "fair_value": 31.8107,
+    "potential": 1.4583,
+    "risk": "Hoch",
+    "risk_level": 3,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": null
+   },
+   {
+    "symbol": "SE",
+    "name": "Sea Limited",
+    "score": 72,
+    "price": 69.02,
+    "currency": "USD",
+    "label": "Hohes Bagger-Potenzial",
+    "fair_value": 318.5738,
+    "potential": 3.6157,
+    "risk": "Hoch",
+    "risk_level": 3,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": null
+   },
+   {
+    "symbol": "SOUN",
+    "name": "SoundHound AI, Inc.",
+    "score": 71,
+    "price": 2.98,
+    "currency": "USD",
+    "label": "Hohes Bagger-Potenzial",
+    "fair_value": 2.8463,
+    "potential": -0.0449,
+    "risk": "Sehr hoch",
+    "risk_level": 4,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": null
+   },
+   {
+    "symbol": "PATH",
+    "name": "UiPath, Inc.",
+    "score": 71,
+    "price": 10.44,
+    "currency": "USD",
+    "label": "Hohes Bagger-Potenzial",
+    "fair_value": 18.4679,
+    "potential": 0.769,
+    "risk": "Mittel",
+    "risk_level": 2,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": null
+   },
+   {
+    "symbol": "HIMS",
+    "name": "Hims & Hers Health, Inc.",
+    "score": 71,
+    "price": 14.87,
+    "currency": "USD",
+    "label": "Hohes Bagger-Potenzial",
+    "fair_value": 93.0882,
+    "potential": 5.2601,
+    "risk": "Sehr hoch",
+    "risk_level": 4,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": null
+   },
+   {
+    "symbol": "IOT",
+    "name": "Samsara Inc.",
+    "score": 69,
+    "price": 43.02,
+    "currency": "USD",
+    "label": "Spannend",
+    "fair_value": 28.9636,
+    "potential": -0.3267,
+    "risk": "Mittel",
+    "risk_level": 2,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": null
+   },
+   {
+    "symbol": "EOSE",
+    "name": "Eos Energy Enterprises, Inc.",
+    "score": 68,
+    "price": 1.69,
+    "currency": "USD",
+    "label": "Spannend",
+    "fair_value": 0.8905,
+    "potential": -0.4731,
+    "risk": "Sehr hoch",
+    "risk_level": 4,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": null
+   },
+   {
+    "symbol": "PLTR",
+    "name": "Palantir Technologies Inc.",
+    "score": 67,
+    "price": 177.92,
+    "currency": "USD",
+    "label": "Spannend",
+    "fair_value": 66.945,
+    "potential": -0.6237,
+    "risk": "Mittel",
+    "risk_level": 2,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": null
+   },
+   {
+    "symbol": "MDB",
+    "name": "MongoDB, Inc.",
+    "score": 67,
+    "price": 260.09,
+    "currency": "USD",
+    "label": "Spannend",
+    "fair_value": 236.9361,
+    "potential": -0.089,
+    "risk": "Hoch",
+    "risk_level": 3,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": null
+   },
+   {
+    "symbol": "APP",
+    "name": "AppLovin Corporation",
+    "score": 67,
+    "price": 387.49,
+    "currency": "USD",
+    "label": "Spannend",
+    "fair_value": 300.7053,
+    "potential": -0.224,
+    "risk": "Hoch",
+    "risk_level": 3,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": null
+   },
+   {
+    "symbol": "NBIS",
+    "name": "Nebius Group N.V.",
+    "score": 67,
+    "price": 101.65,
+    "currency": "USD",
+    "label": "Spannend",
+    "fair_value": 112.742,
+    "potential": 0.1091,
+    "risk": "Hoch",
+    "risk_level": 3,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": null
+   },
+   {
+    "symbol": "IONQ",
+    "name": "IonQ, Inc.",
+    "score": 67,
+    "price": 30.99,
+    "currency": "USD",
+    "label": "Spannend",
+    "fair_value": 7.2851,
+    "potential": -0.7649,
+    "risk": "Sehr hoch",
+    "risk_level": 4,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": null
+   },
+   {
+    "symbol": "LSCC",
+    "name": "Lattice Semiconductor Corporation",
+    "score": 66,
+    "price": 144.03,
+    "currency": "USD",
+    "label": "Spannend",
+    "fair_value": 115.1752,
+    "potential": -0.2003,
+    "risk": "Mittel",
+    "risk_level": 2,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": null
+   },
+   {
+    "symbol": "TWST",
+    "name": "Twist Bioscience Corporation",
+    "score": 66,
+    "price": 110.08,
+    "currency": "USD",
+    "label": "Spannend",
+    "fair_value": 24.0653,
+    "potential": -0.7814,
+    "risk": "Sehr hoch",
+    "risk_level": 4,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": null
+   },
+   {
+    "symbol": "ZS",
+    "name": "Zscaler, Inc.",
+    "score": 65,
+    "price": 296.94,
+    "currency": "USD",
+    "label": "Spannend",
+    "fair_value": 95.2933,
+    "potential": -0.6791,
+    "risk": "Mittel",
+    "risk_level": 2,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": null
+   },
+   {
+    "symbol": "RKLB",
+    "name": "Rocket Lab Corporation",
+    "score": 65,
+    "price": 55.93,
+    "currency": "USD",
+    "label": "Spannend",
+    "fair_value": 11.1064,
+    "potential": -0.8014,
+    "risk": "Sehr hoch",
+    "risk_level": 4,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": null
+   },
+   {
+    "symbol": "CRSP",
+    "name": "CRISPR Therapeutics AG",
+    "score": 65,
+    "price": 46.23,
+    "currency": "USD",
+    "label": "Spannend",
+    "fair_value": null,
+    "potential": null,
+    "risk": "Sehr hoch",
+    "risk_level": 4,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": null
+   },
+   {
+    "symbol": "TEM",
+    "name": "Tempus AI, Inc.",
+    "score": 64,
+    "price": 63.09,
+    "currency": "USD",
+    "label": "Spannend",
+    "fair_value": 50.0306,
+    "potential": -0.207,
+    "risk": "Sehr hoch",
+    "risk_level": 4,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": null
+   },
+   {
+    "symbol": "DUOL",
+    "name": "Duolingo, Inc.",
+    "score": 64,
+    "price": 161.3,
+    "currency": "USD",
+    "label": "Spannend",
+    "fair_value": 226.6428,
+    "potential": 0.4051,
+    "risk": "Mittel",
+    "risk_level": 2,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": null
+   },
+   {
+    "symbol": "RXRX",
+    "name": "Recursion Pharmaceuticals, Inc.",
+    "score": 64,
+    "price": 3.21,
+    "currency": "USD",
+    "label": "Spannend",
+    "fair_value": 1.2031,
+    "potential": -0.6252,
+    "risk": "Sehr hoch",
+    "risk_level": 4,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": null
+   },
+   {
+    "symbol": "DDOG",
+    "name": "Datadog, Inc.",
+    "score": 63,
+    "price": 186.54,
+    "currency": "USD",
+    "label": "Spannend",
+    "fair_value": 105.0957,
+    "potential": -0.4366,
+    "risk": "Hoch",
+    "risk_level": 3,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": null
+   },
+   {
+    "symbol": "AFRM",
+    "name": "Affirm Holdings, Inc.",
+    "score": 63,
+    "price": 62.9,
+    "currency": "USD",
+    "label": "Spannend",
+    "fair_value": 61.9837,
+    "potential": -0.0146,
+    "risk": "Hoch",
+    "risk_level": 3,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": null
+   },
+   {
+    "symbol": "MELI",
+    "name": "MercadoLibre, Inc.",
+    "score": 62,
+    "price": 1479.54,
+    "currency": "USD",
+    "label": "Spannend",
+    "fair_value": 4449.8008,
+    "potential": 2.0076,
+    "risk": "Hoch",
+    "risk_level": 3,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": null
+   },
+   {
+    "symbol": "QBTS",
+    "name": "D-Wave Quantum Inc.",
+    "score": 61,
+    "price": 9.51,
+    "currency": "USD",
+    "label": "Spannend",
+    "fair_value": null,
+    "potential": null,
+    "risk": "Sehr hoch",
+    "risk_level": 4,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": null
+   },
+   {
+    "symbol": "TOST",
+    "name": "Toast, Inc.",
+    "score": 61,
+    "price": 35.17,
+    "currency": "USD",
+    "label": "Spannend",
+    "fair_value": 34.0254,
+    "potential": -0.0325,
+    "risk": "Mittel",
+    "risk_level": 2,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": null
+   },
+   {
+    "symbol": "NET",
+    "name": "Cloudflare, Inc.",
+    "score": 59,
+    "price": 384.01,
+    "currency": "USD",
+    "label": "Spannend",
+    "fair_value": 45.9101,
+    "potential": -0.8804,
+    "risk": "Hoch",
+    "risk_level": 3,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": null
+   },
+   {
+    "symbol": "ASTS",
+    "name": "AST SpaceMobile, Inc.",
+    "score": 59,
+    "price": 27.94,
+    "currency": "USD",
+    "label": "Spannend",
+    "fair_value": 1.4062,
+    "potential": -0.9497,
+    "risk": "Sehr hoch",
+    "risk_level": 4,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": null
+   },
+   {
+    "symbol": "S",
+    "name": "SentinelOne, Inc.",
+    "score": 57,
+    "price": 31.89,
+    "currency": "USD",
+    "label": "Spannend",
+    "fair_value": 15.8935,
+    "potential": -0.5016,
+    "risk": "Mittel",
+    "risk_level": 2,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": null
+   },
+   {
+    "symbol": "SHOP",
+    "name": "Shopify Inc.",
+    "score": 57,
+    "price": 141.67,
+    "currency": "USD",
+    "label": "Spannend",
+    "fair_value": 58.2388,
+    "potential": -0.5889,
+    "risk": "Hoch",
+    "risk_level": 3,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": null
+   },
+   {
+    "symbol": "SYM",
+    "name": "Symbotic Inc.",
+    "score": 57,
+    "price": 39.3,
+    "currency": "USD",
+    "label": "Spannend",
+    "fair_value": 17.8974,
+    "potential": -0.5446,
+    "risk": "Sehr hoch",
+    "risk_level": 4,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": null
+   },
+   {
+    "symbol": "ARM",
+    "name": "Arm Holdings plc",
+    "score": 56,
+    "price": 161.39,
+    "currency": "USD",
+    "label": "Spannend",
+    "fair_value": 36.8389,
+    "potential": -0.7717,
+    "risk": "Sehr hoch",
+    "risk_level": 4,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": null
+   },
+   {
+    "symbol": "LUNR",
+    "name": "Intuitive Machines, Inc.",
+    "score": 55,
+    "price": 10.47,
+    "currency": "USD",
+    "label": "Spannend",
+    "fair_value": 10.2199,
+    "potential": -0.0239,
+    "risk": "Sehr hoch",
+    "risk_level": 4,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": null
+   },
+   {
+    "symbol": "ISRG",
+    "name": "Intuitive Surgical, Inc.",
+    "score": 55,
+    "price": 421.63,
+    "currency": "USD",
+    "label": "Spannend",
+    "fair_value": 185.4031,
+    "potential": -0.5603,
+    "risk": "Hoch",
+    "risk_level": 3,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": null
+   },
+   {
+    "symbol": "SNOW",
+    "name": "Snowflake Inc.",
+    "score": 54,
+    "price": 293.19,
+    "currency": "USD",
+    "label": "Beobachten",
+    "fair_value": 87.0585,
+    "potential": -0.7031,
+    "risk": "Sehr hoch",
+    "risk_level": 4,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": null
+   },
+   {
+    "symbol": "NU",
+    "name": "Nu Holdings Ltd.",
+    "score": 54,
+    "price": 11.99,
+    "currency": "USD",
+    "label": "Beobachten",
+    "fair_value": 9.4463,
+    "potential": -0.2122,
+    "risk": "Mittel",
+    "risk_level": 2,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": null
+   },
+   {
+    "symbol": "CRWD",
+    "name": "CrowdStrike Holdings, Inc.",
+    "score": 50,
+    "price": 267.31,
+    "currency": "USD",
+    "label": "Beobachten",
+    "fair_value": 39.4341,
+    "potential": -0.8525,
+    "risk": "Mittel",
+    "risk_level": 2,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": null
+   },
+   {
+    "symbol": "HOOD",
+    "name": "Robinhood Markets, Inc.",
+    "score": 50,
+    "price": 69.06,
+    "currency": "USD",
+    "label": "Beobachten",
+    "fair_value": 56.8525,
+    "potential": -0.1768,
+    "risk": "Hoch",
+    "risk_level": 3,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": null
+   },
+   {
+    "symbol": "AMBA",
+    "name": "Ambarella, Inc.",
+    "score": 44,
+    "price": 35.47,
+    "currency": "USD",
+    "label": "Beobachten",
+    "fair_value": 25.5422,
+    "potential": -0.2799,
+    "risk": "Sehr hoch",
+    "risk_level": 4,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": null
+   },
+   {
+    "symbol": "BEAM",
+    "name": "Beam Therapeutics Inc.",
+    "score": 41,
+    "price": 27.77,
+    "currency": "USD",
+    "label": "Beobachten",
+    "fair_value": 4.3292,
+    "potential": -0.8441,
+    "risk": "Hoch",
+    "risk_level": 3,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": null
+   },
+   {
+    "symbol": "NTLA",
+    "name": "Intellia Therapeutics, Inc.",
+    "score": 39,
+    "price": 11.11,
+    "currency": "USD",
+    "label": "Noch zu früh/zu teuer",
+    "fair_value": 1.6739,
+    "potential": -0.8493,
+    "risk": "Sehr hoch",
+    "risk_level": 4,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": null
+   },
+   {
+    "symbol": "AI",
+    "name": "C3.ai, Inc.",
+    "score": 36,
+    "price": 6.73,
+    "currency": "USD",
+    "label": "Noch zu früh/zu teuer",
+    "fair_value": 3.0247,
+    "potential": -0.5506,
+    "risk": "Sehr hoch",
+    "risk_level": 4,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": null
+   },
+   {
+    "symbol": "SMR",
+    "name": "NuScale Power Corporation",
+    "score": 36,
+    "price": 3.56,
+    "currency": "USD",
+    "label": "Noch zu früh/zu teuer",
+    "fair_value": null,
+    "potential": null,
+    "risk": "Sehr hoch",
+    "risk_level": 4,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": null
+   },
+   {
+    "symbol": "FLNC",
+    "name": "Fluence Energy, Inc.",
+    "score": 36,
+    "price": 5.19,
+    "currency": "USD",
+    "label": "Noch zu früh/zu teuer",
+    "fair_value": 4.9449,
+    "potential": -0.0472,
+    "risk": "Sehr hoch",
+    "risk_level": 4,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": null
+   },
+   {
+    "symbol": "RDW",
+    "name": "Redwire Corporation",
+    "score": 35,
+    "price": 6.86,
+    "currency": "USD",
+    "label": "Noch zu früh/zu teuer",
+    "fair_value": 3.0647,
+    "potential": -0.5533,
+    "risk": "Sehr hoch",
+    "risk_level": 4,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": null
+   },
+   {
+    "symbol": "NNE",
+    "name": "NANO Nuclear Energy Inc.",
+    "score": 35,
+    "price": 8.57,
+    "currency": "USD",
+    "label": "Noch zu früh/zu teuer",
+    "fair_value": null,
+    "potential": null,
+    "risk": "Sehr hoch",
+    "risk_level": 4,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": null
+   },
+   {
+    "symbol": "CPNG",
+    "name": "Coupang, Inc.",
+    "score": 34,
+    "price": 16.19,
+    "currency": "USD",
+    "label": "Noch zu früh/zu teuer",
+    "fair_value": 26.967,
+    "potential": 0.6657,
+    "risk": "Hoch",
+    "risk_level": 3,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": null
+   },
+   {
+    "symbol": "RGTI",
+    "name": "Rigetti Computing, Inc.",
+    "score": 33,
+    "price": 10.675,
+    "currency": "USD",
+    "label": "Noch zu früh/zu teuer",
+    "fair_value": null,
+    "potential": null,
+    "risk": "Sehr hoch",
+    "risk_level": 4,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": null
+   },
+   {
+    "symbol": "OKLO",
+    "name": "Oklo Inc.",
+    "score": 31,
+    "price": 19.76,
+    "currency": "USD",
+    "label": "Noch zu früh/zu teuer",
+    "fair_value": null,
+    "potential": null,
+    "risk": "Sehr hoch",
+    "risk_level": 4,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": null
+   },
+   {
+    "symbol": "TSLA",
+    "name": "Tesla, Inc.",
+    "score": 30,
+    "price": 410.65,
+    "currency": "USD",
+    "label": "Noch zu früh/zu teuer",
+    "fair_value": 35.9072,
+    "potential": -0.9126,
+    "risk": "Hoch",
+    "risk_level": 3,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": null
+   },
+   {
+    "symbol": "ACHR",
+    "name": "Archer Aviation Inc.",
+    "score": 28,
+    "price": 3.38,
+    "currency": "USD",
+    "label": "Noch zu früh/zu teuer",
+    "fair_value": null,
+    "potential": null,
+    "risk": "Sehr hoch",
+    "risk_level": 4,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": null
+   }
+  ]
+ },
+ "buffett": {
+  "picks": [
+   {
+    "symbol": "GOOGL",
+    "name": "Alphabet Inc.",
+    "sector": "Communication Services",
+    "industry": "Internet Content & Information",
+    "country": "United States",
+    "currency": "USD",
+    "price": 285.39,
+    "market_cap": 3508584841216,
+    "summary": "Alphabet Inc. offers various products and platforms in the United States, Europe, the Middle East, Africa, the Asia-Pacific, Canada, and Latin America. It operates through Google Services, Google Cloud, and Other Bets segments. The Google Services segment provides products and services, including ads, Android, Chrome, devices, Gmail, Google Drive, Google Maps, Google Photos, Google Play, Search, a",
+    "score": 96,
+    "label": "Starker Buffett-Kandidat",
+    "criteria": [
+     {
+      "name": "Eigenkapitalrendite Ø",
+      "value": "27 %",
+      "points": 12,
+      "max": 12,
+      "hint": "Mindestens 15 % (schwächstes Jahr 25 %)"
+     },
+     {
+      "name": "Gesamtkapitalrendite Ø (ROA)",
+      "value": "19.3 %",
+      "points": 10,
+      "max": 10,
+      "hint": "Mindestens 10 % – Gewinn im Verhältnis zum ganzen Vermögen"
+     },
+     {
+      "name": "Bruttomarge Ø",
+      "value": "57 %",
+      "points": 8,
+      "max": 8,
+      "hint": "Mindestens 40 % – Preissetzungsmacht"
+     },
+     {
+      "name": "Nettomarge Ø",
+      "value": "26 %",
+      "points": 8,
+      "max": 8,
+      "hint": "Mindestens 15 % bleiben als Gewinn übrig"
+     },
+     {
+      "name": "Stetiges Umsatzwachstum",
+      "value": "3/3 Jahre gestiegen · 12.5 % p. a.",
+      "points": 10,
+      "max": 10,
+      "hint": "Umsatz steigt Jahr für Jahr"
+     },
+     {
+      "name": "Gewinnwachstum",
+      "value": "3/3 Jahre gestiegen · 20.3 % p. a.",
+      "points": 10,
+      "max": 10,
+      "hint": "Jedes Jahr Gewinn, Tendenz steigend"
+     },
+     {
+      "name": "Cashflow stets positiv",
+      "value": "4/4 Jahre positiv",
+      "points": 10,
+      "max": 10,
+      "hint": "Free Cashflow / Owner Earnings in jedem Jahr positiv"
+     },
+     {
+      "name": "Verschuldung (Debt/Equity)",
+      "value": "0.22",
+      "points": 5,
+      "max": 5,
+      "hint": "Ideal < 0,5"
+     },
+     {
+      "name": "KGV",
+      "value": "14.8",
+      "points": 10,
+      "max": 10,
+      "hint": "Ideal ≤ 15, höchstens 25"
+     },
+     {
+      "name": "Sicherheitsmarge (Owner Earnings)",
+      "value": "Kurs 41 % unter innerem Wert",
+      "points": 13,
+      "max": 17,
+      "hint": "Owner-Earnings-Rendite 3.8 % · innerer Wert ≈ 402.71 USD"
+     }
+    ],
+    "reasons": [
+     "Eigenkapitalrendite im Schnitt 27 % – Zeichen für einen Burggraben",
+     "Gesamtkapitalrendite im Schnitt 19 % – arbeitet mit wenig Kapital sehr profitabel",
+     "Gute Margen: brutto 57 %, netto 26 %",
+     "Umsatz in jedem der letzten 3 Jahre gestiegen (12.5 % p. a.)",
+     "Gewinn in jedem der letzten 3 Jahre gestiegen (20.3 % p. a.)",
+     "In allen 4 Jahren positiver Free Cashflow",
+     "Günstiges KGV von 14.8",
+     "Sicherheitsmarge von 29 %: Kurs liegt klar unter dem inneren Wert"
+    ],
+    "risks": [],
+    "fair_value": 402.7054,
+    "fair_low": 264.0509,
+    "fair_high": 574.0247,
+    "valuation_method": "DCF auf Owner Earnings (133.7 Mrd./Jahr, letzte 12 Monate): 15 % Wachstum (Historie 13 %, Analysten 23 %) für 5 Jahre, dann abflachend auf 3 %, 8.5 % Mindestrendite (Risiko niedrig)",
+    "potential": 0.4111,
+    "potential_low": -0.0748,
+    "potential_high": 1.0114,
+    "risk": {
+     "level": 1,
+     "name": "Niedrig",
+     "points": 1,
+     "factors": [
+      "über 30 % unter dem Jahreshoch"
+     ]
+    },
+    "intrinsic_value": 402.7054,
+    "margin_of_safety": 0.2913,
+    "owner_earnings": 133742130000.0,
+    "owner_earnings_yield": 0.0381,
+    "rules": [
+     {
+      "name": "Eigenkapitalrendite Ø ≥ 15 %",
+      "ok": true
+     },
+     {
+      "name": "Gesamtkapitalrendite Ø ≥ 10 %",
+      "ok": true
+     },
+     {
+      "name": "Bruttomarge ≥ 40 %",
+      "ok": true
+     },
+     {
+      "name": "Nettomarge Ø ≥ 15 %",
+      "ok": true
+     },
+     {
+      "name": "Umsatz stetig wachsend",
+      "ok": true
+     },
+     {
+      "name": "Gewinn wachsend",
+      "ok": true
+     },
+     {
+      "name": "Cashflow jedes Jahr positiv",
+      "ok": true
+     },
+     {
+      "name": "KGV ≤ 25",
+      "ok": true
+     },
+     {
+      "name": "Kurs unter innerem Wert",
+      "ok": true
+     }
+    ],
+    "rules_met": "9/9",
+    "metrics": {
+     "KGV": "14.8",
+     "ROE Ø": "27 %",
+     "ROA Ø": "19 %",
+     "Bruttomarge": "57 %",
+     "Nettomarge": "26 %",
+     "Owner Earn. Rendite": "3.8 %"
+    },
+    "new_today": true
+   },
+   {
+    "symbol": "NVO",
+    "name": "Novo Nordisk A/S",
+    "sector": "Healthcare",
+    "industry": "Drug Manufacturers - General",
+    "country": "Denmark",
+    "currency": "USD",
+    "price": 41.23,
+    "market_cap": 181624193024,
+    "summary": "Novo Nordisk A/S, together with its subsidiaries, engages in the research and development, manufacture, and distribution of pharmaceutical products. It operates through two segments, Obesity and Diabetes Care, and Rare Disease. The Obesity and Diabetes care segment provides products for diabetes, obesity, cardiovascular, and other emerging therapy areas. The Rare Disease segment offers products in",
+    "score": 94,
+    "label": "Starker Buffett-Kandidat",
+    "criteria": [
+     {
+      "name": "Eigenkapitalrendite Ø",
+      "value": "68 %",
+      "points": 12,
+      "max": 12,
+      "hint": "Mindestens 15 % (schwächstes Jahr 50 %)"
+     },
+     {
+      "name": "Gesamtkapitalrendite Ø (ROA)",
+      "value": "22.7 %",
+      "points": 10,
+      "max": 10,
+      "hint": "Mindestens 10 % – Gewinn im Verhältnis zum ganzen Vermögen"
+     },
+     {
+      "name": "Bruttomarge Ø",
+      "value": "84 %",
+      "points": 8,
+      "max": 8,
+      "hint": "Mindestens 40 % – Preissetzungsmacht"
+     },
+     {
+      "name": "Nettomarge Ø",
+      "value": "34 %",
+      "points": 8,
+      "max": 8,
+      "hint": "Mindestens 15 % bleiben als Gewinn übrig"
+     },
+     {
+      "name": "Stetiges Umsatzwachstum",
+      "value": "3/3 Jahre gestiegen · 20.4 % p. a.",
+      "points": 10,
+      "max": 10,
+      "hint": "Umsatz steigt Jahr für Jahr"
+     },
+     {
+      "name": "Gewinnwachstum",
+      "value": "2/3 Jahre gestiegen · 17.8 % p. a.",
+      "points": 6,
+      "max": 10,
+      "hint": "Jedes Jahr Gewinn, Tendenz steigend"
+     },
+     {
+      "name": "Cashflow stets positiv",
+      "value": "4/4 Jahre positiv",
+      "points": 10,
+      "max": 10,
+      "hint": "Free Cashflow / Owner Earnings in jedem Jahr positiv"
+     },
+     {
+      "name": "Verschuldung (Debt/Equity)",
+      "value": "0.62",
+      "points": 3,
+      "max": 5,
+      "hint": "Ideal < 0,5"
+     },
+     {
+      "name": "KGV",
+      "value": "10.4",
+      "points": 10,
+      "max": 10,
+      "hint": "Ideal ≤ 15, höchstens 25"
+     },
+     {
+      "name": "Sicherheitsmarge (Owner Earnings)",
+      "value": "Kurs 158 % unter innerem Wert",
+      "points": 17,
+      "max": 17,
+      "hint": "Owner-Earnings-Rendite 9.0 % · innerer Wert ≈ 106.26 USD"
+     }
+    ],
+    "reasons": [
+     "Eigenkapitalrendite im Schnitt 68 % – Zeichen für einen Burggraben",
+     "Gesamtkapitalrendite im Schnitt 23 % – arbeitet mit wenig Kapital sehr profitabel",
+     "Gute Margen: brutto 84 %, netto 34 %",
+     "Umsatz in jedem der letzten 3 Jahre gestiegen (20.4 % p. a.)",
+     "In allen 4 Jahren positiver Free Cashflow",
+     "Günstiges KGV von 10.4",
+     "Sicherheitsmarge von 61 %: Kurs liegt klar unter dem inneren Wert",
+     "Owner-Earnings-Rendite von 9.0 % – wie eine Anleihe mit wachsendem Kupon",
+     "Zahlt 4.4 % Dividende"
+    ],
+    "risks": [],
+    "fair_value": 106.2606,
+    "fair_low": 75.8585,
+    "fair_high": 144.4903,
+    "valuation_method": "DCF auf Owner Earnings (16.4 Mrd./Jahr, letzte 12 Monate): 12 % Wachstum (Historie 18 %, Analysten 5 %) für 5 Jahre, dann abflachend auf 3 %, 9.0 % Mindestrendite (Risiko mittel)",
+    "potential": 1.5773,
+    "potential_low": 0.8399,
+    "potential_high": 2.5045,
+    "risk": {
+     "level": 2,
+     "name": "Mittel",
+     "points": 2,
+     "factors": [
+      "über 30 % unter dem Jahreshoch",
+      "Analysten erwarten Gewinnrückgang (-12 %)"
+     ]
+    },
+    "intrinsic_value": 106.2606,
+    "margin_of_safety": 0.612,
+    "owner_earnings": 16403271048.9184,
+    "owner_earnings_yield": 0.0903,
+    "rules": [
+     {
+      "name": "Eigenkapitalrendite Ø ≥ 15 %",
+      "ok": true
+     },
+     {
+      "name": "Gesamtkapitalrendite Ø ≥ 10 %",
+      "ok": true
+     },
+     {
+      "name": "Bruttomarge ≥ 40 %",
+      "ok": true
+     },
+     {
+      "name": "Nettomarge Ø ≥ 15 %",
+      "ok": true
+     },
+     {
+      "name": "Umsatz stetig wachsend",
+      "ok": true
+     },
+     {
+      "name": "Gewinn wachsend",
+      "ok": true
+     },
+     {
+      "name": "Cashflow jedes Jahr positiv",
+      "ok": true
+     },
+     {
+      "name": "KGV ≤ 25",
+      "ok": true
+     },
+     {
+      "name": "Kurs unter innerem Wert",
+      "ok": true
+     }
+    ],
+    "rules_met": "9/9",
+    "metrics": {
+     "KGV": "10.4",
+     "ROE Ø": "68 %",
+     "ROA Ø": "23 %",
+     "Bruttomarge": "84 %",
+     "Nettomarge": "34 %",
+     "Owner Earn. Rendite": "9.0 %"
+    },
+    "new_today": false
+   },
+   {
+    "symbol": "QCOM",
+    "name": "QUALCOMM Incorporated",
+    "sector": "Technology",
+    "industry": "Semiconductors",
+    "country": "United States",
+    "currency": "USD",
+    "price": 161.97,
+    "market_cap": 173307904000,
+    "summary": "QUALCOMM Incorporated engages in the development and commercialization of foundational technologies for the wireless industry in China, the United States, South Korea, and internationally. It operates through three segments: Qualcomm CDMA Technologies (QCT); Qualcomm Technology Licensing (QTL); and Qualcomm Strategic Initiatives (QSI). The QCT segment develops and supplies integrated circuits and ",
+    "score": 85,
+    "label": "Starker Buffett-Kandidat",
+    "criteria": [
+     {
+      "name": "Eigenkapitalrendite Ø",
+      "value": "36 %",
+      "points": 12,
+      "max": 12,
+      "hint": "Mindestens 15 % (schwächstes Jahr 25 %)"
+     },
+     {
+      "name": "Gesamtkapitalrendite Ø (ROA)",
+      "value": "16.6 %",
+      "points": 10,
+      "max": 10,
+      "hint": "Mindestens 10 % – Gewinn im Verhältnis zum ganzen Vermögen"
+     },
+     {
+      "name": "Bruttomarge Ø",
+      "value": "55 %",
+      "points": 8,
+      "max": 8,
+      "hint": "Mindestens 40 % – Preissetzungsmacht"
+     },
+     {
+      "name": "Nettomarge Ø",
+      "value": "23 %",
+      "points": 8,
+      "max": 8,
+      "hint": "Mindestens 15 % bleiben als Gewinn übrig"
+     },
+     {
+      "name": "Stetiges Umsatzwachstum",
+      "value": "2/3 Jahre gestiegen · 6.4 % p. a.",
+      "points": 5,
+      "max": 10,
+      "hint": "Umsatz steigt Jahr für Jahr"
+     },
+     {
+      "name": "Gewinnwachstum",
+      "value": "2/3 Jahre gestiegen · 18.3 % p. a.",
+      "points": 6,
+      "max": 10,
+      "hint": "Jedes Jahr Gewinn, Tendenz steigend"
+     },
+     {
+      "name": "Cashflow stets positiv",
+      "value": "4/4 Jahre positiv",
+      "points": 10,
+      "max": 10,
+      "hint": "Free Cashflow / Owner Earnings in jedem Jahr positiv"
+     },
+     {
+      "name": "Verschuldung (Debt/Equity)",
+      "value": "0.53",
+      "points": 3,
+      "max": 5,
+      "hint": "Ideal < 0,5"
+     },
+     {
+      "name": "KGV",
+      "value": "12.8",
+      "points": 10,
+      "max": 10,
+      "hint": "Ideal ≤ 15, höchstens 25"
+     },
+     {
+      "name": "Sicherheitsmarge (Owner Earnings)",
+      "value": "Kurs 40 % unter innerem Wert",
+      "points": 13,
+      "max": 17,
+      "hint": "Owner-Earnings-Rendite 7.6 % · innerer Wert ≈ 226.49 USD"
+     }
+    ],
+    "reasons": [
+     "Eigenkapitalrendite im Schnitt 36 % – Zeichen für einen Burggraben",
+     "Gesamtkapitalrendite im Schnitt 17 % – arbeitet mit wenig Kapital sehr profitabel",
+     "Gute Margen: brutto 55 %, netto 23 %",
+     "In allen 4 Jahren positiver Free Cashflow",
+     "Günstiges KGV von 12.8",
+     "Sicherheitsmarge von 28 %: Kurs liegt klar unter dem inneren Wert",
+     "Owner-Earnings-Rendite von 7.6 % – wie eine Anleihe mit wachsendem Kupon",
+     "Zahlt 2.3 % Dividende"
+    ],
+    "risks": [],
+    "fair_value": 226.4927,
+    "fair_low": 197.0356,
+    "fair_high": 273.0697,
+    "valuation_method": "DCF auf Owner Earnings (13.1 Mrd./Jahr, letzte 12 Monate): 4 % Wachstum (Historie 6 %, Analysten -1 %) für 5 Jahre, dann abflachend auf 3 %, 9.0 % Mindestrendite (Risiko mittel)",
+    "potential": 0.3984,
+    "potential_low": 0.2165,
+    "potential_high": 0.6859,
+    "risk": {
+     "level": 2,
+     "name": "Mittel",
+     "points": 2,
+     "factors": [
+      "schwankungsfreudig (Beta 1.7)",
+      "über 30 % unter dem Jahreshoch"
+     ]
+    },
+    "intrinsic_value": 226.4927,
+    "margin_of_safety": 0.2849,
+    "owner_earnings": 13097700000.0,
+    "owner_earnings_yield": 0.0756,
+    "rules": [
+     {
+      "name": "Eigenkapitalrendite Ø ≥ 15 %",
+      "ok": true
+     },
+     {
+      "name": "Gesamtkapitalrendite Ø ≥ 10 %",
+      "ok": true
+     },
+     {
+      "name": "Bruttomarge ≥ 40 %",
+      "ok": true
+     },
+     {
+      "name": "Nettomarge Ø ≥ 15 %",
+      "ok": true
+     },
+     {
+      "name": "Umsatz stetig wachsend",
+      "ok": true
+     },
+     {
+      "name": "Gewinn wachsend",
+      "ok": true
+     },
+     {
+      "name": "Cashflow jedes Jahr positiv",
+      "ok": true
+     },
+     {
+      "name": "KGV ≤ 25",
+      "ok": true
+     },
+     {
+      "name": "Kurs unter innerem Wert",
+      "ok": true
+     }
+    ],
+    "rules_met": "9/9",
+    "metrics": {
+     "KGV": "12.8",
+     "ROE Ø": "36 %",
+     "ROA Ø": "17 %",
+     "Bruttomarge": "55 %",
+     "Nettomarge": "23 %",
+     "Owner Earn. Rendite": "7.6 %"
+    },
+    "new_today": false
+   },
+   {
+    "symbol": "ACN",
+    "name": "Accenture plc",
+    "sector": "Technology",
+    "industry": "Information Technology Services",
+    "country": "Ireland",
+    "currency": "USD",
+    "price": 256.63,
+    "market_cap": 151600955392,
+    "summary": "Accenture plc provides consulting and managed services in the Americas, Europe, the Middle East, Africa, and the Asia Pacific. It offers artificial intelligence and data; cloud consulting; cybersecurity consulting; digital engineering and manufacturing; ecosystem partners; emerging technology; finance and risk management consulting; infrastructure and capital projects; digital learning; supply cha",
+    "score": 84,
+    "label": "Starker Buffett-Kandidat",
+    "criteria": [
+     {
+      "name": "Eigenkapitalrendite Ø",
+      "value": "26 %",
+      "points": 12,
+      "max": 12,
+      "hint": "Mindestens 15 % (schwächstes Jahr 26 %)"
+     },
+     {
+      "name": "Gesamtkapitalrendite Ø (ROA)",
+      "value": "12.6 %",
+      "points": 10,
+      "max": 10,
+      "hint": "Mindestens 10 % – Gewinn im Verhältnis zum ganzen Vermögen"
+     },
+     {
+      "name": "Bruttomarge Ø",
+      "value": "32 %",
+      "points": 4,
+      "max": 8,
+      "hint": "Mindestens 40 % – Preissetzungsmacht"
+     },
+     {
+      "name": "Nettomarge Ø",
+      "value": "11 %",
+      "points": 3,
+      "max": 8,
+      "hint": "Mindestens 15 % bleiben als Gewinn übrig"
+     },
+     {
+      "name": "Stetiges Umsatzwachstum",
+      "value": "3/3 Jahre gestiegen · 5.0 % p. a.",
+      "points": 10,
+      "max": 10,
+      "hint": "Umsatz steigt Jahr für Jahr"
+     },
+     {
+      "name": "Gewinnwachstum",
+      "value": "3/3 Jahre gestiegen · 6.8 % p. a.",
+      "points": 10,
+      "max": 10,
+      "hint": "Jedes Jahr Gewinn, Tendenz steigend"
+     },
+     {
+      "name": "Cashflow stets positiv",
+      "value": "4/4 Jahre positiv",
+      "points": 10,
+      "max": 10,
+      "hint": "Free Cashflow / Owner Earnings in jedem Jahr positiv"
+     },
+     {
+      "name": "Verschuldung (Debt/Equity)",
+      "value": "0.40",
+      "points": 5,
+      "max": 5,
+      "hint": "Ideal < 0,5"
+     },
+     {
+      "name": "KGV",
+      "value": "18.9",
+      "points": 7,
+      "max": 10,
+      "hint": "Ideal ≤ 15, höchstens 25"
+     },
+     {
+      "name": "Sicherheitsmarge (Owner Earnings)",
+      "value": "Kurs 40 % unter innerem Wert",
+      "points": 13,
+      "max": 17,
+      "hint": "Owner-Earnings-Rendite 6.4 % · innerer Wert ≈ 359.54 USD"
+     }
+    ],
+    "reasons": [
+     "Eigenkapitalrendite im Schnitt 26 % – Zeichen für einen Burggraben",
+     "Gesamtkapitalrendite im Schnitt 13 % – arbeitet mit wenig Kapital sehr profitabel",
+     "Umsatz in jedem der letzten 3 Jahre gestiegen (5.0 % p. a.)",
+     "Gewinn in jedem der letzten 3 Jahre gestiegen (6.8 % p. a.)",
+     "In allen 4 Jahren positiver Free Cashflow",
+     "Sicherheitsmarge von 29 %: Kurs liegt klar unter dem inneren Wert",
+     "Owner-Earnings-Rendite von 6.4 % – wie eine Anleihe mit wachsendem Kupon",
+     "Zahlt 2.7 % Dividende"
+    ],
+    "risks": [],
+    "fair_value": 359.5402,
+    "fair_low": 303.3299,
+    "fair_high": 445.2936,
+    "valuation_method": "DCF auf Owner Earnings (9.6 Mrd./Jahr, letzte 12 Monate): 6 % Wachstum (Historie 5 %, Analysten 8 %) für 5 Jahre, dann abflachend auf 3 %, 8.5 % Mindestrendite (Risiko niedrig)",
+    "potential": 0.401,
+    "potential_low": 0.182,
+    "potential_high": 0.7352,
+    "risk": {
+     "level": 1,
+     "name": "Niedrig",
+     "points": 0,
+     "factors": []
+    },
+    "intrinsic_value": 359.5402,
+    "margin_of_safety": 0.2862,
+    "owner_earnings": 9635782943.7914,
+    "owner_earnings_yield": 0.0636,
+    "rules": [
+     {
+      "name": "Eigenkapitalrendite Ø ≥ 15 %",
+      "ok": true
+     },
+     {
+      "name": "Gesamtkapitalrendite Ø ≥ 10 %",
+      "ok": true
+     },
+     {
+      "name": "Bruttomarge ≥ 40 %",
+      "ok": false
+     },
+     {
+      "name": "Nettomarge Ø ≥ 15 %",
+      "ok": false
+     },
+     {
+      "name": "Umsatz stetig wachsend",
+      "ok": true
+     },
+     {
+      "name": "Gewinn wachsend",
+      "ok": true
+     },
+     {
+      "name": "Cashflow jedes Jahr positiv",
+      "ok": true
+     },
+     {
+      "name": "KGV ≤ 25",
+      "ok": true
+     },
+     {
+      "name": "Kurs unter innerem Wert",
+      "ok": true
+     }
+    ],
+    "rules_met": "7/9",
+    "metrics": {
+     "KGV": "18.9",
+     "ROE Ø": "26 %",
+     "ROA Ø": "13 %",
+     "Bruttomarge": "32 %",
+     "Nettomarge": "11 %",
+     "Owner Earn. Rendite": "6.4 %"
+    },
+    "new_today": true
+   },
+   {
+    "symbol": "MCO",
+    "name": "Moody's Corporation",
+    "sector": "Financial Services",
+    "industry": "Financial Data & Stock Exchanges",
+    "country": "United States",
+    "currency": "USD",
+    "price": 491.57,
+    "market_cap": 84758503424,
+    "summary": "Moody's Corporation, together with its subsidiaries, operates as an integrated risk assessment firm in the United States, the rest of the Americas, Europe, the Middle East, Africa, Colombia, and the Asia Pacific. It operates through two segments, Moody's Analytics (MA) and Moody's Investors Service (MIS). The MA segment develops a range of products and services that support the risk management act",
+    "score": 82,
+    "label": "Starker Buffett-Kandidat",
+    "criteria": [
+     {
+      "name": "Eigenkapitalrendite Ø",
+      "value": "58 %",
+      "points": 12,
+      "max": 12,
+      "hint": "Mindestens 15 % (schwächstes Jahr 51 %)"
+     },
+     {
+      "name": "Gesamtkapitalrendite Ø (ROA)",
+      "value": "12.9 %",
+      "points": 10,
+      "max": 10,
+      "hint": "Mindestens 10 % – Gewinn im Verhältnis zum ganzen Vermögen"
+     },
+     {
+      "name": "Bruttomarge Ø",
+      "value": "72 %",
+      "points": 8,
+      "max": 8,
+      "hint": "Mindestens 40 % – Preissetzungsmacht"
+     },
+     {
+      "name": "Nettomarge Ø",
+      "value": "30 %",
+      "points": 8,
+      "max": 8,
+      "hint": "Mindestens 15 % bleiben als Gewinn übrig"
+     },
+     {
+      "name": "Stetiges Umsatzwachstum",
+      "value": "3/3 Jahre gestiegen · 12.2 % p. a.",
+      "points": 10,
+      "max": 10,
+      "hint": "Umsatz steigt Jahr für Jahr"
+     },
+     {
+      "name": "Gewinnwachstum",
+      "value": "3/3 Jahre gestiegen · 22.0 % p. a.",
+      "points": 10,
+      "max": 10,
+      "hint": "Jedes Jahr Gewinn, Tendenz steigend"
+     },
+     {
+      "name": "Cashflow stets positiv",
+      "value": "4/4 Jahre positiv",
+      "points": 10,
+      "max": 10,
+      "hint": "Free Cashflow / Owner Earnings in jedem Jahr positiv"
+     },
+     {
+      "name": "Verschuldung (Debt/Equity)",
+      "value": "2.23",
+      "points": 0,
+      "max": 5,
+      "hint": "Ideal < 0,5"
+     },
+     {
+      "name": "KGV",
+      "value": "30.0",
+      "points": 1,
+      "max": 10,
+      "hint": "Ideal ≤ 15, höchstens 25"
+     },
+     {
+      "name": "Sicherheitsmarge (Owner Earnings)",
+      "value": "Kurs 20 % unter innerem Wert",
+      "points": 13,
+      "max": 17,
+      "hint": "Owner-Earnings-Rendite 3.5 % · innerer Wert ≈ 589.45 USD"
+     }
+    ],
+    "reasons": [
+     "Eigenkapitalrendite im Schnitt 58 % – Zeichen für einen Burggraben",
+     "Gesamtkapitalrendite im Schnitt 13 % – arbeitet mit wenig Kapital sehr profitabel",
+     "Gute Margen: brutto 72 %, netto 30 %",
+     "Umsatz in jedem der letzten 3 Jahre gestiegen (12.2 % p. a.)",
+     "Gewinn in jedem der letzten 3 Jahre gestiegen (22.0 % p. a.)",
+     "In allen 4 Jahren positiver Free Cashflow",
+     "Sicherheitsmarge von 17 %: Kurs liegt klar unter dem inneren Wert"
+    ],
+    "risks": [
+     "Hohe Verschuldung bzw. negatives Eigenkapital",
+     "KGV von 30.0 ist für Buffett zu hoch"
+    ],
+    "fair_value": 589.4525,
+    "fair_low": 400.344,
+    "fair_high": 824.3673,
+    "valuation_method": "DCF auf Owner Earnings (3.0 Mrd./Jahr, letzte 12 Monate): 14 % Wachstum (Historie 12 %, Analysten 17 %) für 5 Jahre, dann abflachend auf 3 %, 8.5 % Mindestrendite (Risiko niedrig)",
+    "potential": 0.1991,
+    "potential_low": -0.1856,
+    "potential_high": 0.677,
+    "risk": {
+     "level": 1,
+     "name": "Niedrig",
+     "points": 1,
+     "factors": [
+      "hohe Verschuldung"
+     ]
+    },
+    "intrinsic_value": 589.4525,
+    "margin_of_safety": 0.1661,
+    "owner_earnings": 2952352512.0204,
+    "owner_earnings_yield": 0.0348,
+    "rules": [
+     {
+      "name": "Eigenkapitalrendite Ø ≥ 15 %",
+      "ok": true
+     },
+     {
+      "name": "Gesamtkapitalrendite Ø ≥ 10 %",
+      "ok": true
+     },
+     {
+      "name": "Bruttomarge ≥ 40 %",
+      "ok": true
+     },
+     {
+      "name": "Nettomarge Ø ≥ 15 %",
+      "ok": true
+     },
+     {
+      "name": "Umsatz stetig wachsend",
+      "ok": true
+     },
+     {
+      "name": "Gewinn wachsend",
+      "ok": true
+     },
+     {
+      "name": "Cashflow jedes Jahr positiv",
+      "ok": true
+     },
+     {
+      "name": "KGV ≤ 25",
+      "ok": false
+     },
+     {
+      "name": "Kurs unter innerem Wert",
+      "ok": true
+     }
+    ],
+    "rules_met": "8/9",
+    "metrics": {
+     "KGV": "30.0",
+     "ROE Ø": "58 %",
+     "ROA Ø": "13 %",
+     "Bruttomarge": "72 %",
+     "Nettomarge": "30 %",
+     "Owner Earn. Rendite": "3.5 %"
+    },
+    "new_today": false
+   },
+   {
+    "symbol": "MA",
+    "name": "Mastercard Incorporated",
+    "sector": "Financial Services",
+    "industry": "Credit Services",
+    "country": "United States",
+    "currency": "USD",
+    "price": 668.06,
+    "market_cap": 581997953024,
+    "summary": "Mastercard Incorporated, a technology company, provides transaction processing and other payment-related products and services in the United States and internationally. The company offers products and services for account holders, merchants, financial institutions, digital partners, businesses, governments, and other organizations, such as programs that enable issuers to provide consumers with cre",
+    "score": 76,
+    "label": "Top-Firma, aber zu teuer",
+    "criteria": [
+     {
+      "name": "Eigenkapitalrendite Ø",
+      "value": "183 %",
+      "points": 12,
+      "max": 12,
+      "hint": "Mindestens 15 % (schwächstes Jahr 164 %)"
+     },
+     {
+      "name": "Gesamtkapitalrendite Ø (ROA)",
+      "value": "27.4 %",
+      "points": 10,
+      "max": 10,
+      "hint": "Mindestens 10 % – Gewinn im Verhältnis zum ganzen Vermögen"
+     },
+     {
+      "name": "Bruttomarge Ø",
+      "value": "77 %",
+      "points": 8,
+      "max": 8,
+      "hint": "Mindestens 40 % – Preissetzungsmacht"
+     },
+     {
+      "name": "Nettomarge Ø",
+      "value": "46 %",
+      "points": 8,
+      "max": 8,
+      "hint": "Mindestens 15 % bleiben als Gewinn übrig"
+     },
+     {
+      "name": "Stetiges Umsatzwachstum",
+      "value": "3/3 Jahre gestiegen · 13.8 % p. a.",
+      "points": 10,
+      "max": 10,
+      "hint": "Umsatz steigt Jahr für Jahr"
+     },
+     {
+      "name": "Gewinnwachstum",
+      "value": "3/3 Jahre gestiegen · 13.8 % p. a.",
+      "points": 10,
+      "max": 10,
+      "hint": "Jedes Jahr Gewinn, Tendenz steigend"
+     },
+     {
+      "name": "Cashflow stets positiv",
+      "value": "4/4 Jahre positiv",
+      "points": 10,
+      "max": 10,
+      "hint": "Free Cashflow / Owner Earnings in jedem Jahr positiv"
+     },
+     {
+      "name": "Verschuldung (Debt/Equity)",
+      "value": "3.55",
+      "points": 0,
+      "max": 5,
+      "hint": "Ideal < 0,5"
+     },
+     {
+      "name": "KGV",
+      "value": "35.1",
+      "points": 0,
+      "max": 10,
+      "hint": "Ideal ≤ 15, höchstens 25"
+     },
+     {
+      "name": "Sicherheitsmarge (Owner Earnings)",
+      "value": "Kurs 10 % unter innerem Wert",
+      "points": 8,
+      "max": 17,
+      "hint": "Owner-Earnings-Rendite 3.0 % · innerer Wert ≈ 732.93 USD"
+     }
+    ],
+    "reasons": [
+     "Eigenkapitalrendite im Schnitt 183 % – Zeichen für einen Burggraben",
+     "Gesamtkapitalrendite im Schnitt 27 % – arbeitet mit wenig Kapital sehr profitabel",
+     "Gute Margen: brutto 77 %, netto 46 %",
+     "Umsatz in jedem der letzten 3 Jahre gestiegen (13.8 % p. a.)",
+     "Gewinn in jedem der letzten 3 Jahre gestiegen (13.8 % p. a.)",
+     "In allen 4 Jahren positiver Free Cashflow"
+    ],
+    "risks": [
+     "Hohe Verschuldung bzw. negatives Eigenkapital",
+     "KGV von 35.1 ist für Buffett zu hoch"
+    ],
+    "fair_value": 732.9314,
+    "fair_low": 480.5777,
+    "fair_high": 1044.7357,
+    "valuation_method": "DCF auf Owner Earnings (17.2 Mrd./Jahr, letzte 12 Monate): 15 % Wachstum (Historie 14 %, Analysten 20 %) für 5 Jahre, dann abflachend auf 3 %, 8.5 % Mindestrendite (Risiko niedrig)",
+    "potential": 0.0971,
+    "potential_low": -0.2806,
+    "potential_high": 0.5638,
+    "risk": {
+     "level": 1,
+     "name": "Niedrig",
+     "points": 1,
+     "factors": [
+      "hohe Verschuldung"
+     ]
+    },
+    "intrinsic_value": 732.9314,
+    "margin_of_safety": 0.0885,
+    "owner_earnings": 17248720000.0,
+    "owner_earnings_yield": 0.0296,
+    "rules": [
+     {
+      "name": "Eigenkapitalrendite Ø ≥ 15 %",
+      "ok": true
+     },
+     {
+      "name": "Gesamtkapitalrendite Ø ≥ 10 %",
+      "ok": true
+     },
+     {
+      "name": "Bruttomarge ≥ 40 %",
+      "ok": true
+     },
+     {
+      "name": "Nettomarge Ø ≥ 15 %",
+      "ok": true
+     },
+     {
+      "name": "Umsatz stetig wachsend",
+      "ok": true
+     },
+     {
+      "name": "Gewinn wachsend",
+      "ok": true
+     },
+     {
+      "name": "Cashflow jedes Jahr positiv",
+      "ok": true
+     },
+     {
+      "name": "KGV ≤ 25",
+      "ok": false
+     },
+     {
+      "name": "Kurs unter innerem Wert",
+      "ok": true
+     }
+    ],
+    "rules_met": "8/9",
+    "metrics": {
+     "KGV": "35.1",
+     "ROE Ø": "183 %",
+     "ROA Ø": "27 %",
+     "Bruttomarge": "77 %",
+     "Nettomarge": "46 %",
+     "Owner Earn. Rendite": "3.0 %"
+    },
+    "new_today": true
+   }
+  ],
+  "ranking": [
+   {
+    "symbol": "GOOGL",
+    "name": "Alphabet Inc.",
+    "score": 96,
+    "price": 285.39,
+    "currency": "USD",
+    "label": "Starker Buffett-Kandidat",
+    "fair_value": 402.7054,
+    "potential": 0.4111,
+    "risk": "Niedrig",
+    "risk_level": 1,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": "9/9"
+   },
+   {
+    "symbol": "ZTS",
+    "name": "Zoetis Inc.",
+    "score": 95,
+    "price": 81.5,
+    "currency": "USD",
+    "label": "Starker Buffett-Kandidat",
+    "fair_value": 120.8742,
+    "potential": 0.4831,
+    "risk": "Mittel",
+    "risk_level": 2,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": "9/9"
+   },
+   {
+    "symbol": "MSFT",
+    "name": "Microsoft Corporation",
+    "score": 94,
+    "price": 450.0,
+    "currency": "USD",
+    "label": "Starker Buffett-Kandidat",
+    "fair_value": 692.783,
+    "potential": 0.5395,
+    "risk": "Niedrig",
+    "risk_level": 1,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": "9/9"
+   },
+   {
+    "symbol": "NVO",
+    "name": "Novo Nordisk A/S",
+    "score": 94,
+    "price": 41.23,
+    "currency": "USD",
+    "label": "Starker Buffett-Kandidat",
+    "fair_value": 106.2606,
+    "potential": 1.5773,
+    "risk": "Mittel",
+    "risk_level": 2,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": "9/9"
+   },
+   {
+    "symbol": "META",
+    "name": "Meta Platforms, Inc.",
+    "score": 90,
+    "price": 625.7,
+    "currency": "USD",
+    "label": "Starker Buffett-Kandidat",
+    "fair_value": 1106.4025,
+    "potential": 0.7683,
+    "risk": "Niedrig",
+    "risk_level": 1,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": "9/9"
+   },
+   {
+    "symbol": "QCOM",
+    "name": "QUALCOMM Incorporated",
+    "score": 85,
+    "price": 161.97,
+    "currency": "USD",
+    "label": "Starker Buffett-Kandidat",
+    "fair_value": 226.4927,
+    "potential": 0.3984,
+    "risk": "Mittel",
+    "risk_level": 2,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": "9/9"
+   },
+   {
+    "symbol": "TSM",
+    "name": "Taiwan Semiconductor Manufacturing Company Limited",
+    "score": 85,
+    "price": 358.41,
+    "currency": "USD",
+    "label": "Starker Buffett-Kandidat",
+    "fair_value": 535.2032,
+    "potential": 0.4933,
+    "risk": "Niedrig",
+    "risk_level": 1,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": "9/9"
+   },
+   {
+    "symbol": "ACN",
+    "name": "Accenture plc",
+    "score": 84,
+    "price": 256.63,
+    "currency": "USD",
+    "label": "Starker Buffett-Kandidat",
+    "fair_value": 359.5402,
+    "potential": 0.401,
+    "risk": "Niedrig",
+    "risk_level": 1,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": "7/9"
+   },
+   {
+    "symbol": "MCO",
+    "name": "Moody's Corporation",
+    "score": 82,
+    "price": 491.57,
+    "currency": "USD",
+    "label": "Starker Buffett-Kandidat",
+    "fair_value": 589.4525,
+    "potential": 0.1991,
+    "risk": "Niedrig",
+    "risk_level": 1,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": "8/9"
+   },
+   {
+    "symbol": "V",
+    "name": "Visa Inc.",
+    "score": 79,
+    "price": 430.97,
+    "currency": "USD",
+    "label": "Top-Firma, aber zu teuer",
+    "fair_value": 473.1426,
+    "potential": 0.0979,
+    "risk": "Niedrig",
+    "risk_level": 1,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": "8/9"
+   },
+   {
+    "symbol": "AXP",
+    "name": "American Express Company",
+    "score": 78,
+    "price": 309.04,
+    "currency": "USD",
+    "label": "Starker Buffett-Kandidat",
+    "fair_value": 571.2773,
+    "potential": 0.8486,
+    "risk": "Niedrig",
+    "risk_level": 1,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": "7/9"
+   },
+   {
+    "symbol": "TRV",
+    "name": "The Travelers Companies, Inc.",
+    "score": 78,
+    "price": 407.72,
+    "currency": "USD",
+    "label": "Starker Buffett-Kandidat",
+    "fair_value": 608.48,
+    "potential": 0.4924,
+    "risk": "Niedrig",
+    "risk_level": 1,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": "5/7"
+   },
+   {
+    "symbol": "RELX",
+    "name": "RELX PLC",
+    "score": 77,
+    "price": 41.98,
+    "currency": "USD",
+    "label": "Starker Buffett-Kandidat",
+    "fair_value": 42.3918,
+    "potential": 0.0098,
+    "risk": "Niedrig",
+    "risk_level": 1,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": "8/9"
+   },
+   {
+    "symbol": "MA",
+    "name": "Mastercard Incorporated",
+    "score": 76,
+    "price": 668.06,
+    "currency": "USD",
+    "label": "Top-Firma, aber zu teuer",
+    "fair_value": 732.9314,
+    "potential": 0.0971,
+    "risk": "Niedrig",
+    "risk_level": 1,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": "8/9"
+   },
+   {
+    "symbol": "ROL",
+    "name": "Rollins, Inc.",
+    "score": 74,
+    "price": 37.16,
+    "currency": "USD",
+    "label": "Top-Firma, aber zu teuer",
+    "fair_value": 41.0314,
+    "potential": 0.1042,
+    "risk": "Niedrig",
+    "risk_level": 1,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": "7/9"
+   },
+   {
+    "symbol": "ASML",
+    "name": "ASML Holding N.V.",
+    "score": 72,
+    "price": 1323.35,
+    "currency": "USD",
+    "label": "Top-Firma, aber zu teuer",
+    "fair_value": 1275.3352,
+    "potential": -0.0363,
+    "risk": "Mittel",
+    "risk_level": 2,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": "7/9"
+   },
+   {
+    "symbol": "CB",
+    "name": "Chubb Limited",
+    "score": 71,
+    "price": 377.29,
+    "currency": "USD",
+    "label": "Interessant",
+    "fair_value": 456.48,
+    "potential": 0.2099,
+    "risk": "Niedrig",
+    "risk_level": 1,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": "5/7"
+   },
+   {
+    "symbol": "KO",
+    "name": "The Coca-Cola Company",
+    "score": 70,
+    "price": 95.72,
+    "currency": "USD",
+    "label": "Top-Firma, aber zu teuer",
+    "fair_value": 67.6191,
+    "potential": -0.2936,
+    "risk": "Niedrig",
+    "risk_level": 1,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": "7/9"
+   },
+   {
+    "symbol": "ICE",
+    "name": "Intercontinental Exchange, Inc.",
+    "score": 70,
+    "price": 176.49,
+    "currency": "USD",
+    "label": "Interessant",
+    "fair_value": 298.9907,
+    "potential": 0.6941,
+    "risk": "Niedrig",
+    "risk_level": 1,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": "7/9"
+   },
+   {
+    "symbol": "PG",
+    "name": "The Procter & Gamble Company",
+    "score": 70,
+    "price": 175.88,
+    "currency": "USD",
+    "label": "Interessant",
+    "fair_value": 140.4121,
+    "potential": -0.2017,
+    "risk": "Niedrig",
+    "risk_level": 1,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": "7/9"
+   },
+   {
+    "symbol": "JNJ",
+    "name": "Johnson & Johnson",
+    "score": 70,
+    "price": 268.29,
+    "currency": "USD",
+    "label": "Top-Firma, aber zu teuer",
+    "fair_value": 264.4047,
+    "potential": -0.0145,
+    "risk": "Niedrig",
+    "risk_level": 1,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": "7/9"
+   },
+   {
+    "symbol": "DVA",
+    "name": "DaVita Inc.",
+    "score": 69,
+    "price": 165.51,
+    "currency": "USD",
+    "label": "Interessant",
+    "fair_value": 382.7835,
+    "potential": 1.3128,
+    "risk": "Mittel",
+    "risk_level": 2,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": "6/9"
+   },
+   {
+    "symbol": "PEP",
+    "name": "PepsiCo, Inc.",
+    "score": 69,
+    "price": 138.17,
+    "currency": "USD",
+    "label": "Interessant",
+    "fair_value": 161.034,
+    "potential": 0.1655,
+    "risk": "Niedrig",
+    "risk_level": 1,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": "7/9"
+   },
+   {
+    "symbol": "CTAS",
+    "name": "Cintas Corporation",
+    "score": 69,
+    "price": 222.38,
+    "currency": "USD",
+    "label": "Top-Firma, aber zu teuer",
+    "fair_value": 168.3266,
+    "potential": -0.2431,
+    "risk": "Niedrig",
+    "risk_level": 1,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": "7/9"
+   },
+   {
+    "symbol": "LRCX",
+    "name": "Lam Research Corporation",
+    "score": 68,
+    "price": 196.5,
+    "currency": "USD",
+    "label": "Interessant",
+    "fair_value": 173.5257,
+    "potential": -0.1169,
+    "risk": "Hoch",
+    "risk_level": 3,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": "7/9"
+   },
+   {
+    "symbol": "AAPL",
+    "name": "Apple Inc.",
+    "score": 67,
+    "price": 345.87,
+    "currency": "USD",
+    "label": "Top-Firma, aber zu teuer",
+    "fair_value": 273.5577,
+    "potential": -0.2091,
+    "risk": "Niedrig",
+    "risk_level": 1,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": "7/9"
+   },
+   {
+    "symbol": "AON",
+    "name": "Aon plc",
+    "score": 67,
+    "price": 333.37,
+    "currency": "USD",
+    "label": "Top-Firma, aber zu teuer",
+    "fair_value": 239.4496,
+    "potential": -0.2817,
+    "risk": "Niedrig",
+    "risk_level": 1,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": "6/7"
+   },
+   {
+    "symbol": "FAST",
+    "name": "Fastenal Company",
+    "score": 67,
+    "price": 54.33,
+    "currency": "USD",
+    "label": "Top-Firma, aber zu teuer",
+    "fair_value": 30.8811,
+    "potential": -0.4316,
+    "risk": "Niedrig",
+    "risk_level": 1,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": "7/9"
+   },
+   {
+    "symbol": "ADP",
+    "name": "Automatic Data Processing, Inc.",
+    "score": 66,
+    "price": 320.06,
+    "currency": "USD",
+    "label": "Interessant",
+    "fair_value": 317.3157,
+    "potential": -0.0086,
+    "risk": "Niedrig",
+    "risk_level": 1,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": "6/9"
+   },
+   {
+    "symbol": "SPGI",
+    "name": "S&P Global Inc.",
+    "score": 65,
+    "price": 469.16,
+    "currency": "USD",
+    "label": "Interessant",
+    "fair_value": 668.2293,
+    "potential": 0.4243,
+    "risk": "Niedrig",
+    "risk_level": 1,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": "6/9"
+   },
+   {
+    "symbol": "OXY",
+    "name": "Occidental Petroleum Corporation",
+    "score": 63,
+    "price": 54.56,
+    "currency": "USD",
+    "label": "Interessant",
+    "fair_value": 73.0832,
+    "potential": 0.3395,
+    "risk": "Niedrig",
+    "risk_level": 1,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": "5/9"
+   },
+   {
+    "symbol": "YUM",
+    "name": "Yum! Brands, Inc.",
+    "score": 63,
+    "price": 168.6,
+    "currency": "USD",
+    "label": "Interessant",
+    "fair_value": 143.3871,
+    "potential": -0.1495,
+    "risk": "Niedrig",
+    "risk_level": 1,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": "7/9"
+   },
+   {
+    "symbol": "HSY",
+    "name": "The Hershey Company",
+    "score": 63,
+    "price": 178.56,
+    "currency": "USD",
+    "label": "Top-Firma, aber zu teuer",
+    "fair_value": 115.3158,
+    "potential": -0.3542,
+    "risk": "Niedrig",
+    "risk_level": 1,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": "7/9"
+   },
+   {
+    "symbol": "ROST",
+    "name": "Ross Stores, Inc.",
+    "score": 63,
+    "price": 205.03,
+    "currency": "USD",
+    "label": "Interessant",
+    "fair_value": 199.9296,
+    "potential": -0.0249,
+    "risk": "Niedrig",
+    "risk_level": 1,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": "6/9"
+   },
+   {
+    "symbol": "KLAC",
+    "name": "KLA Corporation",
+    "score": 62,
+    "price": 145.65,
+    "currency": "USD",
+    "label": "Top-Firma, aber zu teuer",
+    "fair_value": 115.127,
+    "potential": -0.2096,
+    "risk": "Mittel",
+    "risk_level": 2,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": "7/9"
+   },
+   {
+    "symbol": "MO",
+    "name": "Altria Group, Inc.",
+    "score": 62,
+    "price": 79.28,
+    "currency": "USD",
+    "label": "Interessant",
+    "fair_value": 100.3681,
+    "potential": 0.266,
+    "risk": "Niedrig",
+    "risk_level": 1,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": "7/9"
+   },
+   {
+    "symbol": "MRK",
+    "name": "Merck & Co., Inc.",
+    "score": 62,
+    "price": 144.56,
+    "currency": "USD",
+    "label": "Top-Firma, aber zu teuer",
+    "fair_value": 24.8851,
+    "potential": -0.8279,
+    "risk": "Mittel",
+    "risk_level": 2,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": "7/9"
+   },
+   {
+    "symbol": "PM",
+    "name": "Philip Morris International Inc.",
+    "score": 61,
+    "price": 190.62,
+    "currency": "USD",
+    "label": "Interessant",
+    "fair_value": 211.025,
+    "potential": 0.107,
+    "risk": "Niedrig",
+    "risk_level": 1,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": "7/9"
+   },
+   {
+    "symbol": "NVR",
+    "name": "NVR, Inc.",
+    "score": 61,
+    "price": 5667.34,
+    "currency": "USD",
+    "label": "Interessant",
+    "fair_value": 5875.5141,
+    "potential": 0.0367,
+    "risk": "Niedrig",
+    "risk_level": 1,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": "6/9"
+   },
+   {
+    "symbol": "MSCI",
+    "name": "MSCI Inc.",
+    "score": 60,
+    "price": 660.72,
+    "currency": "USD",
+    "label": "Top-Firma, aber zu teuer",
+    "fair_value": 708.9892,
+    "potential": 0.0731,
+    "risk": "Niedrig",
+    "risk_level": 1,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": "7/9"
+   },
+   {
+    "symbol": "UL",
+    "name": "Unilever PLC",
+    "score": 60,
+    "price": 66.72,
+    "currency": "USD",
+    "label": "Top-Firma, aber zu teuer",
+    "fair_value": 41.8043,
+    "potential": -0.3734,
+    "risk": "Niedrig",
+    "risk_level": 1,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": "6/9"
+   },
+   {
+    "symbol": "VRSK",
+    "name": "Verisk Analytics, Inc.",
+    "score": 60,
+    "price": 202.52,
+    "currency": "USD",
+    "label": "Top-Firma, aber zu teuer",
+    "fair_value": 144.6924,
+    "potential": -0.2855,
+    "risk": "Niedrig",
+    "risk_level": 1,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": "6/9"
+   },
+   {
+    "symbol": "CSCO",
+    "name": "Cisco Systems, Inc.",
+    "score": 59,
+    "price": 109.46,
+    "currency": "USD",
+    "label": "Top-Firma, aber zu teuer",
+    "fair_value": 74.5292,
+    "potential": -0.3191,
+    "risk": "Niedrig",
+    "risk_level": 1,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": "6/9"
+   },
+   {
+    "symbol": "SAP",
+    "name": "SAP SE",
+    "score": 59,
+    "price": 204.46,
+    "currency": "USD",
+    "label": "Beobachten",
+    "fair_value": 217.4434,
+    "potential": 0.0635,
+    "risk": "Niedrig",
+    "risk_level": 1,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": "6/9"
+   },
+   {
+    "symbol": "MCD",
+    "name": "McDonald's Corporation",
+    "score": 59,
+    "price": 284.64,
+    "currency": "USD",
+    "label": "Beobachten",
+    "fair_value": 282.2109,
+    "potential": -0.0085,
+    "risk": "Niedrig",
+    "risk_level": 1,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": "7/9"
+   },
+   {
+    "symbol": "CL",
+    "name": "Colgate-Palmolive Company",
+    "score": 59,
+    "price": 99.08,
+    "currency": "USD",
+    "label": "Top-Firma, aber zu teuer",
+    "fair_value": 63.3778,
+    "potential": -0.3603,
+    "risk": "Niedrig",
+    "risk_level": 1,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": "6/9"
+   },
+   {
+    "symbol": "TJX",
+    "name": "The TJX Companies, Inc.",
+    "score": 58,
+    "price": 138.83,
+    "currency": "USD",
+    "label": "Beobachten",
+    "fair_value": 124.3056,
+    "potential": -0.1046,
+    "risk": "Niedrig",
+    "risk_level": 1,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": "5/9"
+   },
+   {
+    "symbol": "ITW",
+    "name": "Illinois Tool Works Inc.",
+    "score": 58,
+    "price": 288.23,
+    "currency": "USD",
+    "label": "Top-Firma, aber zu teuer",
+    "fair_value": 215.5919,
+    "potential": -0.252,
+    "risk": "Niedrig",
+    "risk_level": 1,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": "7/9"
+   },
+   {
+    "symbol": "GWW",
+    "name": "W.W. Grainger, Inc.",
+    "score": 58,
+    "price": 1480.64,
+    "currency": "USD",
+    "label": "Top-Firma, aber zu teuer",
+    "fair_value": 1047.873,
+    "potential": -0.2923,
+    "risk": "Niedrig",
+    "risk_level": 1,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": "5/9"
+   },
+   {
+    "symbol": "COST",
+    "name": "Costco Wholesale Corporation",
+    "score": 57,
+    "price": 1105.04,
+    "currency": "USD",
+    "label": "Top-Firma, aber zu teuer",
+    "fair_value": 551.1191,
+    "potential": -0.5013,
+    "risk": "Mittel",
+    "risk_level": 2,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": "5/9"
+   },
+   {
+    "symbol": "DPZ",
+    "name": "Domino's Pizza, Inc.",
+    "score": 57,
+    "price": 357.7,
+    "currency": "USD",
+    "label": "Beobachten",
+    "fair_value": 403.3905,
+    "potential": 0.1277,
+    "risk": "Niedrig",
+    "risk_level": 1,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": "6/9"
+   },
+   {
+    "symbol": "NKE",
+    "name": "NIKE, Inc.",
+    "score": 55,
+    "price": 34.74,
+    "currency": "USD",
+    "label": "Beobachten",
+    "fair_value": 29.4993,
+    "potential": -0.1509,
+    "risk": "Mittel",
+    "risk_level": 2,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": "5/9"
+   },
+   {
+    "symbol": "ORLY",
+    "name": "O'Reilly Automotive, Inc.",
+    "score": 55,
+    "price": 91.07,
+    "currency": "USD",
+    "label": "Beobachten",
+    "fair_value": 81.866,
+    "potential": -0.1011,
+    "risk": "Niedrig",
+    "risk_level": 1,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": "5/9"
+   },
+   {
+    "symbol": "AZO",
+    "name": "AutoZone, Inc.",
+    "score": 54,
+    "price": 3145.99,
+    "currency": "USD",
+    "label": "Beobachten",
+    "fair_value": 3096.393,
+    "potential": -0.0158,
+    "risk": "Niedrig",
+    "risk_level": 1,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": "6/9"
+   },
+   {
+    "symbol": "UNP",
+    "name": "Union Pacific Corporation",
+    "score": 54,
+    "price": 302.24,
+    "currency": "USD",
+    "label": "Beobachten",
+    "fair_value": 240.0745,
+    "potential": -0.2057,
+    "risk": "Niedrig",
+    "risk_level": 1,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": "6/9"
+   },
+   {
+    "symbol": "WM",
+    "name": "Waste Management, Inc.",
+    "score": 54,
+    "price": 244.42,
+    "currency": "USD",
+    "label": "Top-Firma, aber zu teuer",
+    "fair_value": 228.7527,
+    "potential": -0.0641,
+    "risk": "Niedrig",
+    "risk_level": 1,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": "4/9"
+   },
+   {
+    "symbol": "TXN",
+    "name": "Texas Instruments Incorporated",
+    "score": 53,
+    "price": 282.19,
+    "currency": "USD",
+    "label": "Top-Firma, aber zu teuer",
+    "fair_value": 146.9593,
+    "potential": -0.4792,
+    "risk": "Niedrig",
+    "risk_level": 1,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": "5/9"
+   },
+   {
+    "symbol": "RSG",
+    "name": "Republic Services, Inc.",
+    "score": 53,
+    "price": 251.3,
+    "currency": "USD",
+    "label": "Top-Firma, aber zu teuer",
+    "fair_value": 187.892,
+    "potential": -0.2523,
+    "risk": "Niedrig",
+    "risk_level": 1,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": "5/9"
+   },
+   {
+    "symbol": "VRSN",
+    "name": "VeriSign, Inc.",
+    "score": 52,
+    "price": 337.42,
+    "currency": "USD",
+    "label": "Top-Firma, aber zu teuer",
+    "fair_value": 241.0777,
+    "potential": -0.2855,
+    "risk": "Niedrig",
+    "risk_level": 1,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": "6/9"
+   },
+   {
+    "symbol": "BAC",
+    "name": "Bank of America Corporation",
+    "score": 50,
+    "price": 46.8,
+    "currency": "USD",
+    "label": "Beobachten",
+    "fair_value": 48.1292,
+    "potential": 0.0284,
+    "risk": "Niedrig",
+    "risk_level": 1,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": "5/7"
+   },
+   {
+    "symbol": "KMB",
+    "name": "Kimberly-Clark Corporation",
+    "score": 49,
+    "price": 109.77,
+    "currency": "USD",
+    "label": "Top-Firma, aber zu teuer",
+    "fair_value": 67.5238,
+    "potential": -0.3849,
+    "risk": "Mittel",
+    "risk_level": 2,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": "5/9"
+   },
+   {
+    "symbol": "HD",
+    "name": "The Home Depot, Inc.",
+    "score": 47,
+    "price": 356.79,
+    "currency": "USD",
+    "label": "Top-Firma, aber zu teuer",
+    "fair_value": 270.3151,
+    "potential": -0.2424,
+    "risk": "Niedrig",
+    "risk_level": 1,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": "5/9"
+   },
+   {
+    "symbol": "UNH",
+    "name": "UnitedHealth Group Incorporated",
+    "score": 47,
+    "price": 362.16,
+    "currency": "USD",
+    "label": "Beobachten",
+    "fair_value": 357.8496,
+    "potential": -0.0119,
+    "risk": "Niedrig",
+    "risk_level": 1,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": "4/9"
+   },
+   {
+    "symbol": "POOL",
+    "name": "Pool Corporation",
+    "score": 46,
+    "price": 219.66,
+    "currency": "USD",
+    "label": "Beobachten",
+    "fair_value": 183.3206,
+    "potential": -0.1654,
+    "risk": "Niedrig",
+    "risk_level": 1,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": "4/9"
+   },
+   {
+    "symbol": "CVX",
+    "name": "Chevron Corporation",
+    "score": 44,
+    "price": 212.31,
+    "currency": "USD",
+    "label": "Eher nicht",
+    "fair_value": 217.1544,
+    "potential": 0.0228,
+    "risk": "Niedrig",
+    "risk_level": 1,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": "3/9"
+   },
+   {
+    "symbol": "DEO",
+    "name": "Diageo plc",
+    "score": 44,
+    "price": 105.04,
+    "currency": "USD",
+    "label": "Eher nicht",
+    "fair_value": 101.7894,
+    "potential": -0.0309,
+    "risk": "Niedrig",
+    "risk_level": 1,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": "4/9"
+   },
+   {
+    "symbol": "CSX",
+    "name": "CSX Corporation",
+    "score": 43,
+    "price": 52.36,
+    "currency": "USD",
+    "label": "Eher nicht",
+    "fair_value": 37.696,
+    "potential": -0.2801,
+    "risk": "Niedrig",
+    "risk_level": 1,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": "3/9"
+   },
+   {
+    "symbol": "ABBV",
+    "name": "AbbVie Inc.",
+    "score": 42,
+    "price": 289.55,
+    "currency": "USD",
+    "label": "Eher nicht",
+    "fair_value": 240.6532,
+    "potential": -0.1689,
+    "risk": "Niedrig",
+    "risk_level": 1,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": "4/9"
+   },
+   {
+    "symbol": "LOW",
+    "name": "Lowe's Companies, Inc.",
+    "score": 37,
+    "price": 239.53,
+    "currency": "USD",
+    "label": "Eher nicht",
+    "fair_value": 208.8304,
+    "potential": -0.1282,
+    "risk": "Niedrig",
+    "risk_level": 1,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": "4/9"
+   },
+   {
+    "symbol": "KR",
+    "name": "The Kroger Co.",
+    "score": 35,
+    "price": 70.3,
+    "currency": "USD",
+    "label": "Eher nicht",
+    "fair_value": 35.3619,
+    "potential": -0.497,
+    "risk": "Mittel",
+    "risk_level": 2,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": "3/9"
+   },
+   {
+    "symbol": "CME",
+    "name": "CME Group Inc.",
+    "score": 34,
+    "price": 319.43,
+    "currency": "USD",
+    "label": "Eher nicht",
+    "fair_value": 195.2,
+    "potential": -0.3889,
+    "risk": "Niedrig",
+    "risk_level": 1,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": "3/9"
+   },
+   {
+    "symbol": "SBUX",
+    "name": "Starbucks Corporation",
+    "score": 33,
+    "price": 109.37,
+    "currency": "USD",
+    "label": "Eher nicht",
+    "fair_value": 48.9216,
+    "potential": -0.5527,
+    "risk": "Niedrig",
+    "risk_level": 1,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": "3/9"
+   },
+   {
+    "symbol": "DHR",
+    "name": "Danaher Corporation",
+    "score": 33,
+    "price": 232.6,
+    "currency": "USD",
+    "label": "Eher nicht",
+    "fair_value": 159.7288,
+    "potential": -0.3133,
+    "risk": "Niedrig",
+    "risk_level": 1,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": "3/9"
+   },
+   {
+    "symbol": "BRK-B",
+    "name": "Berkshire Hathaway Inc.",
+    "score": 29,
+    "price": 581.95,
+    "currency": "USD",
+    "label": "Eher nicht",
+    "fair_value": 285.84,
+    "potential": -0.5088,
+    "risk": "Niedrig",
+    "risk_level": 1,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": "1/7"
+   }
+  ]
+ }
+}
