@@ -28,6 +28,8 @@ from universe import INNOVATION, VALUE  # noqa: E402
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "docs" / "data"
 PICKS_PER_DAY = 6
+BUFFETT_MIN_SCORE = 90   # Buffett-Tab: alle Aktien mit 90-100 Punkten
+BUFFETT_MIN_PICKS = 3    # gibt es weniger, wird mit den nächstbesten aufgefüllt
 POOL_SIZE = 15  # aus den besten 15 werden täglich 6 gezogen (gewichtet nach Score)
 
 _fx_cache: dict[str, float] = {}
@@ -311,8 +313,15 @@ def build(stocks_innov: list[dict], stocks_value: list[dict], day: str, previous
     if previous:
         prev_syms = {p["symbol"] for k in ("innovation", "buffett") for p in previous.get(k, {}).get("picks", [])}
 
-    def section(ranked, salt):
-        picks = daily_pick(ranked, day, salt)
+    def section(ranked, salt, min_score=None):
+        extra = {}
+        if min_score is None:
+            picks = daily_pick(ranked, day, salt)
+        else:
+            picks = [r for r in ranked if r["score"] >= min_score]
+            extra = {"min_score": min_score, "count_top": len(picks)}
+            for r in ranked[len(picks):BUFFETT_MIN_PICKS]:
+                picks.append({**r, "below_threshold": True})
         for p in picks:
             p["new_today"] = p["symbol"] not in prev_syms
         ranking = [{**{k: r[k] for k in ("symbol", "name", "score", "price", "currency", "label",
@@ -321,13 +330,13 @@ def build(stocks_innov: list[dict], stocks_value: list[dict], day: str, previous
                     "ms_fair_value": (r.get("morningstar") or {}).get("fair_value"),
                     "ms_stars": (r.get("morningstar") or {}).get("stars"),
                     "rules_met": r.get("rules_met")} for r in ranked]
-        return {"picks": picks, "ranking": ranking}
+        return {"picks": picks, "ranking": ranking, **extra}
 
     return clean({
         "date": day,
         "generated_at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="minutes"),
         "innovation": section(innov, "innovation"),
-        "buffett": section(value, "buffett"),
+        "buffett": section(value, "buffett", BUFFETT_MIN_SCORE),
     })
 
 
@@ -626,6 +635,8 @@ def main():
         out = Path(os.environ.get("LOOKUP_MSG", "")) if os.environ.get("LOOKUP_MSG") else None
         if out:
             out.write_text(msg)
+        if msg.startswith("Keine Aktie"):
+            sys.exit(2)  # nicht gefunden (oder Yahoo kurz gesperrt) -> Workflow versucht es erneut
         return
 
     if args.microcap_only:
@@ -639,7 +650,9 @@ def main():
     idx_file = LOOKUP / "index.json"
     custom_syms = []
     if idx_file.exists() and not args.limit:
-        custom_syms = [e["symbol"] for e in json.loads(idx_file.read_text())["stocks"] if e.get("custom")]
+        known = set(innov_syms) | set(value_syms) | set(micro_syms)
+        custom_syms = [e["symbol"] for e in json.loads(idx_file.read_text())["stocks"]
+                       if e.get("custom") and e["symbol"] not in known]
 
     stocks_innov = run(innov_syms)
     stocks_value = run(value_syms)
@@ -647,6 +660,21 @@ def main():
     stocks_micro = run(micro_syms)
     if len(stocks_innov) + len(stocks_value) < 10:
         sys.exit("Zu wenige Daten geladen – Scan abgebrochen, alte Daten bleiben erhalten.")
+
+    # Selbst gesuchte Aktien in die passenden Rankings aufnehmen (Buffett, Innovation oder beide)
+    have_v = {x["symbol"] for x in stocks_value}
+    have_i = {x["symbol"] for x in stocks_innov}
+    for x in stocks_custom:
+        try:
+            b, i = score_buffett(x), score_innovation(x, INNOVATION.get(x["symbol"]))
+            info = classify(x, b, i)
+        except Exception as e:  # noqa: BLE001
+            print(f"{x['symbol']}: Einordnung fehlgeschlagen: {e}")
+            continue
+        if (info["primary"] == "buffett" or "Buffett-Value" in info["fits"]) and x["symbol"] not in have_v:
+            stocks_value.append(x)
+        if (info["primary"] == "innovation" or "Innovation / Vervielfacher" in info["fits"]) and x["symbol"] not in have_i:
+            stocks_innov.append(x)
 
     day = dt.date.today().isoformat()
     latest = DATA / "latest.json"

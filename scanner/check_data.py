@@ -32,7 +32,10 @@ print("Stand:", latest["date"], latest["generated_at"])
 for k in ("innovation", "buffett"):
     sec = latest[k]
     print(f"{k}: {len(sec['picks'])} Vorschläge, {len(sec['ranking'])} im Ranking")
-    if len(sec["picks"]) != 6:
+    if k == "buffett" and "min_score" in sec:
+        if len(sec["picks"]) < 3 or any(p["score"] < sec["min_score"] and not p.get("below_threshold") for p in sec["picks"]):
+            problems.append("buffett: Auswahl passt nicht zur 90-Punkte-Regel")
+    elif len(sec["picks"]) != 6:
         problems.append(f"{k}: nicht 6 Vorschläge")
 
 mc = latest.get("microcap")

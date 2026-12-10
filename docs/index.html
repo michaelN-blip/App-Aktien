@@ -173,7 +173,7 @@ const INTRO = {
     der nicht schon alles vorwegnimmt. Fairer Wert und <b>Vervielfachung in 10 Jahren</b> kommen aus einem Wachstumsmodell:
     je höher die Wachstumschance, desto länger hält das Wachstum an. Das <b>pessimistische</b> Szenario zeigt, was passiert,
     wenn das Wachstum stockt und die Marge halb so hoch ausfällt. Hohes Risiko – Totalverlust möglich.`,
-  buffett: `<b>Qualität zum fairen Preis – nach Warren Buffetts Kriterien.</b> Eigenkapitalrendite Ø ≥ 15 %,
+  buffett: `<b>Die besten Buffett-Aktien: alle mit 90–100 Punkten.</b> Qualität zum fairen Preis nach Warren Buffetts Kriterien: Eigenkapitalrendite Ø ≥ 15 %,
     Gesamtkapitalrendite Ø ≥ 10 %, Bruttomarge ≥ 40 %, Nettomarge ≥ 15 %, stetig steigender Umsatz und Gewinn,
     jedes Jahr positiver Cashflow, KGV ≤ 25 – und eine <b>Sicherheitsmarge</b>: Der Kurs sollte unter dem inneren Wert liegen,
     berechnet aus den <b>Owner Earnings</b> (Gewinn + Abschreibungen − Erhaltungsinvestitionen). Wachstum: 70 % eigene Historie,
@@ -278,6 +278,7 @@ function card(p, kind) {
     </div>
     <div class="chips">
       ${p.new_today ? '<span class="chip new">Neu heute</span>' : ""}
+      ${p.below_threshold ? '<span class="chip">unter 90 Punkten – nächstbeste</span>' : ""}
       <span class="chip label">${esc(p.label)}</span>
       ${p.growth_chance ? `<span class="chip label">Wachstumschance: ${esc(p.growth_chance)}</span>` : ""}
       ${p.theme ? `<span class="chip">${esc(p.theme)}</span>` : p.sector ? `<span class="chip">${esc(p.sector)}</span>` : ""}
@@ -500,7 +501,14 @@ function render() {
     $("#content").innerHTML = rankingTable(data.innovation.ranking, "innovation", "🚀 Innovation")
                             + rankingTable(data.buffett.ranking, "buffett", "🏛️ Buffett-Value");
   } else {
-    $("#content").innerHTML = `<div class="grid">${data[tab].picks.map(p => card(p, tab)).join("")}</div>`;
+    const sec = data[tab];
+    let head = "";
+    if (tab === "buffett" && sec.min_score != null) {
+      head = `<div class="panel" style="padding:12px 16px"><b>${sec.count_top} ${sec.count_top === 1 ? "Aktie" : "Aktien"}
+        mit ${sec.min_score}–100 Punkten</b> <span class="sub">von ${sec.ranking.length} bewerteten</span>
+        ${sec.count_top < sec.picks.length ? `<br><span class="sub">Heute erreichen nur wenige ${sec.min_score}+ – ergänzt um die nächstbesten (markiert).</span>` : ""}</div>`;
+    }
+    $("#content").innerHTML = head + `<div class="grid">${sec.picks.map(p => card(p, tab)).join("")}</div>`;
   }
 }
 
