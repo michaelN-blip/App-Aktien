@@ -59,6 +59,14 @@ python -m http.server -d docs 8000
 # -> http://localhost:8000
 ```
 
+## 🌍 S&P 500 + Europa (wöchentlicher Tiefen-Scan)
+
+Sonntags bewertet `deep.yml` zusätzlich alle S&P-500-Aktien und ~180 große europäische Aktien
+(`scanner/universe_ext.py`). Die Ergebnisse stehen in `docs/data/extended.json`; interessante Aktien
+kommen in die Suche. Der tägliche Scan prüft die besten Kandidaten (Buffett ≥ 80, Innovation ≥ 65) jeden Tag
+mit aktuellen Kursen mit – so landen z. B. alle 90+-Buffett-Aktien im Buffett-Tab.
+Manuell starten: **Actions → „Wöchentlicher Tiefen-Scan“ → Run workflow** (ca. 20 Minuten).
+
 ## 🔎 Suche – jede Aktie analysieren
 
 Oben in der App Ticker oder Namen eingeben. Du bekommst beide Bewertungen (Buffett & Innovation), die

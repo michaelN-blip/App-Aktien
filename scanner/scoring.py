@@ -50,8 +50,10 @@ RATE_BY_RISK = {1: 0.085, 2: 0.09}  # Mindestrendite nach Risikostufe, sonst DIS
 
 
 def is_balance_sheet_business(s):
-    """Banken, Versicherer, Vermögensverwalter: Cashflow/ROA/Bruttomarge passen nicht.
+    """Banken, Versicherer, Vermögensverwalter, Immobilien: Cashflow/ROA/Bruttomarge passen nicht.
     Zahlungsnetzwerke (Visa, Mastercard) und Börsen/Ratingagenturen sind dagegen kapitalarm."""
+    if (s.get("sector") or "") == "Real Estate":
+        return True  # Immobilien/REITs: hohe Abschreibungen verzerren die Owner Earnings
     if (s.get("sector") or "") != "Financial Services":
         return False
     industry = (s.get("industry") or "").lower()
