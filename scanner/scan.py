@@ -28,6 +28,8 @@ from universe import INNOVATION, VALUE  # noqa: E402
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "docs" / "data"
 PICKS_PER_DAY = 6
+BUFFETT_MIN_SCORE = 90   # Buffett-Tab: alle Aktien mit 90-100 Punkten
+BUFFETT_MIN_PICKS = 3    # gibt es weniger, wird mit den nächstbesten aufgefüllt
 POOL_SIZE = 15  # aus den besten 15 werden täglich 6 gezogen (gewichtet nach Score)
 
 _fx_cache: dict[str, float] = {}
@@ -311,8 +313,15 @@ def build(stocks_innov: list[dict], stocks_value: list[dict], day: str, previous
     if previous:
         prev_syms = {p["symbol"] for k in ("innovation", "buffett") for p in previous.get(k, {}).get("picks", [])}
 
-    def section(ranked, salt):
-        picks = daily_pick(ranked, day, salt)
+    def section(ranked, salt, min_score=None):
+        extra = {}
+        if min_score is None:
+            picks = daily_pick(ranked, day, salt)
+        else:
+            picks = [r for r in ranked if r["score"] >= min_score]
+            extra = {"min_score": min_score, "count_top": len(picks)}
+            for r in ranked[len(picks):BUFFETT_MIN_PICKS]:
+                picks.append({**r, "below_threshold": True})
         for p in picks:
             p["new_today"] = p["symbol"] not in prev_syms
         ranking = [{**{k: r[k] for k in ("symbol", "name", "score", "price", "currency", "label",
@@ -321,13 +330,13 @@ def build(stocks_innov: list[dict], stocks_value: list[dict], day: str, previous
                     "ms_fair_value": (r.get("morningstar") or {}).get("fair_value"),
                     "ms_stars": (r.get("morningstar") or {}).get("stars"),
                     "rules_met": r.get("rules_met")} for r in ranked]
-        return {"picks": picks, "ranking": ranking}
+        return {"picks": picks, "ranking": ranking, **extra}
 
     return clean({
         "date": day,
         "generated_at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="minutes"),
         "innovation": section(innov, "innovation"),
-        "buffett": section(value, "buffett"),
+        "buffett": section(value, "buffett", BUFFETT_MIN_SCORE),
     })
 
 
