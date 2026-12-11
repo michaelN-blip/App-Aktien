@@ -1,25 +1,406 @@
 {
- "date": "2026-12-10",
- "generated_at": "2026-12-10T21:28+00:00",
+ "date": "2026-12-11",
+ "generated_at": "2026-12-11T06:50+00:00",
  "innovation": {
   "picks": [
    {
-    "symbol": "CRDO",
-    "name": "Credo Technology Group Holding Ltd",
+    "symbol": "ALAB",
+    "name": "Astera Labs, Inc.",
     "sector": "Technology",
     "industry": "Semiconductors",
-    "country": "Cayman Islands",
+    "country": "United States",
     "currency": "USD",
-    "price": 86.78,
-    "market_cap": 16409400320,
-    "summary": "Credo Technology Group Holding Ltd provides various high-speed connectivity solutions for optical and electrical Ethernet and PCIe applications in the United States, Taiwan, Mainland China, Hong Kong, and other international markets. The company offers ZeroFlap (ZF) active electrical cables and ZF optical transceivers, OmniConnect memory solutions, and a suite of retimers and DSPs for optical and ",
-    "score": 86,
+    "price": 179.5,
+    "market_cap": 31373383680,
+    "summary": "Astera Labs, Inc. designs, manufactures, and sells semiconductor-based connectivity solutions for cloud and AI infrastructure in Taiwan and the United States. It offers an intelligent connectivity platform, comprised of semiconductor-based, high-speed, mixed-signal connectivity products that integrate a matrix of microcontrollers and sensors, and COSMOS. The company provides COSMOS software suite,",
+    "score": 85,
     "label": "Hohes Bagger-Potenzial",
     "criteria": [
      {
       "name": "Wachstumstempo",
-      "value": "101 %",
+      "value": "154 %",
       "points": 20,
+      "max": 20,
+      "hint": "Umsatzwachstum – ein Vervielfacher wächst > 30 % pro Jahr"
+     },
+     {
+      "name": "Wachstums-Beständigkeit",
+      "value": "3/3 Jahre gestiegen · beschleunigt",
+      "points": 10,
+      "max": 10,
+      "hint": "Jedes Jahr mehr Umsatz, idealerweise schneller werdend"
+     },
+     {
+      "name": "Größe / Luft nach oben",
+      "value": "31.4 Mrd.",
+      "points": 4,
+      "max": 15,
+      "hint": "100-Bagger starten klein – ab 100 Mrd. wird 100x unrealistisch"
+     },
+     {
+      "name": "Skalierbarkeit (Bruttomarge)",
+      "value": "74 %",
+      "points": 10,
+      "max": 10,
+      "hint": "Jeder zusätzliche Umsatz bringt viel Gewinn"
+     },
+     {
+      "name": "Gründer/Insider-Anteil",
+      "value": "10.1 %",
+      "points": 6,
+      "max": 10,
+      "hint": "Mayer: Eigentümer-Manager mit eigenem Geld im Spiel"
+     },
+     {
+      "name": "Innovationskraft",
+      "value": "F&E 36 % · KI-Konnektivität",
+      "points": 10,
+      "max": 10,
+      "hint": "Forschungsquote und Zukunftsthema"
+     },
+     {
+      "name": "Weg zur Profitabilität",
+      "value": "profitabel (26 % Nettomarge)",
+      "points": 10,
+      "max": 10,
+      "hint": "Mit dem Wachstum sollten die Verluste schrumpfen"
+     },
+     {
+      "name": "Preis vs. Wachstum",
+      "value": "KUV 20.2 bei 154 % Wachstum",
+      "points": 10,
+      "max": 10,
+      "hint": "Nicht zu teuer einsteigen: KUV ÷ Wachstum in % klein"
+     },
+     {
+      "name": "Finanzielle Reichweite",
+      "value": "profitabel · Cash 1.4 Mrd. / Schulden 45.0 Mio.",
+      "points": 5,
+      "max": 5,
+      "hint": "Genug Geld, um bis zur Profitabilität durchzuhalten"
+     }
+    ],
+    "reasons": [
+     "Wächst den Umsatz um 154 % pro Jahr",
+     "Wachstum beschleunigt sich (154 % zuletzt vs. 120 % im Schnitt)",
+     "Skalierbares Geschäftsmodell (Bruttomarge 74 %)",
+     "Insider halten 10 % – Management zieht mit den Aktionären an einem Strang",
+     "Zukunftsthema: KI-Konnektivität",
+     "Günstig im Verhältnis zum Wachstum (KUV 20.2)"
+    ],
+    "risks": [
+     "Mehr als 50 % unter dem 52-Wochen-Hoch – hohe Schwankungen",
+     "Sehr volatil (Beta 3.9)",
+     "Spekulativ: Totalverlust möglich – nur kleine Positionen"
+    ],
+    "fair_value": 194.3621,
+    "fair_low": 15.4152,
+    "fair_high": 643.8035,
+    "valuation_method": "Wachstumsmodell: Umsatz 5 Jahre (Start max. 100 %), Wachstumschance hoch → Wachstum flacht langsam ab; reife Gewinnmarge, Exit-KGV 25 (optimistisch 40; pessimistisch 12 bei stockendem Wachstum und halber Marge), 12 % Mindestrendite",
+    "potential": 0.0828,
+    "potential_low": -0.9141,
+    "potential_high": 2.5866,
+    "risk": {
+     "level": 4,
+     "name": "Sehr hoch",
+     "points": 6,
+     "factors": [
+      "sehr volatil (Beta 3.9)",
+      "über 50 % unter dem Jahreshoch",
+      "sehr hohe Bewertung",
+      "Wert schwer zu schätzen (große Spanne)"
+     ]
+    },
+    "theme": "KI-Konnektivität",
+    "upside": 0.878,
+    "growth_chance": "Hoch",
+    "growth_points": "55/55",
+    "bagger": {
+     "low": 0.155,
+     "base": 2.4468,
+     "high": 10.3017
+    },
+    "metrics": {
+     "Umsatzwachstum": "154 %",
+     "Bruttomarge": "74 %",
+     "KUV": "20.2",
+     "Marktkap.": "31.4 Mrd.",
+     "Insider": "10.1 %",
+     "Kursziel Analysten": "337.10"
+    },
+    "new_today": true
+   },
+   {
+    "symbol": "SERV",
+    "name": "Serve Robotics Inc.",
+    "sector": "Industrials",
+    "industry": "Integrated Freight & Logistics",
+    "country": "United States",
+    "currency": "USD",
+    "price": 1.97,
+    "market_cap": 173132960,
+    "summary": "Serve Robotics Inc. designs, develops, and operates low-emission robots that serve people in public and commercial spaces for food delivery activity in the United States. It builds self-driving delivery robots. Serve Robotics Inc. was founded in 2017 and is based in San Carlos, California.",
+    "score": 79,
+    "label": "Hohes Bagger-Potenzial",
+    "criteria": [
+     {
+      "name": "Wachstumstempo",
+      "value": "313 %",
+      "points": 20,
+      "max": 20,
+      "hint": "Umsatzwachstum – ein Vervielfacher wächst > 30 % pro Jahr"
+     },
+     {
+      "name": "Wachstums-Beständigkeit",
+      "value": "3/3 Jahre gestiegen · beschleunigt",
+      "points": 10,
+      "max": 10,
+      "hint": "Jedes Jahr mehr Umsatz, idealerweise schneller werdend"
+     },
+     {
+      "name": "Größe / Luft nach oben",
+      "value": "173.1 Mio.",
+      "points": 15,
+      "max": 15,
+      "hint": "100-Bagger starten klein – ab 100 Mrd. wird 100x unrealistisch"
+     },
+     {
+      "name": "Skalierbarkeit (Bruttomarge)",
+      "value": "0 %",
+      "points": 0,
+      "max": 10,
+      "hint": "Jeder zusätzliche Umsatz bringt viel Gewinn"
+     },
+     {
+      "name": "Gründer/Insider-Anteil",
+      "value": "5.9 %",
+      "points": 6,
+      "max": 10,
+      "hint": "Mayer: Eigentümer-Manager mit eigenem Geld im Spiel"
+     },
+     {
+      "name": "Innovationskraft",
+      "value": "F&E 1708 % · Liefer-Roboter",
+      "points": 10,
+      "max": 10,
+      "hint": "Forschungsquote und Zukunftsthema"
+     },
+     {
+      "name": "Weg zur Profitabilität",
+      "value": "Marge -20075 % → -3835 %",
+      "points": 8,
+      "max": 10,
+      "hint": "Mit dem Wachstum sollten die Verluste schrumpfen"
+     },
+     {
+      "name": "Preis vs. Wachstum",
+      "value": "KUV 17.4 bei 313 % Wachstum",
+      "points": 10,
+      "max": 10,
+      "hint": "Nicht zu teuer einsteigen: KUV ÷ Wachstum in % klein"
+     },
+     {
+      "name": "Finanzielle Reichweite",
+      "value": "Geld reicht ~0.9 Jahre",
+      "points": 0,
+      "max": 5,
+      "hint": "Genug Geld, um bis zur Profitabilität durchzuhalten"
+     }
+    ],
+    "reasons": [
+     "Wächst den Umsatz um 313 % pro Jahr",
+     "Wachstum beschleunigt sich (313 % zuletzt vs. 191 % im Schnitt)",
+     "Noch klein (Börsenwert 173.1 Mio.) – viel Raum für Vervielfachung",
+     "Zukunftsthema: Liefer-Roboter",
+     "Verluste schrumpfen schnell (Nettomarge -20075 % → -3835 %)",
+     "Günstig im Verhältnis zum Wachstum (KUV 17.4)"
+    ],
+    "risks": [
+     "Niedrige Bruttomarge (0 %) – Wachstum ist teuer erkauft",
+     "Geld reicht nicht lange – Kapitalerhöhung (Verwässerung) wahrscheinlich",
+     "Mehr als 50 % unter dem 52-Wochen-Hoch – hohe Schwankungen",
+     "Sehr volatil (Beta 3.0)",
+     "Spekulativ: Totalverlust möglich – nur kleine Positionen"
+    ],
+    "fair_value": null,
+    "fair_low": null,
+    "fair_high": null,
+    "potential": null,
+    "potential_low": null,
+    "potential_high": null,
+    "valuation_method": "Nicht berechenbar: erst 9.9 Mio. Umsatz – der Wert hängt allein an künftigen Durchbrüchen (Produkt, Zulassung, Aufträge). Reine Wette auf die Innovation.",
+    "risk": {
+     "level": 4,
+     "name": "Sehr hoch",
+     "points": 9,
+     "factors": [
+      "sehr volatil (Beta 3.0)",
+      "über 50 % unter dem Jahreshoch",
+      "geringe Gewinnmarge",
+      "kaum Umsatz – Geschäftsmodell noch unbewiesen",
+      "kleines Unternehmen"
+     ]
+    },
+    "theme": "Liefer-Roboter",
+    "upside": 3.154,
+    "growth_chance": "Hoch",
+    "growth_points": "48/55",
+    "bagger": null,
+    "metrics": {
+     "Umsatzwachstum": "313 %",
+     "Bruttomarge": "0 %",
+     "KUV": "17.4",
+     "Marktkap.": "173.1 Mio.",
+     "Insider": "5.9 %",
+     "Kursziel Analysten": "8.18"
+    },
+    "new_today": true
+   },
+   {
+    "symbol": "JOBY",
+    "name": "Joby Aviation, Inc.",
+    "sector": "Industrials",
+    "industry": "Airports & Air Services",
+    "country": "United States",
+    "currency": "USD",
+    "price": 3.51,
+    "market_cap": 3568414208,
+    "summary": "Joby Aviation, Inc., an air mobility company, engages in research, develop, test, manufacture, and sale of electric vertical takeoff and landing aircraft in the United States, Japan, Europe, and internationally. The company offers facilitation of passenger transportation via helicopter or fixed wing aircraft. It is also involved in the provision of government flight services, customer demonstratio",
+    "score": 75,
+    "label": "Hohes Bagger-Potenzial",
+    "criteria": [
+     {
+      "name": "Wachstumstempo",
+      "value": "144 %",
+      "points": 20,
+      "max": 20,
+      "hint": "Umsatzwachstum – ein Vervielfacher wächst > 30 % pro Jahr"
+     },
+     {
+      "name": "Wachstums-Beständigkeit",
+      "value": "2/3 Jahre gestiegen",
+      "points": 4,
+      "max": 10,
+      "hint": "Jedes Jahr mehr Umsatz, idealerweise schneller werdend"
+     },
+     {
+      "name": "Größe / Luft nach oben",
+      "value": "3.6 Mrd.",
+      "points": 12,
+      "max": 15,
+      "hint": "100-Bagger starten klein – ab 100 Mrd. wird 100x unrealistisch"
+     },
+     {
+      "name": "Skalierbarkeit (Bruttomarge)",
+      "value": "29 %",
+      "points": 1,
+      "max": 10,
+      "hint": "Jeder zusätzliche Umsatz bringt viel Gewinn"
+     },
+     {
+      "name": "Gründer/Insider-Anteil",
+      "value": "31.5 %",
+      "points": 10,
+      "max": 10,
+      "hint": "Mayer: Eigentümer-Manager mit eigenem Geld im Spiel"
+     },
+     {
+      "name": "Innovationskraft",
+      "value": "F&E 1088 % · Flugtaxis",
+      "points": 10,
+      "max": 10,
+      "hint": "Forschungsquote und Zukunftsthema"
+     },
+     {
+      "name": "Weg zur Profitabilität",
+      "value": "Marge -43102 % → -1368 %",
+      "points": 8,
+      "max": 10,
+      "hint": "Mit dem Wachstum sollten die Verluste schrumpfen"
+     },
+     {
+      "name": "Preis vs. Wachstum",
+      "value": "KUV 24.0 bei 144 % Wachstum",
+      "points": 7,
+      "max": 10,
+      "hint": "Nicht zu teuer einsteigen: KUV ÷ Wachstum in % klein"
+     },
+     {
+      "name": "Finanzielle Reichweite",
+      "value": "Geld reicht ~1.7 Jahre",
+      "points": 3,
+      "max": 5,
+      "hint": "Genug Geld, um bis zur Profitabilität durchzuhalten"
+     }
+    ],
+    "reasons": [
+     "Wächst den Umsatz um 144 % pro Jahr",
+     "Noch klein (Börsenwert 3.6 Mrd.) – viel Raum für Vervielfachung",
+     "Insider halten 32 % – Management zieht mit den Aktionären an einem Strang",
+     "Zukunftsthema: Flugtaxis",
+     "Verluste schrumpfen schnell (Nettomarge -43102 % → -1368 %)"
+    ],
+    "risks": [
+     "Mehr als 50 % unter dem 52-Wochen-Hoch – hohe Schwankungen",
+     "Sehr volatil (Beta 2.9)",
+     "Spekulativ: Totalverlust möglich – nur kleine Positionen"
+    ],
+    "fair_value": 2.0475,
+    "fair_low": 0.8455,
+    "fair_high": 5.0665,
+    "valuation_method": "Wachstumsmodell: Umsatz 5 Jahre (Start max. 100 %), Wachstumschance hoch → Wachstum flacht langsam ab; reife Gewinnmarge, Exit-KGV 25 (optimistisch 40; pessimistisch 12 bei stockendem Wachstum und halber Marge), 12 % Mindestrendite – bei noch kleinem Umsatz sehr unsicher",
+    "potential": -0.4167,
+    "potential_low": -0.7591,
+    "potential_high": 0.4435,
+    "risk": {
+     "level": 4,
+     "name": "Sehr hoch",
+     "points": 8,
+     "factors": [
+      "sehr volatil (Beta 2.9)",
+      "über 50 % unter dem Jahreshoch",
+      "geringe Gewinnmarge",
+      "sehr hohe Bewertung",
+      "mittelgroßes Unternehmen",
+      "Wert schwer zu schätzen (große Spanne)"
+     ]
+    },
+    "theme": "Flugtaxis",
+    "upside": 1.5192,
+    "growth_chance": "Hoch",
+    "growth_points": "45/55",
+    "bagger": {
+     "low": 0.4077,
+     "base": 1.195,
+     "high": 3.8932
+    },
+    "metrics": {
+     "Umsatzwachstum": "144 %",
+     "Bruttomarge": "29 %",
+     "KUV": "24.0",
+     "Marktkap.": "3.6 Mrd.",
+     "Insider": "31.5 %",
+     "Kursziel Analysten": "8.84"
+    },
+    "new_today": true
+   },
+   {
+    "symbol": "SOFI",
+    "name": "SoFi Technologies, Inc.",
+    "sector": "Financial Services",
+    "industry": "Credit Services",
+    "country": "United States",
+    "currency": "USD",
+    "price": 12.65,
+    "market_cap": 16417680384,
+    "summary": "SoFi Technologies, Inc. provides various financial services in the United States, Latin America, Canada, and Hong Kong. The company operates through three segments: Lending, Technology Platform, and Financial Services. It offers lending and financial services and products that allows its members to borrow, save, spend, invest, and protect money; and personal loans, student loans, home loans, and r",
+    "score": 72,
+    "label": "Hohes Bagger-Potenzial",
+    "criteria": [
+     {
+      "name": "Wachstumstempo",
+      "value": "44 %",
+      "points": 15,
       "max": 20,
       "hint": "Umsatzwachstum – ein Vervielfacher wächst > 30 % pro Jahr"
      },
@@ -39,217 +420,92 @@
      },
      {
       "name": "Skalierbarkeit (Bruttomarge)",
-      "value": "66 %",
-      "points": 7,
-      "max": 10,
-      "hint": "Jeder zusätzliche Umsatz bringt viel Gewinn"
-     },
-     {
-      "name": "Gründer/Insider-Anteil",
-      "value": "9.1 %",
-      "points": 6,
-      "max": 10,
-      "hint": "Mayer: Eigentümer-Manager mit eigenem Geld im Spiel"
-     },
-     {
-      "name": "Innovationskraft",
-      "value": "F&E 21 % · KI-Konnektivität",
-      "points": 10,
-      "max": 10,
-      "hint": "Forschungsquote und Zukunftsthema"
-     },
-     {
-      "name": "Weg zur Profitabilität",
-      "value": "profitabel (35 % Nettomarge)",
-      "points": 10,
-      "max": 10,
-      "hint": "Mit dem Wachstum sollten die Verluste schrumpfen"
-     },
-     {
-      "name": "Preis vs. Wachstum",
-      "value": "KUV 8.8 bei 101 % Wachstum",
-      "points": 10,
-      "max": 10,
-      "hint": "Nicht zu teuer einsteigen: KUV ÷ Wachstum in % klein"
-     },
-     {
-      "name": "Finanzielle Reichweite",
-      "value": "profitabel · Cash 872.6 Mio. / Schulden 25.0 Mio.",
-      "points": 5,
-      "max": 5,
-      "hint": "Genug Geld, um bis zur Profitabilität durchzuhalten"
-     }
-    ],
-    "reasons": [
-     "Wächst den Umsatz um 101 % pro Jahr",
-     "Wachstum beschleunigt sich (101 % zuletzt vs. 94 % im Schnitt)",
-     "Skalierbares Geschäftsmodell (Bruttomarge 66 %)",
-     "Zukunftsthema: KI-Konnektivität",
-     "Günstig im Verhältnis zum Wachstum (KUV 8.8)"
-    ],
-    "risks": [
-     "Mehr als 50 % unter dem 52-Wochen-Hoch – hohe Schwankungen",
-     "Sehr volatil (Beta 3.3)",
-     "Spekulativ: Totalverlust möglich – nur kleine Positionen"
-    ],
-    "fair_value": 197.1608,
-    "fair_low": 13.984,
-    "fair_high": 657.2261,
-    "valuation_method": "Wachstumsmodell: Umsatz 5 Jahre (Start max. 100 %), Wachstumschance hoch → Wachstum flacht langsam ab; reife Gewinnmarge, Exit-KGV 25 (optimistisch 40; pessimistisch 12 bei stockendem Wachstum und halber Marge), 12 % Mindestrendite",
-    "potential": 1.272,
-    "potential_low": -0.8389,
-    "potential_high": 6.5735,
-    "risk": {
-     "level": 3,
-     "name": "Hoch",
-     "points": 5,
-     "factors": [
-      "sehr volatil (Beta 3.3)",
-      "über 50 % unter dem Jahreshoch",
-      "Wert schwer zu schätzen (große Spanne)"
-     ]
-    },
-    "theme": "KI-Konnektivität",
-    "upside": 1.3806,
-    "growth_chance": "Hoch",
-    "growth_points": "55/55",
-    "bagger": {
-     "low": 0.2935,
-     "base": 5.146,
-     "high": 21.7775
-    },
-    "metrics": {
-     "Umsatzwachstum": "101 %",
-     "Bruttomarge": "66 %",
-     "KUV": "8.8",
-     "Marktkap.": "16.4 Mrd.",
-     "Insider": "9.1 %",
-     "Kursziel Analysten": "206.59"
-    },
-    "new_today": false
-   },
-   {
-    "symbol": "RDDT",
-    "name": "Reddit, Inc.",
-    "sector": "Communication Services",
-    "industry": "Internet Content & Information",
-    "country": "United States",
-    "currency": "USD",
-    "price": 93.52,
-    "market_cap": 18058125312,
-    "summary": "Reddit, Inc. operates a digital community in the United States and internationally. The company's platform enables user to engage in conversations, explore passions, research new hobbies, exchange goods and services, create new communities and experiences, share laughs, and find belonging. It also organizes communities based on specific interests that enable users to engage in conversations by sha",
-    "score": 83,
-    "label": "Hohes Bagger-Potenzial",
-    "criteria": [
-     {
-      "name": "Wachstumstempo",
-      "value": "53 %",
-      "points": 20,
-      "max": 20,
-      "hint": "Umsatzwachstum – ein Vervielfacher wächst > 30 % pro Jahr"
-     },
-     {
-      "name": "Wachstums-Beständigkeit",
-      "value": "3/3 Jahre gestiegen · beschleunigt",
-      "points": 10,
-      "max": 10,
-      "hint": "Jedes Jahr mehr Umsatz, idealerweise schneller werdend"
-     },
-     {
-      "name": "Größe / Luft nach oben",
-      "value": "18.1 Mrd.",
-      "points": 8,
-      "max": 15,
-      "hint": "100-Bagger starten klein – ab 100 Mrd. wird 100x unrealistisch"
-     },
-     {
-      "name": "Skalierbarkeit (Bruttomarge)",
-      "value": "92 %",
+      "value": "84 %",
       "points": 10,
       "max": 10,
       "hint": "Jeder zusätzliche Umsatz bringt viel Gewinn"
      },
      {
       "name": "Gründer/Insider-Anteil",
-      "value": "0.7 %",
-      "points": 0,
+      "value": "1.4 %",
+      "points": 2,
       "max": 10,
       "hint": "Mayer: Eigentümer-Manager mit eigenem Geld im Spiel"
      },
      {
       "name": "Innovationskraft",
-      "value": "F&E 38 % · Social Media & KI-Daten",
-      "points": 10,
+      "value": "F&E – · Digitalbank",
+      "points": 4,
       "max": 10,
       "hint": "Forschungsquote und Zukunftsthema"
      },
      {
       "name": "Weg zur Profitabilität",
-      "value": "profitabel (26 % Nettomarge)",
+      "value": "profitabel (13 % Nettomarge)",
       "points": 10,
       "max": 10,
       "hint": "Mit dem Wachstum sollten die Verluste schrumpfen"
      },
      {
       "name": "Preis vs. Wachstum",
-      "value": "KUV 5.8 bei 53 % Wachstum",
+      "value": "KUV 3.5 bei 44 % Wachstum",
       "points": 10,
       "max": 10,
       "hint": "Nicht zu teuer einsteigen: KUV ÷ Wachstum in % klein"
      },
      {
       "name": "Finanzielle Reichweite",
-      "value": "profitabel · Cash 3.0 Mrd. / Schulden 31.4 Mio.",
-      "points": 5,
+      "value": "profitabel · Cash 2.8 Mrd. / Schulden 4.0 Mrd.",
+      "points": 3,
       "max": 5,
       "hint": "Genug Geld, um bis zur Profitabilität durchzuhalten"
      }
     ],
     "reasons": [
-     "Wächst den Umsatz um 53 % pro Jahr",
-     "Wachstum beschleunigt sich (53 % zuletzt vs. 47 % im Schnitt)",
-     "Skalierbares Geschäftsmodell (Bruttomarge 92 %)",
-     "Zukunftsthema: Social Media & KI-Daten",
-     "Günstig im Verhältnis zum Wachstum (KUV 5.8)"
+     "Wächst den Umsatz um 44 % pro Jahr",
+     "Wachstum beschleunigt sich (44 % zuletzt vs. 32 % im Schnitt)",
+     "Skalierbares Geschäftsmodell (Bruttomarge 84 %)",
+     "Zukunftsthema: Digitalbank",
+     "Günstig im Verhältnis zum Wachstum (KUV 3.5)"
     ],
     "risks": [
      "Mehr als 50 % unter dem 52-Wochen-Hoch – hohe Schwankungen",
-     "Sehr volatil (Beta 2.2)",
+     "Sehr volatil (Beta 2.3)",
      "Spekulativ: Totalverlust möglich – nur kleine Positionen"
     ],
-    "fair_value": 207.4324,
-    "fair_low": 28.6897,
-    "fair_high": 707.9515,
-    "valuation_method": "Wachstumsmodell: Umsatz 5 Jahre (Start max. 100 %), Wachstumschance hoch → Wachstum flacht langsam ab; reife Gewinnmarge, Exit-KGV 25 (optimistisch 40; pessimistisch 12 bei stockendem Wachstum und halber Marge), 12 % Mindestrendite",
-    "potential": 1.2181,
+    "fair_value": 31.8107,
+    "fair_low": 3.881,
+    "fair_high": 100.1197,
+    "valuation_method": "Wachstumsmodell: Umsatz 5 Jahre (Start max. 100 %), Wachstumschance mittel → Wachstum flacht mittel ab; reife Gewinnmarge, Exit-KGV 25 (optimistisch 40; pessimistisch 12 bei stockendem Wachstum und halber Marge), 12 % Mindestrendite",
+    "potential": 1.5147,
     "potential_low": -0.6932,
-    "potential_high": 6.5701,
+    "potential_high": 6.9146,
     "risk": {
      "level": 3,
      "name": "Hoch",
      "points": 5,
      "factors": [
-      "sehr volatil (Beta 2.2)",
+      "sehr volatil (Beta 2.3)",
       "über 50 % unter dem Jahreshoch",
       "Wert schwer zu schätzen (große Spanne)"
      ]
     },
-    "theme": "Social Media & KI-Daten",
-    "upside": 0.534,
-    "growth_chance": "Hoch",
-    "growth_points": "55/55",
+    "theme": "Digitalbank",
+    "upside": 0.6252,
+    "growth_chance": "Mittel",
+    "growth_points": "42/55",
     "bagger": {
-     "low": 0.5523,
-     "base": 4.4678,
-     "high": 18.8823
+     "low": 0.5745,
+     "base": 4.7478,
+     "high": 17.2288
     },
     "metrics": {
-     "Umsatzwachstum": "53 %",
-     "Bruttomarge": "92 %",
-     "KUV": "5.8",
-     "Marktkap.": "18.1 Mrd.",
-     "Insider": "0.7 %",
-     "Kursziel Analysten": "143.46"
+     "Umsatzwachstum": "44 %",
+     "Bruttomarge": "84 %",
+     "KUV": "3.5",
+     "Marktkap.": "16.4 Mrd.",
+     "Insider": "1.4 %",
+     "Kursziel Analysten": "20.56"
     },
     "new_today": true
    },
@@ -376,7 +632,7 @@
      "Insider": "26.8 %",
      "Kursziel Analysten": "128.41"
     },
-    "new_today": true
+    "new_today": false
    },
    {
     "symbol": "PATH",
@@ -498,260 +754,7 @@
      "Insider": "10.0 %",
      "Kursziel Analysten": "12.62"
     },
-    "new_today": true
-   },
-   {
-    "symbol": "HIMS",
-    "name": "Hims & Hers Health, Inc.",
-    "sector": "Healthcare",
-    "industry": "Drug Manufacturers - Specialty & Generic",
-    "country": "United States",
-    "currency": "USD",
-    "price": 13.32,
-    "market_cap": 3122373376,
-    "summary": "Hims & Hers Health, Inc. operates as a consumer-first health and wellness platform that connects consumers to licensed healthcare professionals in the United States, the United Kingdom, Canada, Germany, the Republic of Ireland, France, Spain, Australia, and internationally. The company offers a range of curated prescription and non-prescription health and wellness products and services available t",
-    "score": 71,
-    "label": "Hohes Bagger-Potenzial",
-    "criteria": [
-     {
-      "name": "Wachstumstempo",
-      "value": "49 %",
-      "points": 15,
-      "max": 20,
-      "hint": "Umsatzwachstum – ein Vervielfacher wächst > 30 % pro Jahr"
-     },
-     {
-      "name": "Wachstums-Beständigkeit",
-      "value": "3/3 Jahre gestiegen",
-      "points": 7,
-      "max": 10,
-      "hint": "Jedes Jahr mehr Umsatz, idealerweise schneller werdend"
-     },
-     {
-      "name": "Größe / Luft nach oben",
-      "value": "3.1 Mrd.",
-      "points": 12,
-      "max": 15,
-      "hint": "100-Bagger starten klein – ab 100 Mrd. wird 100x unrealistisch"
-     },
-     {
-      "name": "Skalierbarkeit (Bruttomarge)",
-      "value": "65 %",
-      "points": 7,
-      "max": 10,
-      "hint": "Jeder zusätzliche Umsatz bringt viel Gewinn"
-     },
-     {
-      "name": "Gründer/Insider-Anteil",
-      "value": "5.0 %",
-      "points": 6,
-      "max": 10,
-      "hint": "Mayer: Eigentümer-Manager mit eigenem Geld im Spiel"
-     },
-     {
-      "name": "Innovationskraft",
-      "value": "F&E 6 % · Digitale Gesundheit",
-      "points": 6,
-      "max": 10,
-      "hint": "Forschungsquote und Zukunftsthema"
-     },
-     {
-      "name": "Weg zur Profitabilität",
-      "value": "Marge -12 % → 5 %",
-      "points": 8,
-      "max": 10,
-      "hint": "Mit dem Wachstum sollten die Verluste schrumpfen"
-     },
-     {
-      "name": "Preis vs. Wachstum",
-      "value": "KUV 1.1 bei 49 % Wachstum",
-      "points": 10,
-      "max": 10,
-      "hint": "Nicht zu teuer einsteigen: KUV ÷ Wachstum in % klein"
-     },
-     {
-      "name": "Finanzielle Reichweite",
-      "value": "mehr Schulden als Cash",
-      "points": 0,
-      "max": 5,
-      "hint": "Genug Geld, um bis zur Profitabilität durchzuhalten"
-     }
-    ],
-    "reasons": [
-     "Wächst den Umsatz um 49 % pro Jahr",
-     "Noch klein (Börsenwert 3.1 Mrd.) – viel Raum für Vervielfachung",
-     "Skalierbares Geschäftsmodell (Bruttomarge 65 %)",
-     "Zukunftsthema: Digitale Gesundheit",
-     "Verluste schrumpfen schnell (Nettomarge -12 % → 5 %)",
-     "Günstig im Verhältnis zum Wachstum (KUV 1.1)"
-    ],
-    "risks": [
-     "Geld reicht nicht lange – Kapitalerhöhung (Verwässerung) wahrscheinlich",
-     "Mehr als 50 % unter dem 52-Wochen-Hoch – hohe Schwankungen",
-     "Sehr volatil (Beta 2.6)",
-     "Spekulativ: Totalverlust möglich – nur kleine Positionen"
-    ],
-    "fair_value": 93.0882,
-    "fair_low": 6.9877,
-    "fair_high": 335.5592,
-    "valuation_method": "Wachstumsmodell: Umsatz 5 Jahre (Start max. 100 %), Wachstumschance mittel → Wachstum flacht mittel ab; reife Gewinnmarge, Exit-KGV 25 (optimistisch 40; pessimistisch 12 bei stockendem Wachstum und halber Marge), 12 % Mindestrendite",
-    "potential": 5.9886,
-    "potential_low": -0.4754,
-    "potential_high": 24.1921,
-    "risk": {
-     "level": 4,
-     "name": "Sehr hoch",
-     "points": 10,
-     "factors": [
-      "sehr volatil (Beta 2.6)",
-      "über 50 % unter dem Jahreshoch",
-      "macht Verluste",
-      "hohe Verschuldung",
-      "mehr Schulden als Cash bei Verlusten",
-      "mittelgroßes Unternehmen",
-      "Wert schwer zu schätzen (große Spanne)"
-     ]
-    },
-    "theme": "Digitale Gesundheit",
-    "upside": 0.9404,
-    "growth_chance": "Mittel",
-    "growth_points": "36/55",
-    "bagger": {
-     "low": 0.9451,
-     "base": 12.8501,
-     "high": 54.6743
-    },
-    "metrics": {
-     "Umsatzwachstum": "49 %",
-     "Bruttomarge": "65 %",
-     "KUV": "1.1",
-     "Marktkap.": "3.1 Mrd.",
-     "Insider": "5.0 %",
-     "Kursziel Analysten": "25.85"
-    },
-    "new_today": true
-   },
-   {
-    "symbol": "IOT",
-    "name": "Samsara Inc.",
-    "sector": "Technology",
-    "industry": "Software - Infrastructure",
-    "country": "United States",
-    "currency": "USD",
-    "price": 40.83,
-    "market_cap": 23987617792,
-    "summary": "Samsara Inc. provides solutions to connect physical operations data to its connected operations platform in the United States and internationally. The company's Connected Operations Platform includes Data Platform, which ingests, aggregates, and enriches data from its IoT devices and a growing ecosystem of connected assets and third-party systems, and which has embedded capabilities for AI, workfl",
-    "score": 69,
-    "label": "Spannend",
-    "criteria": [
-     {
-      "name": "Wachstumstempo",
-      "value": "30 %",
-      "points": 15,
-      "max": 20,
-      "hint": "Umsatzwachstum – ein Vervielfacher wächst > 30 % pro Jahr"
-     },
-     {
-      "name": "Wachstums-Beständigkeit",
-      "value": "3/3 Jahre gestiegen",
-      "points": 7,
-      "max": 10,
-      "hint": "Jedes Jahr mehr Umsatz, idealerweise schneller werdend"
-     },
-     {
-      "name": "Größe / Luft nach oben",
-      "value": "24.0 Mrd.",
-      "points": 8,
-      "max": 15,
-      "hint": "100-Bagger starten klein – ab 100 Mrd. wird 100x unrealistisch"
-     },
-     {
-      "name": "Skalierbarkeit (Bruttomarge)",
-      "value": "77 %",
-      "points": 10,
-      "max": 10,
-      "hint": "Jeder zusätzliche Umsatz bringt viel Gewinn"
-     },
-     {
-      "name": "Gründer/Insider-Anteil",
-      "value": "3.8 %",
-      "points": 2,
-      "max": 10,
-      "hint": "Mayer: Eigentümer-Manager mit eigenem Geld im Spiel"
-     },
-     {
-      "name": "Innovationskraft",
-      "value": "F&E 22 % · Industrie-IoT",
-      "points": 10,
-      "max": 10,
-      "hint": "Forschungsquote und Zukunftsthema"
-     },
-     {
-      "name": "Weg zur Profitabilität",
-      "value": "Marge -39 % → -1 %",
-      "points": 8,
-      "max": 10,
-      "hint": "Mit dem Wachstum sollten die Verluste schrumpfen"
-     },
-     {
-      "name": "Preis vs. Wachstum",
-      "value": "KUV 12.2 bei 30 % Wachstum",
-      "points": 4,
-      "max": 10,
-      "hint": "Nicht zu teuer einsteigen: KUV ÷ Wachstum in % klein"
-     },
-     {
-      "name": "Finanzielle Reichweite",
-      "value": "profitabel · Cash 765.3 Mio. / Schulden 65.7 Mio.",
-      "points": 5,
-      "max": 5,
-      "hint": "Genug Geld, um bis zur Profitabilität durchzuhalten"
-     }
-    ],
-    "reasons": [
-     "Wächst den Umsatz um 30 % pro Jahr",
-     "Skalierbares Geschäftsmodell (Bruttomarge 77 %)",
-     "Zukunftsthema: Industrie-IoT",
-     "Verluste schrumpfen schnell (Nettomarge -39 % → -1 %)"
-    ],
-    "risks": [
-     "Spekulativ: Totalverlust möglich – nur kleine Positionen"
-    ],
-    "fair_value": 28.9081,
-    "fair_low": 4.7009,
-    "fair_high": 87.1868,
-    "valuation_method": "Wachstumsmodell: Umsatz 5 Jahre (Start max. 100 %), Wachstumschance hoch → Wachstum flacht langsam ab; reife Gewinnmarge, Exit-KGV 25 (optimistisch 40; pessimistisch 12 bei stockendem Wachstum und halber Marge), 12 % Mindestrendite",
-    "potential": -0.292,
-    "potential_low": -0.8849,
-    "potential_high": 1.1354,
-    "risk": {
-     "level": 2,
-     "name": "Mittel",
-     "points": 3,
-     "factors": [
-      "schwankungsfreudig (Beta 1.3)",
-      "sehr hohe Bewertung",
-      "Wert schwer zu schätzen (große Spanne)"
-     ]
-    },
-    "theme": "Industrie-IoT",
-    "upside": 0.2803,
-    "growth_chance": "Hoch",
-    "growth_points": "45/55",
-    "bagger": {
-     "low": 0.2104,
-     "base": 1.3531,
-     "high": 4.7916
-    },
-    "metrics": {
-     "Umsatzwachstum": "30 %",
-     "Bruttomarge": "77 %",
-     "KUV": "12.2",
-     "Marktkap.": "24.0 Mrd.",
-     "Insider": "3.8 %",
-     "Kursziel Analysten": "52.27"
-    },
-    "new_today": true
+    "new_today": false
    }
   ],
   "ranking": [
@@ -1878,7 +1881,7 @@
      },
      {
       "name": "KGV",
-      "value": "13.2",
+      "value": "13.5",
       "points": 10,
       "max": 10,
       "hint": "Ideal ≤ 15, höchstens 25"
@@ -1898,7 +1901,7 @@
      "Umsatz in jedem der letzten 3 Jahre gestiegen (100.0 % p. a.)",
      "Gewinn in jedem der letzten 3 Jahre gestiegen (180.6 % p. a.)",
      "In allen 4 Jahren positiver Free Cashflow",
-     "Günstiges KGV von 13.2",
+     "Günstiges KGV von 13.5",
      "Sicherheitsmarge von 50 %: Kurs liegt klar unter dem inneren Wert",
      "Owner-Earnings-Rendite von 5.9 % – wie eine Anleihe mit wachsendem Kupon"
     ],
@@ -1963,14 +1966,14 @@
     ],
     "rules_met": "9/9",
     "metrics": {
-     "KGV": "13.2",
+     "KGV": "13.5",
      "ROE Ø": "66 %",
      "ROA Ø": "45 %",
      "Bruttomarge": "69 %",
      "Nettomarge": "45 %",
      "Owner Earn. Rendite": "5.9 %"
     },
-    "new_today": true
+    "new_today": false
    },
    {
     "symbol": "ZTS",
@@ -2138,7 +2141,7 @@
      "Nettomarge": "28 %",
      "Owner Earn. Rendite": "8.1 %"
     },
-    "new_today": true
+    "new_today": false
    },
    {
     "symbol": "MSFT",
@@ -2298,7 +2301,7 @@
      "Nettomarge": "36 %",
      "Owner Earn. Rendite": "4.2 %"
     },
-    "new_today": true
+    "new_today": false
    },
    {
     "symbol": "META",
@@ -2457,7 +2460,7 @@
      "Nettomarge": "30 %",
      "Owner Earn. Rendite": "4.6 %"
     },
-    "new_today": true
+    "new_today": false
    }
   ],
   "ranking": [
@@ -2573,8 +2576,8 @@
     "price": 324.26,
     "currency": "USD",
     "label": "Starker Buffett-Kandidat",
-    "fair_value": 534.3452,
-    "potential": 0.6479,
+    "fair_value": 534.4906,
+    "potential": 0.6483,
     "risk": "Niedrig",
     "risk_level": 1,
     "ms_fair_value": null,
@@ -2588,8 +2591,8 @@
     "price": 40.57,
     "currency": "USD",
     "label": "Starker Buffett-Kandidat",
-    "fair_value": 105.5789,
-    "potential": 1.6024,
+    "fair_value": 105.7334,
+    "potential": 1.6062,
     "risk": "Mittel",
     "risk_level": 2,
     "ms_fair_value": null,
@@ -2599,7 +2602,7 @@
    {
     "symbol": "ORCL",
     "name": "Oracle Corporation",
-    "score": 85,
+    "score": 82,
     "price": 96.76,
     "currency": "USD",
     "label": "Starker Buffett-Kandidat",
@@ -2614,12 +2617,12 @@
    {
     "symbol": "MCO",
     "name": "Moody's Corporation",
-    "score": 82,
+    "score": 81,
     "price": 476.13,
     "currency": "USD",
-    "label": "Starker Buffett-Kandidat",
-    "fair_value": 575.8721,
-    "potential": 0.2095,
+    "label": "Top-Firma, aber zu teuer",
+    "fair_value": 633.8446,
+    "potential": 0.3312,
     "risk": "Niedrig",
     "risk_level": 1,
     "ms_fair_value": null,
@@ -2640,6 +2643,21 @@
     "ms_fair_value": null,
     "ms_stars": null,
     "rules_met": "8/9"
+   },
+   {
+    "symbol": "ROL",
+    "name": "Rollins, Inc.",
+    "score": 79,
+    "price": 36.46,
+    "currency": "USD",
+    "label": "Top-Firma, aber zu teuer",
+    "fair_value": 44.1029,
+    "potential": 0.2096,
+    "risk": "Niedrig",
+    "risk_level": 1,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": "7/9"
    },
    {
     "symbol": "AXP",
@@ -2678,8 +2696,8 @@
     "price": 1247.01,
     "currency": "USD",
     "label": "Top-Firma, aber zu teuer",
-    "fair_value": 1267.2355,
-    "potential": 0.0162,
+    "fair_value": 1269.0114,
+    "potential": 0.0176,
     "risk": "Mittel",
     "risk_level": 2,
     "ms_fair_value": null,
@@ -2738,8 +2756,8 @@
     "price": 42.23,
     "currency": "USD",
     "label": "Starker Buffett-Kandidat",
-    "fair_value": 42.1176,
-    "potential": -0.0027,
+    "fair_value": 42.1383,
+    "potential": -0.0022,
     "risk": "Niedrig",
     "risk_level": 1,
     "ms_fair_value": null,
@@ -2753,23 +2771,8 @@
     "price": 134.17,
     "currency": "USD",
     "label": "Interessant",
-    "fair_value": 162.5542,
-    "potential": 0.2116,
-    "risk": "Niedrig",
-    "risk_level": 1,
-    "ms_fair_value": null,
-    "ms_stars": null,
-    "rules_met": "7/9"
-   },
-   {
-    "symbol": "ROL",
-    "name": "Rollins, Inc.",
-    "score": 74,
-    "price": 36.46,
-    "currency": "USD",
-    "label": "Top-Firma, aber zu teuer",
-    "fair_value": 42.5129,
-    "potential": 0.166,
+    "fair_value": 161.034,
+    "potential": 0.2002,
     "risk": "Niedrig",
     "risk_level": 1,
     "ms_fair_value": null,
@@ -2843,8 +2846,8 @@
     "price": 181.1,
     "currency": "USD",
     "label": "Interessant",
-    "fair_value": 288.3773,
-    "potential": 0.5924,
+    "fair_value": 297.8091,
+    "potential": 0.6444,
     "risk": "Niedrig",
     "risk_level": 1,
     "ms_fair_value": null,
@@ -2978,8 +2981,8 @@
     "price": 51.69,
     "currency": "USD",
     "label": "Top-Firma, aber zu teuer",
-    "fair_value": 30.4909,
-    "potential": -0.4101,
+    "fair_value": 30.8811,
+    "potential": -0.4026,
     "risk": "Niedrig",
     "risk_level": 1,
     "ms_fair_value": null,
@@ -3017,21 +3020,6 @@
     "rules_met": "5/9"
    },
    {
-    "symbol": "NVR",
-    "name": "NVR, Inc.",
-    "score": 64,
-    "price": 5353.89,
-    "currency": "USD",
-    "label": "Interessant",
-    "fair_value": 5410.3915,
-    "potential": 0.0106,
-    "risk": "Mittel",
-    "risk_level": 2,
-    "ms_fair_value": null,
-    "ms_stars": null,
-    "rules_met": "6/9"
-   },
-   {
     "symbol": "YUM",
     "name": "Yum! Brands, Inc.",
     "score": 63,
@@ -3053,8 +3041,8 @@
     "price": 178.69,
     "currency": "USD",
     "label": "Top-Firma, aber zu teuer",
-    "fair_value": 123.8456,
-    "potential": -0.3069,
+    "fair_value": 123.1213,
+    "potential": -0.311,
     "risk": "Niedrig",
     "risk_level": 1,
     "ms_fair_value": null,
@@ -3068,8 +3056,8 @@
     "price": 199.28,
     "currency": "USD",
     "label": "Interessant",
-    "fair_value": 216.0624,
-    "potential": 0.0842,
+    "fair_value": 216.3652,
+    "potential": 0.0857,
     "risk": "Niedrig",
     "risk_level": 1,
     "ms_fair_value": null,
@@ -3083,8 +3071,8 @@
     "price": 77.32,
     "currency": "USD",
     "label": "Interessant",
-    "fair_value": 101.4262,
-    "potential": 0.3118,
+    "fair_value": 100.3681,
+    "potential": 0.2981,
     "risk": "Niedrig",
     "risk_level": 1,
     "ms_fair_value": null,
@@ -3158,13 +3146,28 @@
     "price": 275.96,
     "currency": "USD",
     "label": "Interessant",
-    "fair_value": 213.5873,
-    "potential": -0.226,
+    "fair_value": 215.4155,
+    "potential": -0.2194,
     "risk": "Niedrig",
     "risk_level": 1,
     "ms_fair_value": null,
     "ms_stars": null,
     "rules_met": "8/9"
+   },
+   {
+    "symbol": "NVR",
+    "name": "NVR, Inc.",
+    "score": 61,
+    "price": 5353.89,
+    "currency": "USD",
+    "label": "Interessant",
+    "fair_value": 5875.5136,
+    "potential": 0.0974,
+    "risk": "Niedrig",
+    "risk_level": 1,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": "6/9"
    },
    {
     "symbol": "MSCI",
@@ -3188,8 +3191,8 @@
     "price": 65.2,
     "currency": "USD",
     "label": "Top-Firma, aber zu teuer",
-    "fair_value": 41.5388,
-    "potential": -0.3629,
+    "fair_value": 41.597,
+    "potential": -0.362,
     "risk": "Niedrig",
     "risk_level": 1,
     "ms_fair_value": null,
@@ -3233,8 +3236,8 @@
     "price": 283.32,
     "currency": "USD",
     "label": "Beobachten",
-    "fair_value": 280.3474,
-    "potential": -0.0105,
+    "fair_value": 278.2834,
+    "potential": -0.0178,
     "risk": "Niedrig",
     "risk_level": 1,
     "ms_fair_value": null,
@@ -3308,8 +3311,8 @@
     "price": 90.95,
     "currency": "USD",
     "label": "Beobachten",
-    "fair_value": 79.9727,
-    "potential": -0.1207,
+    "fair_value": 80.4379,
+    "potential": -0.1156,
     "risk": "Niedrig",
     "risk_level": 1,
     "ms_fair_value": null,
@@ -3368,8 +3371,8 @@
     "price": 242.45,
     "currency": "USD",
     "label": "Top-Firma, aber zu teuer",
-    "fair_value": 227.7975,
-    "potential": -0.0604,
+    "fair_value": 230.7568,
+    "potential": -0.0482,
     "risk": "Niedrig",
     "risk_level": 1,
     "ms_fair_value": null,
@@ -3452,6 +3455,21 @@
     "rules_met": "5/9"
    },
    {
+    "symbol": "POOL",
+    "name": "Pool Corporation",
+    "score": 49,
+    "price": 215.0,
+    "currency": "USD",
+    "label": "Beobachten",
+    "fair_value": 181.2964,
+    "potential": -0.1568,
+    "risk": "Niedrig",
+    "risk_level": 1,
+    "ms_fair_value": null,
+    "ms_stars": null,
+    "rules_met": "4/9"
+   },
+   {
     "symbol": "HD",
     "name": "The Home Depot, Inc.",
     "score": 47,
@@ -3465,21 +3483,6 @@
     "ms_fair_value": null,
     "ms_stars": null,
     "rules_met": "5/9"
-   },
-   {
-    "symbol": "POOL",
-    "name": "Pool Corporation",
-    "score": 46,
-    "price": 215.0,
-    "currency": "USD",
-    "label": "Beobachten",
-    "fair_value": 175.0898,
-    "potential": -0.1856,
-    "risk": "Niedrig",
-    "risk_level": 1,
-    "ms_fair_value": null,
-    "ms_stars": null,
-    "rules_met": "4/9"
    },
    {
     "symbol": "CSX",
@@ -3578,8 +3581,8 @@
     "price": 228.39,
     "currency": "USD",
     "label": "Eher nicht",
-    "fair_value": 195.1051,
-    "potential": -0.1457,
+    "fair_value": 209.7142,
+    "potential": -0.0818,
     "risk": "Niedrig",
     "risk_level": 1,
     "ms_fair_value": null,
@@ -3653,8 +3656,8 @@
     "price": 563.55,
     "currency": "USD",
     "label": "Eher nicht",
-    "fair_value": 282.96,
-    "potential": -0.4979,
+    "fair_value": 279.04,
+    "potential": -0.5049,
     "risk": "Niedrig",
     "risk_level": 1,
     "ms_fair_value": null,
@@ -3667,71 +3670,71 @@
  },
  "microcap": {
   "pick": {
-   "symbol": "GEVO",
-   "name": "Gevo, Inc.",
-   "sector": "Basic Materials",
-   "industry": "Specialty Chemicals",
+   "symbol": "ENVX",
+   "name": "Enovix Corporation",
+   "sector": "Industrials",
+   "industry": "Electrical Equipment & Parts",
    "country": "United States",
    "currency": "USD",
-   "price": 1.52,
-   "market_cap": 376011872,
-   "summary": "Gevo, Inc. operates as a carbon abatement company. It operates in four segments: Gevo, GevoFuels, GevoRNG, and GevoND. The company offers sustainable aviation fuel, motor fuels, and chemicals and materials; certain specialty fuels, on-road fuels, and certain products for the food chain comprising protein and feeds; hydrocarbons for gasoline, racing fuel blend stocks, and diesel fuel; ethylene and ",
-   "score": 74,
-   "label": "Hohes Bagger-Potenzial",
+   "price": 1.07,
+   "market_cap": 227352576,
+   "summary": "Enovix Corporation designs, develops, and manufactures lithium-ion battery cells in the United States and internationally. It serves wearables and IoT, smartphone, computing, electrical vehicles, and original equipment manufacturers. The company was founded in 2006 and is headquartered in Fremont, California.",
+   "score": 69,
+   "label": "Spannend",
    "criteria": [
     {
      "name": "Wachstumstempo",
-     "value": "94 %",
-     "points": 20,
+     "value": "38 %",
+     "points": 15,
      "max": 20,
      "hint": "Umsatzwachstum – ein Vervielfacher wächst > 30 % pro Jahr"
     },
     {
      "name": "Wachstums-Beständigkeit",
-     "value": "2/3 Jahre gestiegen",
-     "points": 4,
+     "value": "3/3 Jahre gestiegen",
+     "points": 7,
      "max": 10,
      "hint": "Jedes Jahr mehr Umsatz, idealerweise schneller werdend"
     },
     {
      "name": "Größe / Luft nach oben",
-     "value": "376.0 Mio.",
+     "value": "227.4 Mio.",
      "points": 15,
      "max": 15,
      "hint": "100-Bagger starten klein – ab 100 Mrd. wird 100x unrealistisch"
     },
     {
      "name": "Skalierbarkeit (Bruttomarge)",
-     "value": "53 %",
-     "points": 7,
+     "value": "22 %",
+     "points": 1,
      "max": 10,
      "hint": "Jeder zusätzliche Umsatz bringt viel Gewinn"
     },
     {
      "name": "Gründer/Insider-Anteil",
-     "value": "4.5 %",
-     "points": 2,
+     "value": "12.8 %",
+     "points": 6,
      "max": 10,
      "hint": "Mayer: Eigentümer-Manager mit eigenem Geld im Spiel"
     },
     {
      "name": "Innovationskraft",
-     "value": "F&E 10 % · Nachhaltiger Flugkraftstoff",
-     "points": 8,
+     "value": "F&E 347 % · 3D-Silizium-Akkus",
+     "points": 10,
      "max": 10,
      "hint": "Forschungsquote und Zukunftsthema"
     },
     {
      "name": "Weg zur Profitabilität",
-     "value": "Marge -6643 % → -20 %",
+     "value": "Marge -1727 % → -559 %",
      "points": 8,
      "max": 10,
      "hint": "Mit dem Wachstum sollten die Verluste schrumpfen"
     },
     {
      "name": "Preis vs. Wachstum",
-     "value": "KUV 1.7 bei 94 % Wachstum",
-     "points": 10,
+     "value": "KUV 5.8 bei 38 % Wachstum",
+     "points": 7,
      "max": 10,
      "hint": "Nicht zu teuer einsteigen: KUV ÷ Wachstum in % klein"
     },
@@ -3744,74 +3747,76 @@
     }
    ],
    "reasons": [
-    "Wächst den Umsatz um 94 % pro Jahr",
-    "Noch klein (Börsenwert 376.0 Mio.) – viel Raum für Vervielfachung",
-    "Zukunftsthema: Nachhaltiger Flugkraftstoff",
-    "Verluste schrumpfen schnell (Nettomarge -6643 % → -20 %)",
-    "Günstig im Verhältnis zum Wachstum (KUV 1.7)"
+    "Wächst den Umsatz um 38 % pro Jahr",
+    "Noch klein (Börsenwert 227.4 Mio.) – viel Raum für Vervielfachung",
+    "Insider halten 13 % – Management zieht mit den Aktionären an einem Strang",
+    "Zukunftsthema: 3D-Silizium-Akkus",
+    "Verluste schrumpfen schnell (Nettomarge -1727 % → -559 %)"
    ],
    "risks": [
     "Geld reicht nicht lange – Kapitalerhöhung (Verwässerung) wahrscheinlich",
+    "Mehr als 50 % unter dem 52-Wochen-Hoch – hohe Schwankungen",
+    "Sehr volatil (Beta 2.6)",
     "Spekulativ: Totalverlust möglich – nur kleine Positionen"
    ],
-   "fair_value": 7.0672,
-   "fair_low": 0.3133,
-   "fair_high": 23.0131,
-   "valuation_method": "Wachstumsmodell: Umsatz 5 Jahre (Start max. 100 %), Wachstumschance mittel → Wachstum flacht mittel ab; reife Gewinnmarge, Exit-KGV 25 (optimistisch 40; pessimistisch 12 bei stockendem Wachstum und halber Marge), 12 % Mindestrendite",
-   "potential": 3.6495,
-   "potential_low": -0.7939,
-   "potential_high": 14.1402,
+   "fair_value": null,
+   "fair_low": null,
+   "fair_high": null,
+   "potential": null,
+   "potential_low": null,
+   "potential_high": null,
+   "valuation_method": "Nicht berechenbar: erst 38.9 Mio. Umsatz – der Wert hängt allein an künftigen Durchbrüchen (Produkt, Zulassung, Aufträge). Reine Wette auf die Innovation.",
    "risk": {
     "level": 4,
     "name": "Sehr hoch",
-    "points": 7,
+    "points": 10,
     "factors": [
-     "über 30 % unter dem Jahreshoch",
-     "macht Verluste",
-     "mehr Schulden als Cash bei Verlusten",
-     "kleines Unternehmen",
-     "Wert schwer zu schätzen (große Spanne)"
+     "sehr volatil (Beta 2.6)",
+     "über 50 % unter dem Jahreshoch",
+     "geringe Gewinnmarge",
+     "hohe Verschuldung",
+     "kaum Umsatz – Geschäftsmodell noch unbewiesen",
+     "kleines Unternehmen"
     ]
    },
-   "theme": "Nachhaltiger Flugkraftstoff",
-   "upside": 2.4128,
+   "theme": "3D-Silizium-Akkus",
+   "upside": 1.3364,
    "growth_chance": "Mittel",
    "growth_points": "40/55",
-   "bagger": {
-    "low": 0.3844,
-    "base": 8.7935,
-    "high": 33.591
-   },
+   "bagger": null,
    "metrics": {
-    "Umsatzwachstum": "94 %",
-    "Bruttomarge": "53 %",
-    "KUV": "1.7",
-    "Marktkap.": "376.0 Mio.",
-    "Insider": "4.5 %",
-    "Kursziel Analysten": "5.19"
+    "Umsatzwachstum": "38 %",
+    "Bruttomarge": "22 %",
+    "KUV": "5.8",
+    "Marktkap.": "227.4 Mio.",
+    "Insider": "12.8 %",
+    "Kursziel Analysten": "2.50"
    },
-   "market_cap_usd": 376011872.0,
-   "revenue_growth_used": 0.942,
+   "market_cap_usd": 227352576.0,
+   "revenue_growth_used": 0.382,
    "story": {
-    "theme": "Nachhaltiger Flugkraftstoff",
-    "what": "Gevo will aus Ethanol und erneuerbaren Rohstoffen nachhaltigen Flugkraftstoff herstellen und betreibt eine Ethanol-Anlage mit CO₂-Speicherung in North Dakota.",
-    "future": "Die Luftfahrt muss CO₂ sparen, und Flugzeuge können nicht einfach elektrisch fliegen. Nachhaltiger Kraftstoff (SAF) ist dafür der wichtigste Hebel.",
+    "theme": "3D-Silizium-Akkus",
+    "what": "Enovix baut Lithium-Ionen-Akkus mit einer 3D-Zellarchitektur und 100 % Silizium-Anode für Smartphones, Wearables und Smartglasses.",
+    "future": "KI-Smartphones und AR-Brillen brauchen mehr Strom auf kleinem Raum. Wer die Akku-Grenze verschiebt, wird Zulieferer der großen Gerätehersteller.",
     "facts": [
-     "Börsenwert 376,0 Mio. USD – ein kleines Unternehmen mit viel Luft nach oben.",
-     "Umsatz der letzten 12 Monate: 217,8 Mio. USD (+94 % zum Vorjahresquartal).",
-     "Sie macht noch Verluste (Nettomarge −84 %, letzte 12 Monate).",
-     "Bruttomarge 53 % – skalierbares Geschäft.",
-     "Cash 67,6 Mio. USD, Schulden 171,1 Mio. USD – beim aktuellen Verlust reicht das Geld rechnerisch nicht.",
-     "52-Wochen-Spanne 1,09–2,97 USD; der Kurs liegt 49 % unter dem Hoch.",
-     "Analysten sehen im Schnitt ein Kursziel von 5,19 USD (+241 %)."
+     "Börsenwert 227,4 Mio. USD – ein kleines Unternehmen mit viel Luft nach oben.",
+     "Umsatz der letzten 12 Monate: 38,9 Mio. USD (+38 % zum Vorjahresquartal).",
+     "Sie macht noch Verluste (Nettomarge 0 %, letzte 12 Monate).",
+     "Bruttomarge 22 %.",
+     "Cash 405,5 Mio. USD, Schulden 542,7 Mio. USD – beim aktuellen Verlust reicht das Geld rechnerisch nicht.",
+     "Insider halten 13 % der Aktien.",
+     "52-Wochen-Spanne 0,98–9,15 USD; der Kurs liegt 88 % unter dem Hoch.",
+     "Analysten sehen im Schnitt ein Kursziel von 2,50 USD (+134 %)."
     ],
     "watch": [
      "Geld reicht nicht lange – Kapitalerhöhung (Verwässerung) wahrscheinlich",
-     "Risikofaktoren: über 30 % unter dem Jahreshoch, macht Verluste, mehr Schulden als Cash bei Verlusten, kleines Unternehmen, Wert schwer zu schätzen (große Spanne)"
+     "Mehr als 50 % unter dem 52-Wochen-Hoch – hohe Schwankungen",
+     "Sehr volatil (Beta 2.6)",
+     "Risikofaktoren: sehr volatil (Beta 2.6), über 50 % unter dem Jahreshoch, geringe Gewinnmarge, hohe Verschuldung, kaum Umsatz – Geschäftsmodell noch unbewiesen, kleines Unternehmen"
     ],
-    "verdict": "Innovations-Score 74/100 (Hohes Bagger-Potenzial), Risiko sehr hoch. Wächst bereits kräftig – jetzt muss der Weg zur Profitabilität folgen. Small Caps schwanken stark – Totalverlust ist möglich."
+    "verdict": "Innovations-Score 69/100 (Spannend), Risiko sehr hoch. Eine frühe Wette auf die Technologie – nur als kleine Beimischung geeignet. Small Caps schwanken stark – Totalverlust ist möglich."
    },
-   "description_en": "Gevo, Inc. operates as a carbon abatement company. It operates in four segments: Gevo, GevoFuels, GevoRNG, and GevoND. The company offers sustainable aviation fuel, motor fuels, and chemicals and materials; certain specialty fuels, on-road fuels, and certain products for the food chain comprising protein and feeds; hydrocarbons for gasoline, racing fuel blend stocks, and diesel fuel; ethylene and "
+   "description_en": "Enovix Corporation designs, develops, and manufactures lithium-ion battery cells in the United States and internationally. It serves wearables and IoT, smartphone, computing, electrical vehicles, and original equipment manufacturers. The company was founded in 2006 and is headquartered in Fremont, California."
   },
   "candidates": [
    {
@@ -4148,7 +4153,7 @@
     "risk": "Sehr hoch",
     "risk_level": 4,
     "growth": 0.942,
-    "shown": false
+    "shown": true
    },
    {
     "symbol": "LMND",
@@ -4600,6 +4605,12 @@
    }
   ],
   "recent": [
+   {
+    "date": "2026-12-11",
+    "symbol": "ENVX",
+    "name": "Enovix Corporation",
+    "theme": "3D-Silizium-Akkus"
+   },
    {
     "date": "2026-12-10",
     "symbol": "GEVO",
