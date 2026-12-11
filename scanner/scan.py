@@ -660,7 +660,8 @@ DAILY_INNOVATION_MIN = 65  # … bzw. Innovations-Score ab 65
 def deep_scan() -> None:
     """Wöchentlicher Tiefen-Scan: S&P 500 + Europa bewerten, Kandidaten für den Tages-Scan merken."""
     core = set(INNOVATION) | set(VALUE) | set(MICROCAPS)
-    syms = [x for x in dict.fromkeys(sp500_live() + EUROPE) if x not in core]
+    dual_class = {"GOOG", "FOX", "NWS"}  # zweite Aktiengattung derselben Firma (GOOGL, FOXA, NWSA bleiben)
+    syms = [x for x in dict.fromkeys(sp500_live() + EUROPE) if x not in core and x not in dual_class]
     step = int(os.environ.get("DEEP_SAMPLE_STEP", "1"))  # nur für Tests: jede n-te Aktie
     syms = syms[::step]
     print(f"Tiefen-Scan: {len(syms)} Aktien (S&P 500 + Europa, ohne Kern-Universum)", flush=True)
